@@ -20,7 +20,7 @@ export default defineConfig({
       source: {
         type: "package",
         package: "@antelopejs/dms",
-        version: "0.25.5",
+        version: "0.25.7",
       },
       config: {
         apiBaseUrl: "${@api.API_PUBLIC_BASE_URL}",
@@ -43,7 +43,7 @@ export default defineConfig({
       source: {
         type: "package",
         package: "@antelopejs/dms-assistant",
-        version: "0.4.0",
+        version: "0.4.1",
       },
       config: {
         backendUrl: "${@api.API_LOCAL_BASE_URL}",
@@ -75,7 +75,7 @@ export default defineConfig({
       source: {
         type: "package",
         package: "@antelopejs/api",
-        version: "1.7.10",
+        version: "1.7.11",
       },
       config: {
         servers: [{ protocol: "http", port: 5010 }],
