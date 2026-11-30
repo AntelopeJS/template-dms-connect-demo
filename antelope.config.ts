@@ -75,7 +75,7 @@ export default defineConfig({
       source: {
         type: "package",
         package: "@antelopejs/api",
-        version: "1.7.10",
+        version: "1.7.11",
       },
       config: {
         servers: [{ protocol: "http", port: 5010 }],
