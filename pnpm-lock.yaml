@@ -28,7 +28,7 @@ importers:
         version: 0.5.4(@antelopejs/interface-api@0.3.5(@antelopejs/interface-core@0.5.4))(@antelopejs/interface-core@0.5.4)(@antelopejs/interface-database@0.4.5(@antelopejs/interface-core@0.5.4))
       '@antelopejs/interface-dms':
         specifier: ~0.17.4
-        version: 0.17.4(0677a9a47f92af3fb35a88b56ea9ec23)
+        version: 0.17.5(0677a9a47f92af3fb35a88b56ea9ec23)
       '@antelopejs/interface-file-storage':
         specifier: ~0.1.10
         version: 0.1.10(@antelopejs/interface-core@0.5.4)
@@ -40,20 +40,20 @@ importers:
         version: 0.2.10(@types/node@24.19.4)
       '@antelopejs/postgres':
         specifier: ~0.4.6
-        version: 0.4.6
+        version: 0.4.7
       '@antelopejs/rethinkdb':
         specifier: ~1.10.8
-        version: 1.10.8
+        version: 1.10.9
       '@openai/codex':
         specifier: 0.172.0
         version: 0.172.0
     devDependencies:
       '@antelopejs/core':
         specifier: ~1.25.0
-        version: 1.25.0(mocha@12.0.3)
+        version: 1.25.2(mocha@12.0.3)
       '@antelopejs/dms-frontend':
         specifier: ~0.11.16
-        version: 0.11.16(@antelopejs/core@1.25.0(mocha@12.0.3))
+        version: 0.11.17(@antelopejs/core@1.25.2(mocha@12.0.3))
       '@antelopejs/tooling-configs':
         specifier: ~0.10.18
         version: 0.10.19(knip@6.48.0)(oxfmt@0.80.0)(oxlint@1.95.0(oxlint-tsgolint@7.0.2008))
@@ -93,8 +93,8 @@ importers:
 
 packages:
 
-  '@antelopejs/core@1.25.0':
-    resolution: {integrity: sha512-75OjI96RreWTQDGMMSZy5MXv8K424EvxNx1nn02UN2T+cM6KpwCs5DmU7F99uL26ENEtHtkMmtSY9OMRvlU8ew==}
+  '@antelopejs/core@1.25.2':
+    resolution: {integrity: sha512-8zzhN3MNFv0bq221VGIdxVSQcwsgCHhIGFByYx463EAFeB3Xeoz4gmnOTt+MGIHR8YfdS7phKQbM1hyOWjXiSw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -103,8 +103,8 @@ packages:
       mocha:
         optional: true
 
-  '@antelopejs/dms-frontend@0.11.16':
-    resolution: {integrity: sha512-ATr2LpGTUuj6iuNdEPDK2JV11Etc406bkYfzpmfpa9/Me6g0kNvpd6eXXUZxgNZ+XPGvsvUXw0NZG8xqqtPfdg==}
+  '@antelopejs/dms-frontend@0.11.17':
+    resolution: {integrity: sha512-JEQwvgq78+Nj7DVI5H3E3seybziZV8EK08ifNYrsX9RuJh3pvH6c1ejF+Oq2DeDHEd6OH9bN7yYy7CBTwb/Mcg==}
     engines: {node: '>=20.19.0'}
     hasBin: true
     peerDependencies:
@@ -150,8 +150,8 @@ packages:
     peerDependencies:
       '@antelopejs/interface-core': '>=0.5.1 <0.6.0'
 
-  '@antelopejs/interface-dms@0.17.4':
-    resolution: {integrity: sha512-xPw/tRiX2xmZTm89cH7ncmIGzbi/Y4dLlgDJph56FNhSb6PJ8tURxqx3YIJ+P36roiQeQWGoaK1iKTU+Rz/86w==}
+  '@antelopejs/interface-dms@0.17.5':
+    resolution: {integrity: sha512-5C0HRIeeLykQMmaoXLobiofJ0cc7qlpTX38IOTXX/0GdFDXBnSQpFFIN58KN3wZVXw79/Z57Nlqhw6+fzXR/JA==}
     peerDependencies:
       '@antelopejs/interface-api': '>=0.3.5 <0.4.0'
       '@antelopejs/interface-api-util': '>=0.3.3 <0.4.0'
@@ -181,12 +181,12 @@ packages:
     resolution: {integrity: sha512-vd3xzU4aNCDv0Sg466T+QTuxytenckInNAP0ofXjVcRB2/q+r0AABLO2zKLtXsfkwN+/aex4WsINmgdhja+wEg==}
     engines: {node: '>=22'}
 
-  '@antelopejs/postgres@0.4.6':
-    resolution: {integrity: sha512-bu0lUl+dNS+VP521Nj//wW96pKtaKqAPweuKqAJlUfHdyWN0tY4zox9z0yZ1P4lxXz0AmsRrFl+Xz9we/LXIKQ==}
+  '@antelopejs/postgres@0.4.7':
+    resolution: {integrity: sha512-YIrJ242+uG0CeO+dI4RhkkQQxo/AKo7KfUJ0ODmUHe5gO6+xD58l7ANHce2V8cxjna1KXrV7qMzusPxXwJDOPQ==}
     engines: {node: '>=22'}
 
-  '@antelopejs/rethinkdb@1.10.8':
-    resolution: {integrity: sha512-OM6lnbtxkMyIwFT//GCG0HGW9Lkp5J5Pub2Kx8tKs6WW4JtGHNR9nFxrB+5wmpwNuYwCFAmZaLth1sCVT+O4uQ==}
+  '@antelopejs/rethinkdb@1.10.9':
+    resolution: {integrity: sha512-qobky6iWjTJs2pFNO2GXLn6BB/qgHJeAme6VKPg3PeIabFWl6RBs6WMyXp4OIRE1CUqN7XsLi9f4iSPEXTcLqQ==}
 
   '@antelopejs/tooling-configs@0.10.19':
     resolution: {integrity: sha512-ORneFLvOwds36MnYKq9A0e1YIEhnbF4ZxD1/6tYjRgJWutmZy4X88CJyutUT2HOWo1dT2Nyo6cJv6agoU3CA1w==}
@@ -1016,6 +1016,10 @@ packages:
     resolution: {integrity: sha512-RITGBfijLkBddZvnn8jdqoTypxvqbOLYQkGGxXzeFjVHvudaPw0HNFD9x928/eUwYWd2dPCugVqspGALTZZQKw==}
     engines: {node: '>=4'}
 
+  chai@6.3.0:
+    resolution: {integrity: sha512-XWAtwJ6OHO+tj0EKCs0Y2UamnyOxseZWltU4x2U2wh8g4AigdjwvtUjvLP2tqkA/avxHEtzxNaqGq/YGNwckKg==}
+    engines: {node: '>=18'}
+
   check-error@1.0.3:
     resolution: {integrity: sha512-iKEoDYaRmd1mxM90a2OEfWhjsjPpYPuQ+lMYsoxB126+t8fw7ySEO48nmDg5COTjxDI65/Y2OWpeEHk3ZOe8zg==}
 
@@ -1378,6 +1382,10 @@ packages:
     resolution: {integrity: sha512-dKgkAppl/L8HX7h12rrs+cqT/uH8Cgq/tyyNEq6a8Sr9JCUpQYOpWPX8WAx6iAwJJbwBp79IpgHzpo/8MP0pdg==}
     engines: {node: '>=18.x <=22.x'}
 
+  rethinkdb-ts@3.0.0:
+    resolution: {integrity: sha512-UwZeYd7zH1UkqJFChpw8Qv1qykjitlb3ApH3kOGtB06I7D7q9NeKaGQN/txrQZUmYcy5p6McjqsVttIQOdsKjA==}
+    engines: {node: '>=20.x <=24.x'}
+
   retry@0.12.0:
     resolution: {integrity: sha512-9LkiTwjUh6rT555DtE9rTX+BKByPfrMzEAtnlEtdEwr3Nkffwiihqe2bWADg+OQRjt9gl6ICdmB/ZFDCGAtSow==}
     engines: {node: '>= 4'}
@@ -1413,8 +1421,8 @@ packages:
     resolution: {integrity: sha512-j7WyPdf0CJoutMzMoPLF/bVXHtKZIT9Rb4eGeEbWw8X2t5oirjPgpL+OpaENZrILYaXqYwnVH+qgUwVbl+pUJQ==}
     engines: {node: '>= 18'}
 
-  source-map-js@1.2.4:
-    resolution: {integrity: sha512-J7ZjMvHd9O1fcT/5V09QWaaSl2BbWx3F6O08spde82Namf9UB0GxRVIPiNbVsdKkoizHiSpTodo3vp2bAy91MA==}
+  source-map-js@1.3.0:
+    resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
     engines: {node: '>=6.0.0'}
 
   sparse-bitfield@3.0.3:
@@ -1517,7 +1525,7 @@ packages:
 
 snapshots:
 
-  '@antelopejs/core@1.25.0(mocha@12.0.3)':
+  '@antelopejs/core@1.25.2(mocha@12.0.3)':
     dependencies:
       '@antelopejs/interface-core': 0.5.4
       '@clack/prompts': 1.9.0
@@ -1535,9 +1543,9 @@ snapshots:
     optionalDependencies:
       mocha: 12.0.3
 
-  '@antelopejs/dms-frontend@0.11.16(@antelopejs/core@1.25.0(mocha@12.0.3))':
+  '@antelopejs/dms-frontend@0.11.17(@antelopejs/core@1.25.2(mocha@12.0.3))':
     dependencies:
-      '@antelopejs/core': 1.25.0(mocha@12.0.3)
+      '@antelopejs/core': 1.25.2(mocha@12.0.3)
       '@intlify/message-compiler': 11.4.24
       chokidar: 4.0.3
       commander: 13.1.0
@@ -1588,7 +1596,7 @@ snapshots:
     dependencies:
       '@antelopejs/interface-core': 0.5.4
 
-  '@antelopejs/interface-dms@0.17.4(0677a9a47f92af3fb35a88b56ea9ec23)':
+  '@antelopejs/interface-dms@0.17.5(0677a9a47f92af3fb35a88b56ea9ec23)':
     dependencies:
       '@antelopejs/interface-api': 0.3.5(@antelopejs/interface-core@0.5.4)
       '@antelopejs/interface-api-util': 0.3.3(@antelopejs/interface-api@0.3.5(@antelopejs/interface-core@0.5.4))(@antelopejs/interface-core@0.5.4)
@@ -1654,7 +1662,7 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  '@antelopejs/postgres@0.4.6':
+  '@antelopejs/postgres@0.4.7':
     dependencies:
       '@antelopejs/interface-core': 0.5.4
       '@antelopejs/interface-database': 0.4.5(@antelopejs/interface-core@0.5.4)
@@ -1664,14 +1672,14 @@ snapshots:
     transitivePeerDependencies:
       - pg-native
 
-  '@antelopejs/rethinkdb@1.10.8':
+  '@antelopejs/rethinkdb@1.10.9':
     dependencies:
       '@antelopejs/interface-core': 0.5.4
       '@antelopejs/interface-database': 0.4.5(@antelopejs/interface-core@0.5.4)
       '@antelopejs/interface-database-catalog': 0.1.1(@antelopejs/interface-core@0.5.4)
-      chai: 4.5.0
+      chai: 6.3.0
       reflect-metadata: 0.2.2
-      rethinkdb-ts: 2.7.0
+      rethinkdb-ts: 3.0.0
     optionalDependencies:
       '@antelopejs/interface-rethinkdb': 0.1.2(@antelopejs/interface-core@0.5.4)
 
@@ -1740,7 +1748,7 @@ snapshots:
   '@intlify/message-compiler@11.4.24':
     dependencies:
       '@intlify/shared': 11.4.24
-      source-map-js: 1.2.4
+      source-map-js: 1.3.0
 
   '@intlify/shared@11.4.24': {}
 
@@ -2176,6 +2184,8 @@ snapshots:
       pathval: 1.1.1
       type-detect: 4.1.0
 
+  chai@6.3.0: {}
+
   check-error@1.0.3:
     dependencies:
       get-func-name: 2.0.2
@@ -2575,7 +2585,10 @@ snapshots:
 
   resolve-pkg-maps@1.0.0: {}
 
-  rethinkdb-ts@2.7.0: {}
+  rethinkdb-ts@2.7.0:
+    optional: true
+
+  rethinkdb-ts@3.0.0: {}
 
   retry@0.12.0: {}
 
@@ -2599,7 +2612,7 @@ snapshots:
 
   smol-toml@1.9.1: {}
 
-  source-map-js@1.2.4: {}
+  source-map-js@1.3.0: {}
 
   sparse-bitfield@3.0.3:
     dependencies:
