@@ -126,7 +126,7 @@ Without `-u node`, `docker compose exec` runs as root, and with Docker Engine th
 - `mongo`: the DMS's own data, its accounts, roles and settings.
 - `sample-db`, `sample-mongodb`, `sample-rethinkdb`, `sample-mysql`, `sample-mariadb`: the sample databases. The next start seeds them again.
 
-The first start in development also writes `.mcp.json` and `.codex/config.toml`, so Claude Code and Codex sessions you open in the project reach the same DMS tools. Commit both files. They hold only a relative path to a launcher under `node_modules`, with no machine path and no secret. [MCP server](https://dms.antelopejs.com/docs/ai-and-claude-code/mcp-server) explains them.
+The first start in development also writes `.mcp.json` and `.codex/config.toml`, so Claude Code and Codex sessions you open in the project reach the same DMS tools. Git ignores both files: the runtime writes them again on each machine's first run, so the template ships neither. They hold only a relative path to a launcher under `node_modules`, with no machine path and no secret. [MCP server](https://dms.antelopejs.com/docs/ai-and-claude-code/mcp-server) explains them.
 
 <a href="https://github.com/AntelopeJS/dms"><img data-illustration src="./.github/readme/star-strip.svg" width="100%" alt="Liked the demo? A star helps other developers find AntelopeJS DMS."></a>
 
