@@ -6,7 +6,7 @@
   "scripts": {
     "postinstall": "agent-skills sync",
     "build": "rimraf dist && tsc",
-    "dev": "ajs project run -w",
+    "dev": "ajs project modules install && agent-skills sync && ajs project run -w",
     "frontend:dev": "ajs dms dev",
     "suppressions": "antelopejs-suppressions",
     "suppressions:update": "antelopejs-suppressions --update",
