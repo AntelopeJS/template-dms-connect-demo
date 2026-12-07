@@ -7,3 +7,5 @@ dist/
 antelope-lock/
 .mcp.json
 .codex/
+.claude/skills/*--*
+.agents/skills/*--*
