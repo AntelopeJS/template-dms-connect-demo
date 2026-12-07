@@ -27,5 +27,3 @@ No tool checks these:
 
 - `pnpm install` syncs the skills of the project's AntelopeJS packages into `.claude/skills` and `.agents/skills`, for Claude Code and Codex. In a project created before this, run `/antelopejs:sync-skills`.
 - Start with the `dms` skill, and follow `dms-best-practices` for every page.
-- Run the doctor (the `dms-doctor` skill or the doctor CLI) and fix its findings until it is clean before you call a change done.
-- Use `dms-testing` when the project adds roles and before its first release.
