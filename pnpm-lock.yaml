@@ -61,8 +61,8 @@ importers:
         specifier: ~0.11.19
         version: 0.11.21(@antelopejs/core@1.25.5(mocha@12.0.3))
       '@antelopejs/tooling-configs':
-        specifier: ~0.10.23
-        version: 0.10.23(knip@6.48.0)(oxfmt@0.81.0)(oxlint@1.96.0(oxlint-tsgolint@7.0.2008))(playwright-core@1.65.2)
+        specifier: ~0.11.0
+        version: 0.11.2(knip@6.48.0)(oxfmt@0.81.0)(oxlint@1.96.0(oxlint-tsgolint@7.0.2008))(playwright-core@1.65.2)
       '@types/node':
         specifier: ^24.19.4
         version: 24.19.4
@@ -255,8 +255,8 @@ packages:
   '@antelopejs/rethinkdb@1.10.10':
     resolution: {integrity: sha512-qKL6AQpMwLyoF9JCa+mZ1SolptuTFGDWJCHcqIR/xsujzkOqHBsPVO9eauL/gAusZo/GbKcBSi5SaDkMSV15tQ==}
 
-  '@antelopejs/tooling-configs@0.10.23':
-    resolution: {integrity: sha512-r9SmsVZ0qE4yM6ErYRijpzoqvc8FzADx58jF7JNBOo4m+jiEsuD0RcqfJVE54M37oTHX6IdI4wX4XjvJ1dy0ow==}
+  '@antelopejs/tooling-configs@0.11.2':
+    resolution: {integrity: sha512-QR60ZQnFtF7nmqZQPVLy36aHO41pLvwQgKtR9iKlmt9aYAiOlC0EeRkiSbQDFsK93h84NORlQPekPeAryJGIIA==}
     engines: {node: '>=22.18.0'}
     hasBin: true
     peerDependencies:
@@ -2546,7 +2546,7 @@ snapshots:
     optionalDependencies:
       '@antelopejs/interface-rethinkdb': 0.1.2(@antelopejs/interface-core@0.5.4)
 
-  '@antelopejs/tooling-configs@0.10.23(knip@6.48.0)(oxfmt@0.81.0)(oxlint@1.96.0(oxlint-tsgolint@7.0.2008))(playwright-core@1.65.2)':
+  '@antelopejs/tooling-configs@0.11.2(knip@6.48.0)(oxfmt@0.81.0)(oxlint@1.96.0(oxlint-tsgolint@7.0.2008))(playwright-core@1.65.2)':
     dependencies:
       '@oxlint/plugins': 1.96.0
       dts-bundle-generator: 9.5.1
