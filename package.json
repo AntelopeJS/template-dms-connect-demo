@@ -20,7 +20,8 @@
     "size": "antelopejs-check-size",
     "checks": "antelopejs-checks",
     "sync": "antelopejs-sync --profile template",
-    "sync:check": "antelopejs-sync --check --profile template"
+    "sync:check": "antelopejs-sync --check --profile template",
+    "ci:gates": "npx -y --loglevel=error github:AntelopeJS/.github#v2 docs skills extra module-locks secrets"
   },
   "dependencies": {
     "@antelopejs/interface-api": "~0.3.6",
