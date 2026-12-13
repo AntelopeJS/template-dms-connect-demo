@@ -8,6 +8,6 @@ void it("runs agent-skills sync from postinstall, so a project without it gets n
 
 for (const folder of [".claude/skills", ".agents/skills"]) {
   void it(`links the dms skill into ${folder}, so a sync that skips the project's dependencies leaves it empty`, () => {
-    assert.ok(hasSyncedSkill(folder, "dms--dms"));
+    assert.ok(hasSyncedSkill(folder, "dms"));
   });
 }
