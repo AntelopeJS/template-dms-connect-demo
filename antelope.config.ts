@@ -26,7 +26,6 @@ export default defineConfig({
         apiBaseUrl: "${@api.API_PUBLIC_BASE_URL}",
         mcp: { backendUrl: "${@api.API_LOCAL_BASE_URL}" },
         builder: { projectRoot: __dirname },
-        homepage: "/home",
         meta: {
           title: "AntelopeJS DMS",
           description: "AntelopeJS DMS connect demo",
