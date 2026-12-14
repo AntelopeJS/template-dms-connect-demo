@@ -44,7 +44,7 @@
     "@antelopejs/dms": "~0.30.0",
     "@antelopejs/dms-frontend": "~0.13.0",
     "@antelopejs/tooling-configs": "~0.11.9",
-    "@types/node": "^24.19.4",
+    "@types/node": "^24.19.5",
     "@types/pg": "^8.23.1",
     "@types/rethinkdb": "^2.3.21",
     "knip": "^6.46.1",
