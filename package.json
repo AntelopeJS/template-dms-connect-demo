@@ -36,7 +36,7 @@
     "@antelopejs/mysql": "~0.2.13",
     "@antelopejs/postgres": "~0.4.9",
     "@antelopejs/rethinkdb": "~1.10.10",
-    "@openai/codex": "0.172.0"
+    "@openai/codex": "0.177.0"
   },
   "devDependencies": {
     "@antelopejs/agent-skills": "~0.13.0",
