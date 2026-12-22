@@ -60,6 +60,13 @@ export default defineConfig({
         database: "dms_connect_demo",
       },
     },
+    "event-store-database": {
+      source: {
+        type: "package",
+        package: "@antelopejs/event-store-database",
+        version: "0.1.0",
+      },
+    },
     "auth-jwt": {
       source: {
         type: "package",
