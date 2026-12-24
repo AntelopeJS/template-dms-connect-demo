@@ -53,11 +53,18 @@ export default defineConfig({
       source: {
         type: "package",
         package: "@antelopejs/mongodb",
-        version: "1.9.3",
+        version: "1.9.4",
       },
       config: {
         url: "mongodb://localhost:27017",
         database: "dms_connect_demo",
+      },
+    },
+    "event-store-database": {
+      source: {
+        type: "package",
+        package: "@antelopejs/event-store-database",
+        version: "0.1.0",
       },
     },
     "auth-jwt": {
