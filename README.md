@@ -82,7 +82,7 @@ A project holds one database engine at a time. To try another sample, [start ove
    [DMS] No owner exists yet. To create it, open http://localhost:3001/onboarding?token=...
    ```
 
-   The address opens the setup wizard. There are no default credentials, so create the administrator account there. The password needs an uppercase letter, a digit, and one of `@$!%*?&`. If you set `DMS_SETUP_TOKEN`, the log shows `<DMS_SETUP_TOKEN>` in place of the token, and you use your own value.
+   The address opens the setup wizard. There are no default credentials, so create the administrator account there. The password needs at least 8 characters, with an uppercase letter, a digit, and a special character. If you set `DMS_SETUP_TOKEN`, the log shows `<DMS_SETUP_TOKEN>` in place of the token, and you use your own value.
 
 2. On the last step of the wizard, press **Create your first mockup**. The **New mockup** page opens. Until you build a page, the home page also has a **Create a mockup** button that leads there.
 3. Under **Which AI do you use?**, choose Claude or Codex, press **Continue**, and sign in. The assistant runs on your own subscription.
