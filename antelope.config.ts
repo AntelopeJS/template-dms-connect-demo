@@ -4,6 +4,7 @@ export default defineConfig({
   name: "template-dms-connect-demo",
   envOverrides: {
     MONGODB_URL: "modules.mongodb.config.url",
+    DMS_CLIENT_IP_HEADER: "modules.dms.config.auth.clientIpHeader",
   },
   modules: {
     "template-dms-connect-demo": {
