@@ -36,7 +36,7 @@ Then [create the administrator and connect a sample database](#connect-a-sample-
 
 ## Pick a sample database
 
-Run one command, then paste its connection string into the assistant.
+Run one command, then paste its connection string into the **New mockup** page, as [Connect a sample database](#connect-a-sample-database) shows.
 
 **PostgreSQL**, with `docker compose up`:
 
@@ -47,8 +47,10 @@ postgres://dms_reader:dms_reader@sample-db:5432/shop
 **MySQL**, with `docker compose --profile mysql up`:
 
 ```
-mysql://shop_reader:shop_reader@sample-mysql:3306/shop
+mysql://shop_reader:shop_reader@sample-mysql:3306/shop?allowPublicKeyRetrieval=true
 ```
+
+The sample serves no TLS, so MySQL refuses the password unless the string ends with `?allowPublicKeyRetrieval=true`. Use that option only for a database on your own machine.
 
 **MariaDB**, with `docker compose --profile mariadb up`:
 
@@ -70,6 +72,8 @@ rethinkdb://shop_reader:shop_reader@sample-rethinkdb:28015/shop
 
 The PostgreSQL sample always starts, because the others are copied from it. To get several, pass several profiles, such as `docker compose --profile mysql --profile mongodb up`. Each account is read-only.
 
+A project holds one database engine at a time. To try another sample, [start over](#start-over).
+
 ## Connect a sample database
 
 1. Open the onboarding address that the backend prints at start. With Docker, it is in the `dms` log. Without Docker, it is in the `pnpm dev` terminal:
@@ -80,31 +84,32 @@ The PostgreSQL sample always starts, because the others are copied from it. To g
 
    The address opens the setup wizard. There are no default credentials, so create the administrator account there. The password needs an uppercase letter, a digit, and one of `@$!%*?&`. If you set `DMS_SETUP_TOKEN`, the log shows `<DMS_SETUP_TOKEN>` in place of the token, and you use your own value.
 
-2. Press **Open the dashboard**. The assistant's window opens. Press **Get started**.
-3. Choose Claude or Codex and connect it. The assistant runs on your own subscription.
+2. On the last step of the wizard, press **Create your first mockup**. The **New mockup** page opens. Until you build a page, the home page also has a **Create a mockup** button that leads there.
+3. Under **Which AI do you use?**, choose Claude or Codex, press **Continue**, and sign in. The assistant runs on your own subscription.
    - **Claude** asks you to run `claude setup-token` in a terminal on your machine and paste the token it prints. It needs the Claude Code CLI on that machine.
    - **Codex** signs in with your ChatGPT account through **Continue with ChatGPT**. With Docker, the page that ChatGPT sends you back to does not load. Open **DMS running on another machine?**, then paste that page's address.
-4. Choose **Connect a database**. Pick the engine of your sample and paste the connection string from the list above into **Connection URL**.
-5. Press **Connect and analyse**. The window checks the connection, reads the schema, then lists the tables and the screens it proposes.
-6. Untick what you don't need, then choose **Build directly**, or **Generate a first mockup** to review the screens before they are built.
+4. Under **Database (optional)**, set **Draw it over** to **Connect a new database…**. Pick the **Engine** of your sample, paste the connection string from the list above into **Connection URL**, and press **Connect and analyse**.
+5. The project reloads to load the connection. Wait until **Draw it over** shows **No database** again, then choose your connection in that list, such as `shop · postgresql · shop`. Keep **Access** on **Read only**.
+6. Fill in **Describe it** and **Title**, then press **Create the mockup**. Do this after the connection, because connecting clears both fields.
+7. The mockup opens and the assistant gets your request in its chat. Review the pages it draws, comment on them, then press **Build it**.
 
-The window opens on its own until you finish it. Later, open it with **Assistant** at the bottom left.
-
-The connection changes three places in the repository:
+Connecting changes three places in the repository:
 
 - `antelope.config.ts` gets the `builder-db-shop` driver module and the `builder-db-shop-tables` module, and the `dms` module records the connection.
 - `.env` gets `BUILDER_DB_SHOP_URL`. Git ignores `.env`.
-- `modules/builder-db-shop-tables/` holds the generated TypeScript: one table definition and one page per mapped table.
+- `modules/builder-db-shop-tables/` is the module for the tables and pages of your database. It is empty until the assistant builds them.
+
+The mockup itself is saved under `mockups/`.
 
 ## Generated pages start read-only
 
-A mapped table gets list, detail, and export routes, and no create, edit, or delete route, until you ask the assistant to let its rows be edited. The sample connects as `dms_reader`, a role with `SELECT` only.
+A table built over a read-only connection gets list, detail, and export routes, and no create, edit, or delete route, until you ask the assistant to let its rows be edited. Each sample account can only read.
 
 ## The assistant
 
-The assistant runs a coding agent in this project's folder, Claude Code or Codex. Open its chat with `Ctrl` `Shift` `K`. Its settings are under **Modules** > **Assistant**. It starts in Safe mode, where it changes the project only through the builder.
+The assistant runs a coding agent in this project's folder, Claude Code or Codex. Open its chat with `Ctrl` `Shift` `K`, or with **Assistant** on the right edge of the dashboard. Its settings are under **Modules** > **Assistant** > **Settings**. A new chat starts in **Code mode**, where the assistant reads and edits the project's code. To limit it to the builder's blocks, pages, and tables, choose **MCP mode** under the message box.
 
-The window stores the login under `~/.config`. With Docker, that folder is in the `home` volume, so the login survives a restart. To skip that step, for example in CI, put `CLAUDE_CODE_OAUTH_TOKEN` (from `claude setup-token`) in a `.env` file next to `compose.yaml`. It overrides the stored login.
+The assistant stores the login under `~/.config`. With Docker, that folder is in the `home` volume, so the login survives a restart. To skip the sign-in, for example in CI, put `CLAUDE_CODE_OAUTH_TOKEN` (from `claude setup-token`) in a `.env` file next to `compose.yaml`. It overrides the stored login.
 
 The `.antelope` folder, where the build writes its state and the DMS keeps uploaded files under `file-storage`, is in the `antelope` volume and not in the project folder.
 
@@ -139,18 +144,18 @@ The first start in development also writes `.mcp.json` and `.codex/config.toml`,
 
 `docker compose up` starts three containers. Each profile adds a database and a short-lived seeding container.
 
-| Service                                                        | Image                     | Role                                                                                                                                                                                                                                                                                                                 |
-| -------------------------------------------------------------- | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `dms`                                                          | `node:24-bookworm-slim`   | The DMS backend and the dashboard on [http://localhost:3001](http://localhost:3001). It loads `@antelopejs/dms`, which brings the builder, the MCP server and the mockups in development, the AI assistant and its onboarding (`@antelopejs/dms-assistant`), and the infrastructure modules they need. Nothing else. |
-| `mongo`                                                        | `mongo:8`                 | The DMS's own data: accounts, roles, settings. It is separate from the MongoDB sample.                                                                                                                                                                                                                               |
-| `sample-db`                                                    | `postgres:17-alpine`      | The PostgreSQL sample, with 12 tables: customers, categories, products, coupons, orders, order items, payments, shipments, returns, reviews, support tickets, and subscriptions. It holds about 3,100 orders from May 2025 to October 2026. Every amount is an integer count of US cents.                            |
-| `sample-mongodb`                                               | `mongo:8`                 | The MongoDB sample, with the same 12 tables as 12 collections. Profile `mongodb`.                                                                                                                                                                                                                                    |
-| `sample-rethinkdb`                                             | `rethinkdb:2.4`           | The RethinkDB sample, with the same 12 tables. Profile `rethinkdb`.                                                                                                                                                                                                                                                  |
-| `sample-mysql`                                                 | `mysql:8.4`               | The MySQL sample, with the same 12 tables, their keys and their foreign keys. Profile `mysql`.                                                                                                                                                                                                                       |
-| `sample-mariadb`                                               | `mariadb:11.8`            | The MariaDB sample, with the same 12 tables as MySQL. Profile `mariadb`.                                                                                                                                                                                                                                             |
-| `seed-mongodb`, `seed-rethinkdb`, `seed-mysql`, `seed-mariadb` | built from `sample-seed/` | Read every table from `sample-db` and write it into the matching sample, then exit. They skip a sample that already holds data.                                                                                                                                                                                      |
+| Service                                                        | Image                     | Role                                                                                                                                                                                                                                                                                              |
+| -------------------------------------------------------------- | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `dms`                                                          | `node:24-bookworm-slim`   | The DMS backend and the dashboard on [http://localhost:3001](http://localhost:3001). It loads `@antelopejs/dms`, which brings the builder, the MCP server and the mockups in development, the AI assistant (`@antelopejs/dms-assistant`), and the infrastructure modules they need. Nothing else. |
+| `mongo`                                                        | `mongo:9`                 | The DMS's own data: accounts, roles, settings. It is separate from the MongoDB sample.                                                                                                                                                                                                            |
+| `sample-db`                                                    | `postgres:17-alpine`      | The PostgreSQL sample, with 12 tables: customers, categories, products, coupons, orders, order items, payments, shipments, returns, reviews, support tickets, and subscriptions. It holds about 3,100 orders from May 2025 to October 2026. Every amount is an integer count of US cents.         |
+| `sample-mongodb`                                               | `mongo:9`                 | The MongoDB sample, with the same 12 tables as 12 collections. Profile `mongodb`.                                                                                                                                                                                                                 |
+| `sample-rethinkdb`                                             | `rethinkdb:2.4`           | The RethinkDB sample, with the same 12 tables. Profile `rethinkdb`.                                                                                                                                                                                                                               |
+| `sample-mysql`                                                 | `mysql:26.10`             | The MySQL sample, with the same 12 tables, their keys and their foreign keys. Profile `mysql`.                                                                                                                                                                                                    |
+| `sample-mariadb`                                               | `mariadb:13.1`            | The MariaDB sample, with the same 12 tables as MySQL. Profile `mariadb`.                                                                                                                                                                                                                          |
+| `seed-mongodb`, `seed-rethinkdb`, `seed-mysql`, `seed-mariadb` | built from `sample-seed/` | Read every table from `sample-db` and write it into the matching sample, then exit. They skip a sample that already holds data.                                                                                                                                                                   |
 
-The `dms` container mounts this repository. Code that the assistant writes lands in your project, and you can commit it. On Linux, the container writes as user 1000.
+The `dms` container mounts this repository. Code that the assistant writes lands in your project, and you can commit it. On Linux, the container writes as the user who owns the project folder.
 
 The stack uses placeholder secrets such as `jwtSecret: "dev"`, and its ports listen on `127.0.0.1`. The sample databases publish no port, except in [the host setup](#run-the-dms-without-docker), where `compose.host.yaml` publishes the ports of the MongoDB of the DMS and of every sample on `127.0.0.1` only. Keep the stack on your own machine.
 
@@ -161,10 +166,10 @@ The stack uses placeholder secrets such as `jwtSecret: "dev"`, and its ports lis
 
 ### Run the DMS without Docker
 
-The sample database still runs in Docker. Only the DMS runs on your machine. You need git, Docker with Compose v2, Node.js 24, and pnpm 10.33.0.
+The sample database still runs in Docker. Only the DMS runs on your machine. You need git, Docker with Compose v2, Node.js 24, and pnpm 10.34.10.
 
 - Node.js 24 is the version in `.nvmrc`.
-- pnpm 10.33.0 is the version that `packageManager` in `package.json` pins. Node.js 24 includes corepack, and `corepack enable` makes the `pnpm` command use that version.
+- pnpm 10.34.10 is the version that `packageManager` in `package.json` pins. Node.js 24 includes corepack, and `corepack enable` makes the `pnpm` command use that version.
 
 Create the project. The command skips the dependency install, so run `pnpm install` yourself:
 
@@ -212,12 +217,12 @@ docker compose -f compose.yaml -f compose.host.yaml --profile mongodb run --rm s
 
 Its connection string on your machine is:
 
-| Sample    | Connection string                                                         | Port variable           |
-| --------- | ------------------------------------------------------------------------- | ----------------------- |
-| MongoDB   | `mongodb://shop_reader:shop_reader@localhost:27018/shop?authSource=admin` | `SAMPLE_MONGODB_PORT`   |
-| RethinkDB | `rethinkdb://shop_reader:shop_reader@localhost:28015/shop`                | `SAMPLE_RETHINKDB_PORT` |
-| MySQL     | `mysql://shop_reader:shop_reader@localhost:3306/shop`                     | `SAMPLE_MYSQL_PORT`     |
-| MariaDB   | `mysql://shop_reader:shop_reader@localhost:3307/shop`                     | `SAMPLE_MARIADB_PORT`   |
+| Sample    | Connection string                                                                  | Port variable           |
+| --------- | ---------------------------------------------------------------------------------- | ----------------------- |
+| MongoDB   | `mongodb://shop_reader:shop_reader@localhost:27018/shop?authSource=admin`          | `SAMPLE_MONGODB_PORT`   |
+| RethinkDB | `rethinkdb://shop_reader:shop_reader@localhost:28015/shop`                         | `SAMPLE_RETHINKDB_PORT` |
+| MySQL     | `mysql://shop_reader:shop_reader@localhost:3306/shop?allowPublicKeyRetrieval=true` | `SAMPLE_MYSQL_PORT`     |
+| MariaDB   | `mysql://shop_reader:shop_reader@localhost:3307/shop`                              | `SAMPLE_MARIADB_PORT`   |
 
 Press `Ctrl` `C` in each terminal to stop the DMS. To stop the containers, run `docker compose -f compose.yaml -f compose.host.yaml down`.
 
@@ -233,7 +238,7 @@ To return to an empty DMS and fresh sample databases, stop the stack and delete 
 ```bash
 docker compose down -v
 git checkout -- antelope.config.ts
-rm -rf modules .env
+rm -rf modules mockups .env
 ```
 
 If you ran the DMS on your machine, stop it and run `docker compose -f compose.yaml -f compose.host.yaml down -v` instead of `docker compose down -v`.
