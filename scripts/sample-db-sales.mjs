@@ -387,6 +387,8 @@ function placeOrder(sales, catalog, time) {
     const shipment = buildShipment(order, sales.shipments.length + 1);
     sales.shipments.push(shipment);
     order.deliveredAt = shipment.delivered_at;
+    if (status === "shipped" && shipment.status === "delivered")
+      order.status = "delivered";
   }
 }
 

@@ -37,10 +37,13 @@ async function readShop(client) {
        ORDER BY array_position(i.indkey, a.attnum)`,
       [`public.${name}`],
     );
-    const { rows, fields } = await client.query(`SELECT * FROM public.${name}`);
+    const primaryKey = keys.map((key) => String(key.column_name));
+    const { rows, fields } = await client.query(
+      `SELECT * FROM public.${name} ORDER BY ${primaryKey.join(", ")}`,
+    );
     result.set(name, {
       rows,
-      primaryKey: keys.map((key) => String(key.column_name)),
+      primaryKey,
       integerKeys: fields
         .filter(
           (field) =>
@@ -54,6 +57,7 @@ async function readShop(client) {
 
 /**
  * Copies the shop tables into collections of the sample MongoDB and creates nothing else.
+ * Each collection holds the first rows of its table in key order, so its count is where a run that stopped resumes.
  * @param {Map<string, ShopTable>} shop The tables read from PostgreSQL.
  */
 async function seedMongo(shop) {
@@ -61,12 +65,16 @@ async function seedMongo(shop) {
   await client.connect();
   try {
     const db = client.db(database);
-    if ((await db.listCollections({ name: "customers" }).toArray()).length > 0)
-      return console.log("mongodb: already seeded");
     for (const [name, { rows }] of shop) {
-      for (let i = 0; i < rows.length; i += batchSize)
-        await db.collection(name).insertMany(rows.slice(i, i + batchSize));
-      console.log(`mongodb: ${name} ${rows.length}`);
+      const collection = db.collection(name);
+      const seeded = await collection.countDocuments();
+      for (let i = seeded; i < rows.length; i += batchSize)
+        await collection.insertMany(rows.slice(i, i + batchSize));
+      console.log(
+        seeded < rows.length
+          ? `mongodb: ${name} ${rows.length}`
+          : `mongodb: ${name} already seeded`,
+      );
     }
   } finally {
     await client.close();
@@ -90,6 +98,7 @@ function withStringKeys(row, integerKeys) {
 
 /**
  * Copies the shop tables into tables of the sample RethinkDB and gives the read-only account its grant.
+ * The grant comes last, so a sample that has it is complete, and a run that stopped before it writes the same rows over again.
  * @param {Map<string, ShopTable>} shop The tables read from PostgreSQL.
  */
 async function seedRethink(shop) {
@@ -99,15 +108,23 @@ async function seedRethink(shop) {
     port: 28015,
   });
   try {
+    const grants = await r
+      .db("rethinkdb")
+      .table("permissions")
+      .filter({ user: "shop_reader", database })
+      .count()
+      .run(connection);
+    if (grants > 0) return console.log("rethinkdb: already seeded");
     const databases = await r.dbList().run(connection);
-    if (databases.includes(database))
-      return console.log("rethinkdb: already seeded");
-    await r.dbCreate(database).run(connection);
+    if (!databases.includes(database))
+      await r.dbCreate(database).run(connection);
+    const tables = await r.db(database).tableList().run(connection);
     await Promise.all(
       [...shop].map(async ([name, { rows, primaryKey, integerKeys }]) => {
         const options =
           primaryKey.length === 1 ? { primaryKey: primaryKey[0] } : {};
-        await r.db(database).tableCreate(name, options).run(connection);
+        if (!tables.includes(name))
+          await r.db(database).tableCreate(name, options).run(connection);
         for (let i = 0; i < rows.length; i += batchSize)
           await r
             .db(database)
@@ -116,6 +133,7 @@ async function seedRethink(shop) {
               rows
                 .slice(i, i + batchSize)
                 .map((row) => withStringKeys(row, integerKeys)),
+              { conflict: "replace" },
             )
             .run(connection);
         console.log(`rethinkdb: ${name} ${rows.length}`);

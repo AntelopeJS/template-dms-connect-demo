@@ -24,10 +24,11 @@ ENV COREPACK_ENABLE_DOWNLOAD_PROMPT=0
 RUN corepack enable \
   && mkdir -p /app/node_modules /app/.antelope \
   && chown -R node:node /app /home/node
+WORKDIR /app
+COPY package.json ./
 USER node
-RUN corepack prepare pnpm@10.33.0 --activate
+RUN corepack install
 USER root
 ENV HOME=/home/node
-WORKDIR /app
 ENTRYPOINT ["sh", "docker/entrypoint.sh"]
 CMD ["sh", "docker/start.sh"]

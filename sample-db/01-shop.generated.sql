@@ -1864,44 +1864,44 @@ COPY customers (customer_id, email, full_name, country, segment, created_at) FRO
 \.
 
 COPY products (product_id, category_id, sku, name, unit_price, unit_cost, stock_quantity, reorder_level, rating_avg, is_active, created_at) FROM stdin;
-1	1	SKU-1001	Ethiopia Yirgacheffe 12 oz	1850	777	240	60	4.47	t	2025-03-01 00:00:00.000+00
-2	1	SKU-1002	Colombia Huila 12 oz	1700	714	310	60	4.3	t	2025-03-02 00:00:00.000+00
-3	1	SKU-1003	Guatemala Antigua 12 oz	1650	710	180	60	4.51	t	2025-03-03 00:00:00.000+00
-4	1	SKU-1004	Kenya AA 12 oz	1950	858	14	60	4.4	t	2025-03-04 00:00:00.000+00
-5	1	SKU-1005	Brazil Santos 12 oz	1400	560	420	80	4.13	t	2025-03-05 00:00:00.000+00
-6	1	SKU-1006	Sumatra Mandheling 12 oz	1600	672	150	50	4.07	t	2025-03-06 00:00:00.000+00
-7	1	SKU-1007	House Blend 12 oz	1350	513	520	100	4.3	t	2025-03-07 00:00:00.000+00
-8	1	SKU-1008	Espresso Roast 12 oz	1450	551	460	100	4.44	t	2025-03-08 00:00:00.000+00
-9	1	SKU-1009	Decaf Swiss Water 12 oz	1650	743	22	40	4.07	t	2025-03-09 00:00:00.000+00
-10	1	SKU-1010	Costa Rica Tarrazu 12 oz	1750	753	130	50	4.06	t	2025-03-10 00:00:00.000+00
-11	1	SKU-1011	Honduras Marcala 12 oz	1500	615	0	40	4.5	f	2025-03-11 00:00:00.000+00
-12	1	SKU-1012	Rwanda Bourbon 12 oz	1800	792	0	40	4.67	t	2025-03-12 00:00:00.000+00
-13	2	SKU-1013	House Blend ground 12 oz	1350	540	260	60	4.3	t	2025-03-13 00:00:00.000+00
-14	2	SKU-1014	Espresso ground 12 oz	1450	580	200	60	4.35	t	2025-03-14 00:00:00.000+00
-15	2	SKU-1015	Decaf ground 12 oz	1600	736	90	30	4	t	2025-03-15 00:00:00.000+00
-16	2	SKU-1016	Dark roast ground 12 oz	1400	560	140	50	4.1	t	2025-03-16 00:00:00.000+00
-17	2	SKU-1017	Cold brew coarse grind 12 oz	1500	615	170	50	4.19	t	2025-03-17 00:00:00.000+00
-18	3	SKU-1018	Home espresso machine	44900	26042	3	10	3.94	t	2025-03-18 00:00:00.000+00
-19	3	SKU-1019	Compact espresso machine	29900	17043	36	10	4.41	t	2025-03-19 00:00:00.000+00
-20	3	SKU-1020	Pro espresso machine	89900	53940	12	5	3.17	t	2025-03-20 00:00:00.000+00
-21	3	SKU-1021	Burr grinder	12900	6708	64	15	4.41	t	2025-03-21 00:00:00.000+00
-22	3	SKU-1022	Hand grinder	7900	3950	0	20	3.76	t	2025-03-22 00:00:00.000+00
-23	3	SKU-1023	Electric kettle	6900	3450	48	15	4.71	t	2025-03-23 00:00:00.000+00
-24	3	SKU-1024	Moka pot	3900	1872	0	15	4.38	f	2025-03-24 00:00:00.000+00
-25	4	SKU-1025	Pour-over dripper	2800	1260	110	30	4.03	t	2025-03-25 00:00:00.000+00
-26	4	SKU-1026	Paper filters 100 count	900	315	380	100	4.42	t	2025-03-26 00:00:00.000+00
-27	4	SKU-1027	Digital coffee scale	4500	2250	52	15	4.15	t	2025-03-27 00:00:00.000+00
-28	4	SKU-1028	Milk frother	2500	1125	75	20	4.29	t	2025-03-28 00:00:00.000+00
-29	4	SKU-1029	Cleaning tablets	1200	360	140	40	4.25	t	2025-03-29 00:00:00.000+00
-30	4	SKU-1030	Cold brew bottle	3200	1440	60	20	4.46	t	2025-03-30 00:00:00.000+00
-31	4	SKU-1031	Espresso tamper	2900	1305	4	15	4.61	t	2025-03-31 00:00:00.000+00
-32	4	SKU-1032	Knock box	2400	1080	33	10	4.2	t	2025-04-01 00:00:00.000+00
-33	5	SKU-1033	Ceramic mug	1600	560	210	50	4.15	t	2025-04-02 00:00:00.000+00
-34	5	SKU-1034	Travel tumbler	2900	1160	85	25	4.08	t	2025-04-03 00:00:00.000+00
-35	5	SKU-1035	Canvas tote bag	1800	540	120	30	4.47	t	2025-04-04 00:00:00.000+00
-36	6	SKU-1036	Sampler gift box	4200	1890	70	25	4.55	t	2025-04-05 00:00:00.000+00
-37	6	SKU-1037	Tasting set	3600	1620	55	20	4.48	t	2025-04-06 00:00:00.000+00
-38	6	SKU-1038	Holiday gift box	5500	2475	11	30	4.29	t	2025-04-07 00:00:00.000+00
+1	1	SKU-1001	Ethiopia Yirgacheffe 12 oz	1850	777	240	60	4.33	t	2025-03-01 00:00:00.000+00
+2	1	SKU-1002	Colombia Huila 12 oz	1700	714	310	60	4.14	t	2025-03-02 00:00:00.000+00
+3	1	SKU-1003	Guatemala Antigua 12 oz	1650	710	180	60	4.18	t	2025-03-03 00:00:00.000+00
+4	1	SKU-1004	Kenya AA 12 oz	1950	858	14	60	4.31	t	2025-03-04 00:00:00.000+00
+5	1	SKU-1005	Brazil Santos 12 oz	1400	560	420	80	3.79	t	2025-03-05 00:00:00.000+00
+6	1	SKU-1006	Sumatra Mandheling 12 oz	1600	672	150	50	4.2	t	2025-03-06 00:00:00.000+00
+7	1	SKU-1007	House Blend 12 oz	1350	513	520	100	4.32	t	2025-03-07 00:00:00.000+00
+8	1	SKU-1008	Espresso Roast 12 oz	1450	551	460	100	4.37	t	2025-03-08 00:00:00.000+00
+9	1	SKU-1009	Decaf Swiss Water 12 oz	1650	743	22	40	4.48	t	2025-03-09 00:00:00.000+00
+10	1	SKU-1010	Costa Rica Tarrazu 12 oz	1750	753	130	50	4.33	t	2025-03-10 00:00:00.000+00
+11	1	SKU-1011	Honduras Marcala 12 oz	1500	615	0	40	4	f	2025-03-11 00:00:00.000+00
+12	1	SKU-1012	Rwanda Bourbon 12 oz	1800	792	0	40	4.29	t	2025-03-12 00:00:00.000+00
+13	2	SKU-1013	House Blend ground 12 oz	1350	540	260	60	4.11	t	2025-03-13 00:00:00.000+00
+14	2	SKU-1014	Espresso ground 12 oz	1450	580	200	60	4.3	t	2025-03-14 00:00:00.000+00
+15	2	SKU-1015	Decaf ground 12 oz	1600	736	90	30	4.33	t	2025-03-15 00:00:00.000+00
+16	2	SKU-1016	Dark roast ground 12 oz	1400	560	140	50	4.22	t	2025-03-16 00:00:00.000+00
+17	2	SKU-1017	Cold brew coarse grind 12 oz	1500	615	170	50	4.05	t	2025-03-17 00:00:00.000+00
+18	3	SKU-1018	Home espresso machine	44900	26042	3	10	4.54	t	2025-03-18 00:00:00.000+00
+19	3	SKU-1019	Compact espresso machine	29900	17043	36	10	4.44	t	2025-03-19 00:00:00.000+00
+20	3	SKU-1020	Pro espresso machine	89900	53940	12	5	3.83	t	2025-03-20 00:00:00.000+00
+21	3	SKU-1021	Burr grinder	12900	6708	64	15	4.33	t	2025-03-21 00:00:00.000+00
+22	3	SKU-1022	Hand grinder	7900	3950	0	20	3.87	t	2025-03-22 00:00:00.000+00
+23	3	SKU-1023	Electric kettle	6900	3450	48	15	4.52	t	2025-03-23 00:00:00.000+00
+24	3	SKU-1024	Moka pot	3900	1872	0	15	4.67	f	2025-03-24 00:00:00.000+00
+25	4	SKU-1025	Pour-over dripper	2800	1260	110	30	4.29	t	2025-03-25 00:00:00.000+00
+26	4	SKU-1026	Paper filters 100 count	900	315	380	100	4.34	t	2025-03-26 00:00:00.000+00
+27	4	SKU-1027	Digital coffee scale	4500	2250	52	15	4.77	t	2025-03-27 00:00:00.000+00
+28	4	SKU-1028	Milk frother	2500	1125	75	20	4.23	t	2025-03-28 00:00:00.000+00
+29	4	SKU-1029	Cleaning tablets	1200	360	140	40	4.36	t	2025-03-29 00:00:00.000+00
+30	4	SKU-1030	Cold brew bottle	3200	1440	60	20	4.29	t	2025-03-30 00:00:00.000+00
+31	4	SKU-1031	Espresso tamper	2900	1305	4	15	4.69	t	2025-03-31 00:00:00.000+00
+32	4	SKU-1032	Knock box	2400	1080	33	10	3.89	t	2025-04-01 00:00:00.000+00
+33	5	SKU-1033	Ceramic mug	1600	560	210	50	4.42	t	2025-04-02 00:00:00.000+00
+34	5	SKU-1034	Travel tumbler	2900	1160	85	25	4.48	t	2025-04-03 00:00:00.000+00
+35	5	SKU-1035	Canvas tote bag	1800	540	120	30	4.13	t	2025-04-04 00:00:00.000+00
+36	6	SKU-1036	Sampler gift box	4200	1890	70	25	4.42	t	2025-04-05 00:00:00.000+00
+37	6	SKU-1037	Tasting set	3600	1620	55	20	4.68	t	2025-04-06 00:00:00.000+00
+38	6	SKU-1038	Holiday gift box	5500	2475	11	30	4.47	t	2025-04-07 00:00:00.000+00
 \.
 
 COPY coupons (coupon_id, code, description, discount_percent, starts_at, expires_at, is_active, times_redeemed) FROM stdin;
@@ -4872,20 +4872,20 @@ COPY orders (order_id, customer_id, coupon_id, status, channel, subtotal_amount,
 2949	1656	1	delivered	web	2800	280	595	3115	2026-10-23 22:15:38.000+00
 2950	1657	\N	delivered	marketplace	1850	0	595	2445	2026-10-24 14:12:44.000+00
 2951	121	\N	delivered	marketplace	5600	0	0	5600	2026-10-24 14:32:26.000+00
-2952	512	11	shipped	marketplace	4300	430	595	4465	2026-10-24 14:49:59.000+00
+2952	512	11	delivered	marketplace	4300	430	595	4465	2026-10-24 14:49:59.000+00
 2953	716	\N	delivered	marketplace	2500	0	595	3095	2026-10-24 22:38:32.000+00
 2954	1658	\N	delivered	web	5100	0	0	5100	2026-10-25 12:16:14.000+00
 2955	451	12	delivered	web	7900	790	0	7110	2026-10-25 12:28:38.000+00
-2956	757	12	shipped	web	1650	165	595	2080	2026-10-25 14:01:25.000+00
-2957	1659	1	shipped	web	7000	700	0	6300	2026-10-25 18:09:02.000+00
+2956	757	12	delivered	web	1650	165	595	2080	2026-10-25 14:01:25.000+00
+2957	1659	1	delivered	web	7000	700	0	6300	2026-10-25 18:09:02.000+00
 2958	1660	\N	delivered	retail	20050	0	0	20050	2026-10-25 18:37:41.000+00
-2959	1661	\N	shipped	web	3600	0	595	4195	2026-10-25 20:37:47.000+00
-2960	1662	12	shipped	marketplace	4150	415	595	4330	2026-10-25 20:41:56.000+00
-2961	1663	\N	shipped	web	1800	0	595	2395	2026-10-25 22:35:28.000+00
+2959	1661	\N	delivered	web	3600	0	595	4195	2026-10-25 20:37:47.000+00
+2960	1662	12	delivered	marketplace	4150	415	595	4330	2026-10-25 20:41:56.000+00
+2961	1663	\N	delivered	web	1800	0	595	2395	2026-10-25 22:35:28.000+00
 2962	1126	\N	delivered	marketplace	16650	0	0	16650	2026-10-25 22:40:05.000+00
-2963	321	\N	shipped	web	1350	0	595	1945	2026-10-26 08:14:39.000+00
-2964	1664	12	shipped	marketplace	2800	280	595	3115	2026-10-26 08:30:09.000+00
-2965	259	\N	shipped	retail	34500	0	0	34500	2026-10-26 12:33:03.000+00
+2963	321	\N	delivered	web	1350	0	595	1945	2026-10-26 08:14:39.000+00
+2964	1664	12	delivered	marketplace	2800	280	595	3115	2026-10-26 08:30:09.000+00
+2965	259	\N	delivered	retail	34500	0	0	34500	2026-10-26 12:33:03.000+00
 2966	1665	\N	shipped	retail	12150	0	0	12150	2026-10-26 12:34:26.000+00
 2967	1169	12	delivered	marketplace	3400	340	595	3655	2026-10-26 12:46:47.000+00
 2968	1666	11	delivered	web	4500	450	595	4645	2026-10-26 12:57:06.000+00
@@ -16497,1804 +16497,1799 @@ COPY returns (return_id, order_id, reason, status, refund_amount, created_at) FR
 \.
 
 COPY reviews (review_id, product_id, customer_id, rating, title, body, created_at) FROM stdin;
-1	23	41	1	Would not buy again	Broke after a few weeks.	2025-05-21 05:26:12.000+00
-2	21	46	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-05-28 18:41:28.000+00
-3	3	47	4	Great, small nitpicks	Would recommend with a small caveat.	2025-05-15 15:46:59.000+00
-4	36	48	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-05-12 01:01:05.000+00
-5	25	49	4	Solid choice	Good value and easy to use.	2025-05-13 14:05:54.000+00
-6	22	52	3	It is fine	Some days great, some days flat.	2025-05-13 13:38:16.000+00
-7	14	55	5	Does exactly what I hoped	I have already ordered it again.	2025-05-30 14:19:39.000+00
-8	13	57	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-05-27 19:19:44.000+00
-9	9	58	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-05-26 04:43:42.000+00
-10	17	61	5	Worth every dollar	I have already ordered it again.	2025-06-02 11:29:36.000+00
-11	14	63	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-05-24 01:50:33.000+00
-12	25	61	3	It is fine	Some days great, some days flat.	2025-05-13 00:17:23.000+00
-13	31	62	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-05-17 07:57:42.000+00
-14	2	70	2	Could be better	Quality did not match the price.	2025-05-26 22:25:07.000+00
-15	25	71	1	Would not buy again	Broke after a few weeks.	2025-05-25 00:00:44.000+00
-16	19	71	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-06-04 00:00:44.000+00
-17	17	72	4	Great, small nitpicks	Would recommend with a small caveat.	2025-05-27 09:07:55.000+00
-18	13	68	3	It is fine	Does the job but nothing special.	2025-05-20 02:43:08.000+00
-19	26	75	5	Does exactly what I hoped	I have already ordered it again.	2025-05-24 00:04:16.000+00
-20	24	41	4	Happy with it	Tastes great, shipping took a little long.	2025-05-30 13:21:35.000+00
-21	7	76	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-05-22 09:19:14.000+00
-22	28	80	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-06-01 05:43:19.000+00
-23	2	48	5	Worth every dollar	I have already ordered it again.	2025-05-25 07:23:59.000+00
-24	29	83	5	Best coffee I have bought	I have already ordered it again.	2025-06-08 18:54:35.000+00
-25	5	61	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-05-31 23:00:30.000+00
-26	37	84	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-06-08 23:25:07.000+00
-27	5	66	4	Happy with it	Good value and easy to use.	2025-06-13 18:13:23.000+00
-28	24	88	4	Happy with it	Would recommend with a small caveat.	2025-05-31 18:27:55.000+00
-29	17	91	1	Stopped working	Support was slow and the product was faulty.	2025-05-29 11:14:24.000+00
-30	8	92	5	Worth every dollar	I have already ordered it again.	2025-06-01 06:07:13.000+00
-31	8	82	2	Disappointing	Quality did not match the price.	2025-06-09 15:03:33.000+00
-32	13	82	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-06-16 15:03:33.000+00
-33	7	94	3	Average	Does the job but nothing special.	2025-06-14 04:28:59.000+00
-34	8	49	4	Great, small nitpicks	Good value and easy to use.	2025-06-23 00:59:49.000+00
-35	17	101	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-06-21 07:00:15.000+00
-36	5	103	3	Average	Some days great, some days flat.	2025-06-21 10:52:22.000+00
-37	7	103	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-06-16 10:52:22.000+00
-38	7	106	2	Disappointing	Quality did not match the price.	2025-06-10 00:10:42.000+00
-39	6	102	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-06-07 23:45:50.000+00
-40	27	102	3	Average	Does the job but nothing special.	2025-06-01 23:45:50.000+00
-41	25	102	5	Worth every dollar	I have already ordered it again.	2025-06-04 23:45:50.000+00
-42	7	88	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-06-14 09:18:14.000+00
-43	1	104	5	Best coffee I have bought	I have already ordered it again.	2025-06-04 05:44:28.000+00
-44	17	102	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-06-06 12:07:27.000+00
-45	8	54	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-06-29 12:20:48.000+00
-46	16	114	1	Stopped working	Support was slow and the product was faulty.	2025-06-25 17:55:13.000+00
-47	7	118	2	Not what I expected	Quality did not match the price.	2025-06-16 04:28:43.000+00
-48	22	72	4	Solid choice	Tastes great, shipping took a little long.	2025-06-18 06:41:48.000+00
-49	26	72	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-06-18 06:41:48.000+00
-50	27	120	4	Very good	Would recommend with a small caveat.	2025-06-29 20:34:26.000+00
-51	1	121	4	Solid choice	Good value and easy to use.	2025-06-15 18:30:39.000+00
-52	5	121	5	Worth every dollar	I have already ordered it again.	2025-06-23 18:30:39.000+00
-53	23	118	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-06-30 02:29:22.000+00
-54	10	118	1	Stopped working	Support was slow and the product was faulty.	2025-06-24 02:29:22.000+00
-55	4	128	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-06-30 13:30:30.000+00
-56	36	130	4	Great, small nitpicks	Would recommend with a small caveat.	2025-06-23 02:07:43.000+00
-57	19	49	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-07-01 03:02:19.000+00
-58	34	133	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-06-24 06:56:52.000+00
-59	30	52	4	Very good	Good value and easy to use.	2025-06-24 06:27:13.000+00
-60	7	130	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-06-30 19:31:59.000+00
-61	1	21	3	Average	Some days great, some days flat.	2025-06-18 03:15:24.000+00
-62	25	141	4	Very good	Would recommend with a small caveat.	2025-06-22 09:04:31.000+00
-63	4	88	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-07-07 03:08:17.000+00
-64	34	146	3	Average	Some days great, some days flat.	2025-06-25 06:56:19.000+00
-65	26	146	4	Solid choice	Good value and easy to use.	2025-06-17 06:56:19.000+00
-66	8	151	4	Solid choice	Would recommend with a small caveat.	2025-06-21 20:19:22.000+00
-67	12	45	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-07-04 16:42:09.000+00
-68	26	153	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-07-04 14:12:08.000+00
-69	2	157	4	Very good	Good value and easy to use.	2025-07-07 07:14:02.000+00
-70	35	159	5	Does exactly what I hoped	I have already ordered it again.	2025-07-12 22:30:30.000+00
-71	29	159	5	Best coffee I have bought	I have already ordered it again.	2025-06-27 22:30:30.000+00
-72	27	121	4	Great, small nitpicks	Good value and easy to use.	2025-07-07 04:48:10.000+00
-73	12	162	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-07-13 23:16:19.000+00
-74	16	118	4	Happy with it	Would recommend with a small caveat.	2025-07-08 03:54:41.000+00
-75	17	118	4	Great, small nitpicks	Good value and easy to use.	2025-07-12 03:54:41.000+00
-76	35	118	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-06-26 03:54:41.000+00
-77	8	164	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-06-23 04:19:45.000+00
-78	30	149	3	Okay for the price	Some days great, some days flat.	2025-07-11 07:50:01.000+00
-79	35	161	5	Worth every dollar	I have already ordered it again.	2025-07-11 21:14:54.000+00
-80	5	174	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-07-09 13:57:31.000+00
-81	1	84	5	Does exactly what I hoped	I have already ordered it again.	2025-06-30 05:23:40.000+00
-82	26	64	4	Very good	Good value and easy to use.	2025-07-04 01:35:39.000+00
-83	17	64	5	Best coffee I have bought	I have already ordered it again.	2025-06-30 01:35:39.000+00
-84	19	181	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-07-19 16:49:22.000+00
-85	30	159	4	Solid choice	Good value and easy to use.	2025-07-04 19:26:21.000+00
-86	2	51	4	Great, small nitpicks	Tastes great, shipping took a little long.	2025-07-24 20:59:41.000+00
-87	27	184	4	Solid choice	Would recommend with a small caveat.	2025-07-24 14:06:27.000+00
-88	18	187	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-07-19 16:39:12.000+00
-89	5	188	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-07-04 09:13:18.000+00
-90	1	189	1	Stopped working	Broke after a few weeks.	2025-07-17 19:52:26.000+00
-91	2	113	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-07-06 17:17:33.000+00
-92	33	113	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-07-16 17:17:33.000+00
-93	1	22	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-08-01 08:33:51.000+00
-94	17	190	3	Average	Some days great, some days flat.	2025-07-13 22:00:05.000+00
-95	28	181	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-07-24 05:11:58.000+00
-96	2	192	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-07-29 03:36:49.000+00
-97	2	195	3	Okay for the price	Some days great, some days flat.	2025-07-22 00:09:25.000+00
-98	13	78	3	Okay for the price	Does the job but nothing special.	2025-07-24 17:34:18.000+00
-99	34	190	4	Solid choice	Tastes great, shipping took a little long.	2025-08-01 09:57:56.000+00
-100	34	74	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2025-08-06 07:18:11.000+00
-101	27	74	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-07-19 07:18:11.000+00
-102	25	205	3	It is fine	Does the job but nothing special.	2025-07-27 15:55:26.000+00
-103	24	49	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-07-29 23:48:08.000+00
-104	29	201	2	Disappointing	Needed a lot of tweaking to get a decent result.	2025-07-14 02:37:44.000+00
-105	6	201	4	Happy with it	Good value and easy to use.	2025-07-22 02:37:44.000+00
-106	19	208	2	Not what I expected	Quality did not match the price.	2025-08-05 11:16:51.000+00
-107	26	114	4	Very good	Would recommend with a small caveat.	2025-08-12 22:50:55.000+00
-108	3	114	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-08-10 22:50:55.000+00
-109	30	117	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-08-09 14:42:11.000+00
-110	25	69	4	Very good	Would recommend with a small caveat.	2025-08-04 22:28:21.000+00
-111	34	213	4	Very good	Would recommend with a small caveat.	2025-07-28 08:39:17.000+00
-112	21	21	3	Average	Some days great, some days flat.	2025-07-27 03:36:07.000+00
-113	12	214	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-07-22 00:54:42.000+00
-114	5	216	4	Happy with it	Good value and easy to use.	2025-07-31 08:09:56.000+00
-115	14	176	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-08-01 14:56:48.000+00
-116	1	176	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-08-01 14:56:48.000+00
-117	31	164	4	Solid choice	Tastes great, shipping took a little long.	2025-08-02 16:05:43.000+00
-118	14	145	5	Best coffee I have bought	I have already ordered it again.	2025-08-02 16:34:47.000+00
-119	19	219	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-07-30 15:31:05.000+00
-120	16	221	3	Average	Some days great, some days flat.	2025-07-23 01:32:18.000+00
-121	3	208	5	Best coffee I have bought	I have already ordered it again.	2025-07-26 17:25:06.000+00
-122	10	156	5	Best coffee I have bought	I have already ordered it again.	2025-08-07 11:56:00.000+00
-123	29	171	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-08-04 02:51:13.000+00
-124	7	229	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-08-09 06:11:39.000+00
-125	26	145	5	Worth every dollar	I have already ordered it again.	2025-08-02 22:14:11.000+00
-126	22	167	3	It is fine	Does the job but nothing special.	2025-08-09 03:43:24.000+00
-127	1	231	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-08-09 00:37:50.000+00
-128	19	233	5	Best coffee I have bought	I have already ordered it again.	2025-08-09 23:04:22.000+00
-129	25	132	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-08-08 04:59:17.000+00
-130	6	239	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-08-05 01:28:22.000+00
-131	6	66	5	Does exactly what I hoped	I have already ordered it again.	2025-08-23 15:32:54.000+00
-132	27	236	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-08-22 20:13:43.000+00
-133	5	243	4	Very good	Good value and easy to use.	2025-08-21 00:53:28.000+00
-134	2	232	4	Happy with it	Tastes great, shipping took a little long.	2025-08-23 12:09:49.000+00
-135	35	232	4	Great, small nitpicks	Tastes great, shipping took a little long.	2025-08-21 12:09:49.000+00
-136	7	245	4	Very good	Tastes great, shipping took a little long.	2025-08-13 09:06:44.000+00
-137	16	248	3	Okay for the price	Some days great, some days flat.	2025-08-28 03:51:07.000+00
-138	30	250	5	Best coffee I have bought	I have already ordered it again.	2025-08-18 06:17:48.000+00
-139	31	251	5	Does exactly what I hoped	I have already ordered it again.	2025-08-27 05:27:44.000+00
-140	17	222	4	Great, small nitpicks	Would recommend with a small caveat.	2025-08-20 12:44:13.000+00
-141	14	255	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-08-20 00:52:15.000+00
-142	29	257	5	Does exactly what I hoped	I have already ordered it again.	2025-08-28 21:37:14.000+00
-143	4	259	3	Average	Does the job but nothing special.	2025-08-19 18:30:47.000+00
-144	32	206	4	Solid choice	Tastes great, shipping took a little long.	2025-08-24 08:10:38.000+00
-145	33	110	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-08-20 10:21:37.000+00
-146	3	263	4	Solid choice	Good value and easy to use.	2025-09-02 10:37:38.000+00
-147	10	264	4	Happy with it	Tastes great, shipping took a little long.	2025-08-27 21:46:58.000+00
-148	2	265	5	Does exactly what I hoped	I have already ordered it again.	2025-08-22 03:16:59.000+00
-149	20	271	4	Great, small nitpicks	Good value and easy to use.	2025-08-23 12:01:29.000+00
-150	33	220	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-08-22 20:41:14.000+00
-151	34	152	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-08-19 14:49:38.000+00
-152	16	276	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-09-02 07:38:42.000+00
-153	7	276	5	Best coffee I have bought	I have already ordered it again.	2025-09-10 07:38:42.000+00
-154	1	204	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-08-24 11:22:31.000+00
-155	25	277	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-08-31 16:18:46.000+00
-156	2	281	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-09-02 02:19:27.000+00
-157	2	283	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-09-04 18:42:41.000+00
-158	19	58	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-09-11 01:40:27.000+00
-159	3	58	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-09-01 17:11:55.000+00
-160	19	285	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-08-31 23:37:36.000+00
-161	11	285	4	Happy with it	Good value and easy to use.	2025-09-13 23:37:36.000+00
-162	7	286	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2025-08-31 23:11:22.000+00
-163	7	287	5	Does exactly what I hoped	I have already ordered it again.	2025-09-03 10:04:08.000+00
-164	4	289	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-09-21 12:25:04.000+00
-165	5	290	4	Solid choice	Tastes great, shipping took a little long.	2025-08-29 09:57:03.000+00
-166	1	292	4	Happy with it	Tastes great, shipping took a little long.	2025-09-02 15:44:39.000+00
-167	14	295	4	Happy with it	Good value and easy to use.	2025-09-08 22:55:10.000+00
-168	28	296	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-09-06 12:20:42.000+00
-169	9	297	3	It is fine	Some days great, some days flat.	2025-09-06 07:07:28.000+00
-170	8	299	5	Worth every dollar	I have already ordered it again.	2025-09-04 07:02:08.000+00
-171	13	60	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-09-08 05:10:33.000+00
-172	2	302	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-09-13 00:55:09.000+00
-173	29	99	4	Very good	Would recommend with a small caveat.	2025-09-20 18:18:12.000+00
-174	31	307	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-09-02 00:01:51.000+00
-175	29	235	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-09-12 14:55:08.000+00
-176	28	309	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-09-18 00:05:44.000+00
-177	26	310	5	Does exactly what I hoped	I have already ordered it again.	2025-09-15 18:14:11.000+00
-178	18	114	1	Stopped working	Broke after a few weeks.	2025-09-06 00:19:42.000+00
-179	1	312	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-09-10 21:48:22.000+00
-180	17	313	4	Very good	Would recommend with a small caveat.	2025-09-22 12:59:23.000+00
-181	21	238	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-09-12 21:41:35.000+00
-182	4	184	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-09-06 12:16:39.000+00
-183	9	75	4	Very good	Tastes great, shipping took a little long.	2025-09-22 02:23:56.000+00
-184	23	317	5	Best coffee I have bought	I have already ordered it again.	2025-09-08 05:48:36.000+00
-185	17	303	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-09-17 15:40:57.000+00
-186	1	320	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-09-17 23:01:59.000+00
-187	28	132	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-09-22 00:34:32.000+00
-188	28	322	5	Does exactly what I hoped	I have already ordered it again.	2025-09-08 07:58:15.000+00
-189	4	323	3	It is fine	Some days great, some days flat.	2025-09-14 01:30:37.000+00
-190	18	323	2	Not what I expected	Quality did not match the price.	2025-09-11 01:30:37.000+00
-191	34	194	3	It is fine	Does the job but nothing special.	2025-09-23 10:07:57.000+00
-192	19	162	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-09-14 10:44:12.000+00
-193	34	329	4	Very good	Tastes great, shipping took a little long.	2025-09-27 10:59:17.000+00
-194	36	332	5	Does exactly what I hoped	I have already ordered it again.	2025-09-29 18:04:44.000+00
-195	2	334	1	Would not buy again	Support was slow and the product was faulty.	2025-09-17 20:16:53.000+00
-196	22	335	1	Would not buy again	Broke after a few weeks.	2025-09-28 22:09:32.000+00
-197	26	336	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-09-23 07:23:42.000+00
-198	25	66	3	Okay for the price	Does the job but nothing special.	2025-09-15 21:35:45.000+00
-199	33	343	5	Best coffee I have bought	I have already ordered it again.	2025-10-01 00:14:21.000+00
-200	8	344	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-09-28 22:44:20.000+00
-201	6	345	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-10-12 08:46:20.000+00
-202	36	345	5	Does exactly what I hoped	I have already ordered it again.	2025-09-22 08:46:20.000+00
-203	21	264	5	Does exactly what I hoped	I have already ordered it again.	2025-09-28 09:40:07.000+00
-204	1	69	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-10-01 16:02:07.000+00
-205	34	311	3	Average	Some days great, some days flat.	2025-10-14 16:10:00.000+00
-206	24	352	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-09-24 13:47:20.000+00
-207	3	75	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-09-24 07:44:12.000+00
-208	32	66	4	Very good	Good value and easy to use.	2025-10-17 06:18:50.000+00
-209	2	359	5	Best coffee I have bought	I have already ordered it again.	2025-10-09 20:27:11.000+00
-210	3	361	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-10-04 10:13:24.000+00
-211	30	162	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-10-03 23:17:01.000+00
-212	24	162	4	Great, small nitpicks	Good value and easy to use.	2025-10-16 23:17:01.000+00
-213	1	101	2	Disappointing	Quality did not match the price.	2025-10-07 02:35:56.000+00
-214	5	314	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-10-07 19:49:47.000+00
-215	7	225	5	Best coffee I have bought	I have already ordered it again.	2025-10-18 06:28:56.000+00
-216	8	331	5	Best coffee I have bought	I have already ordered it again.	2025-10-12 01:27:33.000+00
-217	1	159	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-10-21 10:03:20.000+00
-218	30	213	4	Solid choice	Good value and easy to use.	2025-10-18 23:25:21.000+00
-219	13	98	3	Average	Some days great, some days flat.	2025-10-10 06:50:46.000+00
-220	5	222	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-10-21 22:11:04.000+00
-221	8	84	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-10-21 03:15:50.000+00
-222	10	373	3	It is fine	Does the job but nothing special.	2025-11-02 10:45:52.000+00
-223	22	374	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-11-03 22:36:22.000+00
-224	7	375	3	Okay for the price	Some days great, some days flat.	2025-10-09 17:44:33.000+00
-225	33	283	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-10-27 20:51:30.000+00
-226	1	376	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-10-10 08:38:21.000+00
-227	8	176	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-10-18 05:16:31.000+00
-228	11	379	4	Very good	Good value and easy to use.	2025-10-14 17:36:43.000+00
-229	26	382	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-10-27 16:03:39.000+00
-230	13	383	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-10-14 12:10:09.000+00
-231	7	197	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-10-13 07:17:54.000+00
-232	8	393	3	Average	Some days great, some days flat.	2025-11-04 22:00:23.000+00
-233	6	339	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2025-10-26 06:45:59.000+00
-234	14	259	5	Worth every dollar	I have already ordered it again.	2025-10-29 05:50:04.000+00
-235	17	327	4	Very good	Would recommend with a small caveat.	2025-10-25 11:22:19.000+00
-236	22	327	4	Happy with it	Good value and easy to use.	2025-10-21 11:22:19.000+00
-237	25	300	1	Poor quality	Broke after a few weeks.	2025-11-05 08:31:42.000+00
-238	13	122	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-11-05 23:05:13.000+00
-239	37	398	5	Worth every dollar	I have already ordered it again.	2025-10-16 10:29:28.000+00
-240	28	398	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-10-16 10:29:28.000+00
-241	37	400	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-10-19 21:26:24.000+00
-242	23	401	5	Does exactly what I hoped	I have already ordered it again.	2025-11-10 10:17:17.000+00
-243	4	403	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-11-11 23:47:49.000+00
-244	8	404	4	Very good	Would recommend with a small caveat.	2025-11-13 05:22:49.000+00
-245	4	404	5	Does exactly what I hoped	I have already ordered it again.	2025-10-28 05:22:49.000+00
-246	10	217	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-11-10 03:18:52.000+00
-247	37	407	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-11-09 06:23:05.000+00
-248	23	409	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-11-06 06:48:53.000+00
-249	14	341	4	Happy with it	Good value and easy to use.	2025-11-09 06:05:41.000+00
-250	13	382	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-11-17 11:25:03.000+00
-251	36	422	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-10-28 22:53:23.000+00
-252	33	63	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-11-12 20:01:19.000+00
-253	33	424	2	Could be better	Quality did not match the price.	2025-11-13 18:36:10.000+00
-254	26	424	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-11-06 18:36:10.000+00
-255	29	426	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-11-12 00:02:29.000+00
-256	2	241	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-11-01 23:07:33.000+00
-257	15	68	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-10-30 22:42:10.000+00
-258	20	432	2	Could be better	Quality did not match the price.	2025-11-21 21:14:42.000+00
-259	33	434	4	Solid choice	Tastes great, shipping took a little long.	2025-11-03 07:26:17.000+00
-260	7	344	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-11-24 17:05:13.000+00
-261	16	266	3	Okay for the price	Does the job but nothing special.	2025-11-09 22:07:56.000+00
-262	7	436	4	Solid choice	Good value and easy to use.	2025-11-13 11:13:03.000+00
-263	11	115	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-11-16 17:30:02.000+00
-264	34	437	5	Does exactly what I hoped	I have already ordered it again.	2025-11-16 18:59:26.000+00
-265	31	272	2	Disappointing	Quality did not match the price.	2025-11-17 04:02:54.000+00
-266	26	302	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-11-21 21:14:26.000+00
-267	26	367	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-11-17 23:14:03.000+00
-268	22	367	1	Would not buy again	Support was slow and the product was faulty.	2025-11-09 23:14:03.000+00
-269	11	441	4	Very good	Would recommend with a small caveat.	2025-11-22 20:51:55.000+00
-270	27	310	5	Best coffee I have bought	I have already ordered it again.	2025-11-22 02:10:31.000+00
-271	37	447	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-11-05 02:32:08.000+00
-272	17	445	3	It is fine	Some days great, some days flat.	2025-11-30 01:11:53.000+00
-273	30	450	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-11-25 05:48:41.000+00
-274	35	451	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-11-28 23:19:16.000+00
-275	10	451	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-11-24 23:19:16.000+00
-276	4	458	3	Okay for the price	Does the job but nothing special.	2025-11-27 02:43:56.000+00
-277	36	76	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-11-11 06:06:15.000+00
-278	1	56	3	Average	Some days great, some days flat.	2025-11-12 12:34:34.000+00
-279	3	56	5	Best coffee I have bought	I have already ordered it again.	2025-11-20 12:34:34.000+00
-280	25	461	5	Worth every dollar	I have already ordered it again.	2025-11-17 01:07:59.000+00
-281	10	202	5	Does exactly what I hoped	I have already ordered it again.	2025-11-14 15:43:47.000+00
-282	7	390	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-11-14 10:37:09.000+00
-283	5	117	4	Solid choice	Good value and easy to use.	2025-11-18 13:25:57.000+00
-284	36	117	4	Solid choice	Tastes great, shipping took a little long.	2025-11-20 13:25:57.000+00
-285	19	466	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-11-28 18:34:40.000+00
-286	28	466	4	Very good	Good value and easy to use.	2025-11-12 18:34:40.000+00
-287	7	467	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-11-12 21:06:47.000+00
-288	36	468	3	Okay for the price	Does the job but nothing special.	2025-11-10 00:35:56.000+00
-289	36	470	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-12-04 09:52:37.000+00
-290	37	41	5	Does exactly what I hoped	I have already ordered it again.	2025-11-28 12:37:53.000+00
-291	19	462	4	Great, small nitpicks	Tastes great, shipping took a little long.	2025-11-21 08:24:06.000+00
-292	23	473	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-11-26 00:14:23.000+00
-293	26	474	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-11-21 10:07:41.000+00
-294	11	475	4	Great, small nitpicks	Good value and easy to use.	2025-12-03 06:24:50.000+00
-295	1	61	5	Best coffee I have bought	I have already ordered it again.	2025-11-15 23:22:55.000+00
-296	7	477	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-11-25 23:34:29.000+00
-297	31	287	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-11-19 13:21:15.000+00
-298	18	481	4	Great, small nitpicks	Good value and easy to use.	2025-11-19 12:33:32.000+00
-299	1	481	5	Best coffee I have bought	I have already ordered it again.	2025-11-26 12:33:32.000+00
-300	33	485	5	Does exactly what I hoped	I have already ordered it again.	2025-11-24 18:25:26.000+00
-301	2	329	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-11-22 06:34:59.000+00
-302	4	487	4	Happy with it	Good value and easy to use.	2025-11-12 11:38:47.000+00
-303	3	269	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-11-23 21:13:49.000+00
-304	36	491	2	Could be better	Quality did not match the price.	2025-11-25 20:58:35.000+00
-305	27	174	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-11-30 20:27:40.000+00
-306	33	495	4	Great, small nitpicks	Would recommend with a small caveat.	2025-11-20 07:13:22.000+00
-307	26	496	4	Solid choice	Would recommend with a small caveat.	2025-11-20 00:54:44.000+00
-308	38	498	5	Worth every dollar	I have already ordered it again.	2025-11-24 21:53:25.000+00
-309	4	470	5	Worth every dollar	I have already ordered it again.	2025-11-16 04:11:22.000+00
-310	37	460	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-12-07 07:17:37.000+00
-311	36	214	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-12-02 00:47:53.000+00
-312	36	412	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-12-05 13:53:40.000+00
-313	35	412	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-12-01 13:53:40.000+00
-314	36	279	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-11-29 14:22:56.000+00
-315	4	508	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-12-05 09:38:08.000+00
-316	5	180	4	Solid choice	Good value and easy to use.	2025-12-01 16:30:58.000+00
-317	23	249	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-11-29 04:50:48.000+00
-318	18	331	4	Very good	Tastes great, shipping took a little long.	2025-12-07 02:22:22.000+00
-319	33	515	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-12-06 21:18:39.000+00
-320	37	91	3	It is fine	Some days great, some days flat.	2025-12-07 22:28:30.000+00
-321	23	91	5	Best coffee I have bought	I have already ordered it again.	2025-11-28 22:28:30.000+00
-322	36	518	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-11-18 14:06:19.000+00
-323	2	271	4	Solid choice	Tastes great, shipping took a little long.	2025-11-23 05:02:00.000+00
-324	34	271	3	Average	Does the job but nothing special.	2025-11-22 05:02:00.000+00
-325	38	520	5	Best coffee I have bought	I have already ordered it again.	2025-11-21 17:00:01.000+00
-326	33	520	5	Worth every dollar	I have already ordered it again.	2025-11-18 17:00:01.000+00
-327	26	137	5	Does exactly what I hoped	I have already ordered it again.	2025-12-11 22:05:58.000+00
-328	14	468	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-11-26 22:19:30.000+00
-329	4	521	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-12-10 10:58:02.000+00
-330	35	522	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-12-08 21:05:17.000+00
-331	26	364	4	Happy with it	Would recommend with a small caveat.	2025-12-15 19:15:29.000+00
-332	31	364	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-12-20 19:15:29.000+00
-333	7	527	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-11-26 02:30:34.000+00
-334	38	527	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-11-28 02:30:34.000+00
-335	3	527	4	Solid choice	Good value and easy to use.	2025-12-11 02:30:34.000+00
-336	34	528	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-12-01 14:49:37.000+00
-337	36	529	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-12-16 15:04:10.000+00
-338	22	529	4	Very good	Good value and easy to use.	2025-12-05 15:04:10.000+00
-339	21	203	5	Best coffee I have bought	I have already ordered it again.	2025-12-12 03:47:15.000+00
-340	27	515	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-11-26 22:05:03.000+00
-341	37	533	2	Disappointing	Quality did not match the price.	2025-12-10 23:23:03.000+00
-342	19	535	3	Okay for the price	Some days great, some days flat.	2025-12-17 09:30:44.000+00
-343	4	222	5	Does exactly what I hoped	I have already ordered it again.	2025-12-09 19:34:58.000+00
-344	7	542	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-12-02 23:17:22.000+00
-345	28	542	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-12-12 23:17:22.000+00
-346	8	545	4	Solid choice	Tastes great, shipping took a little long.	2025-11-28 06:44:47.000+00
-347	7	234	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-12-04 19:40:31.000+00
-348	4	398	4	Great, small nitpicks	Would recommend with a small caveat.	2025-12-15 15:18:35.000+00
-349	25	449	4	Great, small nitpicks	Would recommend with a small caveat.	2025-12-08 09:21:57.000+00
-350	13	449	4	Happy with it	Tastes great, shipping took a little long.	2025-12-02 09:21:57.000+00
-351	4	70	3	Average	Does the job but nothing special.	2025-12-15 21:30:07.000+00
-352	37	549	5	Best coffee I have bought	I have already ordered it again.	2025-12-06 02:43:26.000+00
-353	37	149	4	Great, small nitpicks	Good value and easy to use.	2025-12-05 21:34:48.000+00
-354	36	551	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-11-27 01:40:38.000+00
-355	16	553	1	Poor quality	Broke after a few weeks.	2025-12-11 16:39:16.000+00
-356	36	554	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-12-09 10:15:20.000+00
-357	32	556	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-12-16 14:27:58.000+00
-358	14	556	4	Solid choice	Tastes great, shipping took a little long.	2025-12-21 14:27:58.000+00
-359	5	559	1	Poor quality	Broke after a few weeks.	2025-12-15 22:27:24.000+00
-360	14	239	4	Very good	Would recommend with a small caveat.	2025-12-05 07:38:52.000+00
-361	24	182	4	Happy with it	Good value and easy to use.	2025-12-07 11:05:27.000+00
-362	2	182	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-12-03 11:05:27.000+00
-363	23	442	5	Does exactly what I hoped	I have already ordered it again.	2025-12-06 12:19:38.000+00
-364	1	436	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-12-19 00:19:58.000+00
-365	17	436	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-12-16 00:19:58.000+00
-366	3	562	5	Does exactly what I hoped	I have already ordered it again.	2025-12-15 03:42:00.000+00
-367	21	71	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-12-17 10:58:23.000+00
-368	14	395	5	Worth every dollar	I have already ordered it again.	2025-12-09 04:23:57.000+00
-369	7	564	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-12-06 10:33:51.000+00
-370	21	364	4	Great, small nitpicks	Tastes great, shipping took a little long.	2025-12-10 18:01:42.000+00
-371	31	569	3	Okay for the price	Does the job but nothing special.	2025-12-03 16:58:06.000+00
-372	14	43	3	Okay for the price	Does the job but nothing special.	2025-12-09 23:24:41.000+00
-373	1	142	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-12-16 06:28:17.000+00
-374	29	575	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-12-22 21:20:41.000+00
-375	33	575	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-12-15 21:20:41.000+00
-376	26	577	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-12-10 20:49:15.000+00
-377	22	578	5	Worth every dollar	I have already ordered it again.	2025-12-17 19:07:04.000+00
-378	10	336	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-12-24 11:08:48.000+00
-379	5	336	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-12-06 11:08:48.000+00
-380	9	82	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-12-05 13:26:31.000+00
-381	7	580	4	Happy with it	Good value and easy to use.	2025-12-08 04:32:45.000+00
-382	33	580	4	Solid choice	Would recommend with a small caveat.	2025-12-12 04:32:45.000+00
-383	14	580	4	Solid choice	Good value and easy to use.	2025-12-22 04:32:45.000+00
-384	14	419	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-12-06 01:05:41.000+00
-385	30	297	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-12-11 22:32:28.000+00
-386	4	480	4	Solid choice	Tastes great, shipping took a little long.	2025-12-21 18:14:15.000+00
-387	23	325	5	Worth every dollar	I have already ordered it again.	2025-12-13 22:15:29.000+00
-388	26	582	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-12-14 06:27:08.000+00
-389	25	361	1	Poor quality	Support was slow and the product was faulty.	2025-12-14 02:47:03.000+00
-390	34	584	4	Great, small nitpicks	Good value and easy to use.	2025-12-25 02:13:42.000+00
-391	2	584	3	Average	Some days great, some days flat.	2025-12-19 02:13:42.000+00
-392	38	553	4	Solid choice	Would recommend with a small caveat.	2025-12-23 09:01:48.000+00
-393	19	587	5	Worth every dollar	I have already ordered it again.	2025-12-11 01:17:45.000+00
-394	8	587	5	Does exactly what I hoped	I have already ordered it again.	2025-12-16 01:17:45.000+00
-395	14	364	4	Very good	Tastes great, shipping took a little long.	2025-12-12 09:11:03.000+00
-396	36	589	5	Worth every dollar	I have already ordered it again.	2025-12-18 09:39:14.000+00
-397	2	591	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-12-26 13:41:40.000+00
-398	38	592	2	Could be better	Quality did not match the price.	2025-12-17 17:49:46.000+00
-399	24	394	4	Solid choice	Tastes great, shipping took a little long.	2025-12-15 16:28:38.000+00
-400	36	221	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-12-27 02:36:10.000+00
-401	2	595	3	Average	Some days great, some days flat.	2025-12-09 21:40:31.000+00
-402	7	598	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-12-21 00:08:08.000+00
-403	37	598	5	Best coffee I have bought	I have already ordered it again.	2025-12-14 00:08:08.000+00
-404	25	606	4	Great, small nitpicks	Would recommend with a small caveat.	2025-12-25 12:00:01.000+00
-405	16	606	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-12-10 12:00:01.000+00
-406	33	611	2	Not what I expected	Quality did not match the price.	2025-12-11 10:21:27.000+00
-407	28	611	4	Very good	Tastes great, shipping took a little long.	2025-12-06 10:21:27.000+00
-408	21	111	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-12-07 10:33:04.000+00
-409	18	616	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-12-21 20:52:40.000+00
-410	27	488	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-12-20 02:46:25.000+00
-411	8	618	4	Solid choice	Tastes great, shipping took a little long.	2025-12-11 14:07:29.000+00
-412	33	619	4	Great, small nitpicks	Tastes great, shipping took a little long.	2025-12-24 08:55:21.000+00
-413	16	621	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-12-23 22:51:14.000+00
-414	25	621	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-12-15 22:51:14.000+00
-415	24	621	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-12-25 22:51:14.000+00
-416	4	31	4	Happy with it	Tastes great, shipping took a little long.	2025-12-22 21:09:52.000+00
-417	1	386	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-12-17 04:04:03.000+00
-418	37	627	5	Does exactly what I hoped	I have already ordered it again.	2025-12-14 04:51:37.000+00
-419	18	630	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-12-10 17:59:55.000+00
-420	3	630	4	Great, small nitpicks	Good value and easy to use.	2025-12-22 17:59:55.000+00
-421	18	597	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-12-28 00:42:38.000+00
-422	21	597	3	Okay for the price	Some days great, some days flat.	2025-12-11 00:42:38.000+00
-423	3	84	5	Does exactly what I hoped	I have already ordered it again.	2025-12-24 01:37:12.000+00
-424	38	637	5	Does exactly what I hoped	I have already ordered it again.	2025-12-25 19:47:32.000+00
-425	12	571	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-12-23 15:12:35.000+00
-426	35	639	5	Does exactly what I hoped	I have already ordered it again.	2025-12-11 23:33:48.000+00
-427	34	643	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-12-28 16:57:55.000+00
-428	7	644	4	Happy with it	Tastes great, shipping took a little long.	2025-12-15 06:02:04.000+00
-429	38	597	2	Could be better	Quality did not match the price.	2025-12-27 07:37:57.000+00
-430	7	646	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-12-20 04:51:16.000+00
-431	37	647	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-12-17 19:59:07.000+00
-432	1	218	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-12-29 04:05:20.000+00
-433	13	648	4	Happy with it	Would recommend with a small caveat.	2025-12-24 01:20:15.000+00
-434	33	547	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-12-10 05:07:57.000+00
-435	3	657	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-01-02 07:17:57.000+00
-436	28	262	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-12-27 18:33:21.000+00
-437	38	660	4	Solid choice	Tastes great, shipping took a little long.	2025-12-25 05:08:08.000+00
-438	15	660	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-01-01 05:08:08.000+00
-439	33	304	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-12-22 13:39:39.000+00
-440	1	304	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-12-20 13:39:39.000+00
-441	21	662	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-12-23 14:54:47.000+00
-442	33	664	4	Very good	Good value and easy to use.	2025-12-28 07:43:12.000+00
-443	19	667	5	Best coffee I have bought	I have already ordered it again.	2025-12-17 19:14:33.000+00
-444	13	669	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-01-04 17:23:33.000+00
-445	26	671	4	Great, small nitpicks	Tastes great, shipping took a little long.	2025-12-20 21:31:23.000+00
-446	26	672	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-12-27 13:35:46.000+00
-447	4	672	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-12-30 13:35:46.000+00
-448	36	676	4	Solid choice	Tastes great, shipping took a little long.	2025-12-30 11:12:03.000+00
-449	29	677	2	Not what I expected	Quality did not match the price.	2025-12-23 16:43:40.000+00
-450	15	678	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-12-23 22:42:07.000+00
-451	1	577	2	Disappointing	Needed a lot of tweaking to get a decent result.	2025-12-31 20:53:44.000+00
-452	27	577	5	Does exactly what I hoped	I have already ordered it again.	2025-12-26 20:53:44.000+00
-453	4	683	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2025-12-25 10:20:39.000+00
-454	5	398	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-01-09 04:50:31.000+00
-455	11	685	5	Does exactly what I hoped	I have already ordered it again.	2025-12-20 02:36:51.000+00
-456	36	688	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-12-16 05:36:31.000+00
-457	7	376	4	Happy with it	Would recommend with a small caveat.	2026-01-12 01:38:34.000+00
-458	21	107	4	Solid choice	Would recommend with a small caveat.	2026-01-07 04:00:46.000+00
-459	26	491	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-12-27 06:00:38.000+00
-460	14	491	3	Average	Does the job but nothing special.	2025-12-27 06:00:38.000+00
-461	7	690	2	Disappointing	Quality did not match the price.	2026-01-06 08:38:12.000+00
-462	21	155	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-01-08 04:53:55.000+00
-463	5	692	4	Very good	Tastes great, shipping took a little long.	2025-12-26 19:20:29.000+00
-464	22	694	4	Great, small nitpicks	Good value and easy to use.	2025-12-29 05:10:57.000+00
-465	20	257	2	Not what I expected	Quality did not match the price.	2026-01-11 05:19:49.000+00
-466	9	510	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-12-19 04:54:24.000+00
-467	34	510	5	Does exactly what I hoped	I have already ordered it again.	2026-01-01 04:54:24.000+00
-468	22	674	4	Happy with it	Tastes great, shipping took a little long.	2026-01-16 08:17:23.000+00
-469	34	699	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-01-06 06:04:05.000+00
-470	19	704	5	Does exactly what I hoped	I have already ordered it again.	2025-12-29 22:37:14.000+00
-471	2	705	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-01-05 00:17:51.000+00
-472	38	705	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-12-27 00:17:51.000+00
-473	38	127	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-12-30 06:31:05.000+00
-474	33	450	5	Worth every dollar	I have already ordered it again.	2025-12-29 15:18:40.000+00
-475	10	707	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-12-27 05:39:36.000+00
-476	37	708	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-12-21 16:59:13.000+00
-477	19	711	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-01-01 23:44:29.000+00
-478	15	500	4	Happy with it	Good value and easy to use.	2026-01-10 00:37:22.000+00
-479	37	715	4	Solid choice	Tastes great, shipping took a little long.	2026-01-07 11:56:59.000+00
-480	12	717	4	Great, small nitpicks	Good value and easy to use.	2026-01-05 09:35:47.000+00
-481	25	395	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-01-20 04:27:41.000+00
-482	5	719	5	Does exactly what I hoped	I have already ordered it again.	2026-01-15 17:28:28.000+00
-483	19	721	4	Solid choice	Good value and easy to use.	2026-01-06 06:01:04.000+00
-484	26	386	4	Solid choice	Tastes great, shipping took a little long.	2026-01-07 07:09:58.000+00
-485	2	724	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-01-11 22:20:39.000+00
-486	19	725	4	Happy with it	Good value and easy to use.	2026-01-19 12:29:45.000+00
-487	36	726	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-01-22 04:20:11.000+00
-488	22	99	3	Okay for the price	Some days great, some days flat.	2026-01-10 17:32:21.000+00
-489	22	728	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-01-17 23:33:18.000+00
-490	33	729	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-01-03 16:44:21.000+00
-491	5	731	4	Very good	Would recommend with a small caveat.	2026-01-21 00:17:12.000+00
-492	38	187	4	Solid choice	Would recommend with a small caveat.	2026-01-10 02:05:45.000+00
-493	13	154	4	Very good	Tastes great, shipping took a little long.	2026-01-13 08:51:20.000+00
-494	36	154	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-01-07 08:51:20.000+00
-495	2	616	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-01-19 09:03:30.000+00
-496	4	473	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-12-31 04:06:53.000+00
-497	10	473	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-01-02 04:06:53.000+00
-498	32	584	4	Very good	Good value and easy to use.	2026-01-06 13:07:17.000+00
-499	22	738	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-01-06 16:08:28.000+00
-500	37	369	2	Disappointing	Needed a lot of tweaking to get a decent result.	2026-01-19 11:29:01.000+00
-501	11	740	5	Worth every dollar	I have already ordered it again.	2026-01-07 02:32:58.000+00
-502	13	741	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-01-25 22:46:28.000+00
-503	21	741	4	Happy with it	Tastes great, shipping took a little long.	2026-01-09 22:46:28.000+00
-504	32	743	4	Solid choice	Good value and easy to use.	2026-01-07 15:40:26.000+00
-505	17	745	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-01-09 00:15:57.000+00
-506	14	746	3	Average	Does the job but nothing special.	2026-01-18 02:02:10.000+00
-507	13	752	5	Best coffee I have bought	I have already ordered it again.	2026-01-28 03:57:05.000+00
-508	7	754	5	Best coffee I have bought	I have already ordered it again.	2026-01-13 14:56:46.000+00
-509	13	755	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-01-19 23:49:42.000+00
-510	25	169	2	Could be better	Needed a lot of tweaking to get a decent result.	2026-01-07 09:51:34.000+00
-511	21	758	2	Disappointing	Quality did not match the price.	2026-01-14 15:35:28.000+00
-512	34	760	4	Very good	Good value and easy to use.	2026-01-13 09:19:18.000+00
-513	30	761	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-01-21 01:45:49.000+00
-514	37	764	3	Okay for the price	Some days great, some days flat.	2026-01-28 23:42:08.000+00
-515	5	397	3	It is fine	Does the job but nothing special.	2026-01-17 19:23:18.000+00
-516	17	768	3	Average	Does the job but nothing special.	2026-01-29 05:24:26.000+00
-517	26	769	4	Solid choice	Good value and easy to use.	2026-01-20 04:27:46.000+00
-518	7	526	4	Happy with it	Good value and easy to use.	2026-01-23 08:47:41.000+00
-519	6	773	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-01-12 19:14:47.000+00
-520	2	774	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-02-02 12:03:42.000+00
-521	7	775	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-01-31 14:47:35.000+00
-522	21	363	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-01-22 20:48:28.000+00
-523	31	642	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-01-29 11:03:40.000+00
-524	21	642	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-01-22 11:03:40.000+00
-525	9	779	4	Great, small nitpicks	Would recommend with a small caveat.	2026-01-18 10:44:56.000+00
-526	30	544	5	Does exactly what I hoped	I have already ordered it again.	2026-01-25 04:23:48.000+00
-527	7	780	2	Disappointing	Quality did not match the price.	2026-02-03 10:46:57.000+00
-528	11	780	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-01-15 10:46:57.000+00
-529	14	781	4	Very good	Good value and easy to use.	2026-01-30 02:48:18.000+00
-530	2	782	5	Worth every dollar	I have already ordered it again.	2026-01-31 07:38:39.000+00
-531	13	460	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-01-11 19:20:35.000+00
-532	7	688	5	Best coffee I have bought	I have already ordered it again.	2026-01-21 02:25:45.000+00
-533	23	602	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-01-24 18:27:39.000+00
-534	15	24	4	Solid choice	Good value and easy to use.	2026-01-26 19:39:52.000+00
-535	29	783	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-02-08 10:40:58.000+00
-536	2	784	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-01-19 19:12:11.000+00
-537	2	478	4	Happy with it	Good value and easy to use.	2026-01-19 16:08:08.000+00
-538	8	786	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-01-31 06:18:57.000+00
-539	29	786	3	Okay for the price	Does the job but nothing special.	2026-01-19 06:18:57.000+00
-540	26	462	5	Worth every dollar	I have already ordered it again.	2026-01-26 18:58:19.000+00
-541	30	462	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-01-27 18:58:19.000+00
-542	4	235	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-01-19 19:47:06.000+00
-543	23	312	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-01-22 02:33:34.000+00
-544	26	138	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2026-01-28 17:33:37.000+00
-545	8	789	3	It is fine	Does the job but nothing special.	2026-01-31 00:45:49.000+00
-546	23	726	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-02-06 06:24:59.000+00
-547	35	440	4	Happy with it	Good value and easy to use.	2026-02-04 12:43:16.000+00
-548	29	792	5	Best coffee I have bought	I have already ordered it again.	2026-02-12 01:18:21.000+00
-549	31	587	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-02-03 19:13:31.000+00
-550	33	315	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2026-01-29 12:48:56.000+00
-551	2	795	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-02-07 05:55:45.000+00
-552	21	797	2	Disappointing	Quality did not match the price.	2026-01-26 13:36:00.000+00
-553	30	798	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-01-28 11:00:18.000+00
-554	23	800	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-01-28 01:23:24.000+00
-555	27	800	2	Could be better	Needed a lot of tweaking to get a decent result.	2026-01-21 01:23:24.000+00
-556	34	675	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-01-30 16:52:54.000+00
-557	7	503	4	Very good	Good value and easy to use.	2026-02-12 06:56:34.000+00
-558	7	806	5	Best coffee I have bought	I have already ordered it again.	2026-01-24 09:54:47.000+00
-559	1	339	5	Does exactly what I hoped	I have already ordered it again.	2026-01-25 01:36:44.000+00
-560	13	432	4	Great, small nitpicks	Good value and easy to use.	2026-02-08 00:06:44.000+00
-561	12	432	4	Solid choice	Tastes great, shipping took a little long.	2026-02-02 00:06:44.000+00
-562	2	813	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-02-14 18:06:32.000+00
-563	32	116	2	Could be better	Needed a lot of tweaking to get a decent result.	2026-02-14 04:04:26.000+00
-564	36	818	4	Happy with it	Good value and easy to use.	2026-02-10 03:53:12.000+00
-565	28	820	4	Solid choice	Would recommend with a small caveat.	2026-02-08 05:07:17.000+00
-566	5	820	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-02-03 05:07:17.000+00
-567	21	822	5	Does exactly what I hoped	I have already ordered it again.	2026-02-24 02:47:52.000+00
-568	6	75	4	Solid choice	Tastes great, shipping took a little long.	2026-02-19 10:20:31.000+00
-569	7	75	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-02-20 10:20:31.000+00
-570	13	421	3	Okay for the price	Some days great, some days flat.	2026-02-07 00:17:04.000+00
-571	28	394	1	Would not buy again	Support was slow and the product was faulty.	2026-02-06 10:13:21.000+00
-572	13	414	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-02-04 19:13:39.000+00
-573	2	273	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-02-20 00:35:23.000+00
-574	5	716	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-02-11 07:29:42.000+00
-575	2	416	2	Could be better	Quality did not match the price.	2026-02-11 03:52:58.000+00
-576	21	831	4	Great, small nitpicks	Good value and easy to use.	2026-02-14 11:36:59.000+00
-577	21	833	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-02-08 21:47:00.000+00
-578	29	702	5	Worth every dollar	I have already ordered it again.	2026-02-27 00:17:01.000+00
-579	4	835	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-02-05 03:54:34.000+00
-580	35	251	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-02-22 03:03:57.000+00
-581	3	836	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-02-25 12:54:18.000+00
-582	28	837	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-02-10 15:55:26.000+00
-583	21	839	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-02-11 04:26:22.000+00
-584	1	841	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-02-20 19:26:50.000+00
-585	8	843	5	Worth every dollar	I have already ordered it again.	2026-02-28 19:24:16.000+00
-586	11	844	5	Does exactly what I hoped	I have already ordered it again.	2026-02-26 21:55:05.000+00
-587	29	320	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-02-13 04:31:19.000+00
-588	14	846	5	Best coffee I have bought	I have already ordered it again.	2026-02-12 10:19:19.000+00
-589	30	847	5	Worth every dollar	I have already ordered it again.	2026-02-28 15:42:08.000+00
-590	33	727	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-02-10 05:19:36.000+00
-591	29	843	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-02-20 06:49:01.000+00
-592	21	835	5	Does exactly what I hoped	I have already ordered it again.	2026-02-12 22:02:31.000+00
-593	22	454	2	Disappointing	Quality did not match the price.	2026-02-24 10:08:42.000+00
-594	14	850	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-02-15 06:58:47.000+00
-595	4	347	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-02-15 19:36:08.000+00
-596	8	854	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-02-19 11:43:38.000+00
-597	16	854	4	Very good	Good value and easy to use.	2026-03-08 11:43:38.000+00
-598	34	551	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-02-22 00:04:04.000+00
-599	2	457	5	Worth every dollar	I have already ordered it again.	2026-02-27 22:24:06.000+00
-600	37	457	5	Does exactly what I hoped	I have already ordered it again.	2026-03-06 22:24:06.000+00
-601	32	859	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-02-27 21:55:31.000+00
-602	13	476	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-03-06 11:32:36.000+00
-603	35	606	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-02-21 03:06:40.000+00
-604	20	866	4	Solid choice	Would recommend with a small caveat.	2026-03-10 21:48:55.000+00
-605	2	186	4	Solid choice	Good value and easy to use.	2026-03-05 23:36:46.000+00
-606	8	867	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-02-27 17:16:27.000+00
-607	33	868	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-03-09 18:53:43.000+00
-608	27	868	3	Average	Some days great, some days flat.	2026-03-13 18:53:43.000+00
-609	18	567	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-03-13 19:55:58.000+00
-610	15	567	4	Great, small nitpicks	Would recommend with a small caveat.	2026-03-08 19:55:58.000+00
-611	23	412	5	Best coffee I have bought	I have already ordered it again.	2026-03-15 18:36:38.000+00
-612	2	806	4	Very good	Good value and easy to use.	2026-02-28 10:04:10.000+00
-613	3	872	4	Great, small nitpicks	Would recommend with a small caveat.	2026-03-09 12:20:36.000+00
-614	1	872	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-02-27 12:20:36.000+00
-615	22	430	4	Solid choice	Tastes great, shipping took a little long.	2026-03-18 16:12:29.000+00
-616	22	873	5	Best coffee I have bought	I have already ordered it again.	2026-03-05 16:38:39.000+00
-617	7	874	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-02-27 04:02:30.000+00
-618	28	876	3	Average	Does the job but nothing special.	2026-03-07 10:41:04.000+00
-619	35	876	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-03-18 10:41:04.000+00
-620	36	855	3	It is fine	Does the job but nothing special.	2026-02-26 07:18:22.000+00
-621	38	880	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-03-14 02:26:24.000+00
-622	23	881	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-03-14 21:55:44.000+00
-623	26	884	4	Very good	Good value and easy to use.	2026-03-06 08:18:10.000+00
-624	11	782	4	Happy with it	Tastes great, shipping took a little long.	2026-03-25 11:02:17.000+00
-625	6	889	4	Very good	Tastes great, shipping took a little long.	2026-03-14 13:10:35.000+00
-626	2	407	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-03-03 18:31:45.000+00
-627	18	615	4	Solid choice	Good value and easy to use.	2026-03-16 17:35:25.000+00
-628	4	841	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2026-03-06 18:33:09.000+00
-629	25	124	4	Solid choice	Tastes great, shipping took a little long.	2026-03-18 09:34:25.000+00
-630	3	893	5	Worth every dollar	I have already ordered it again.	2026-03-16 04:33:59.000+00
-631	10	261	4	Solid choice	Good value and easy to use.	2026-03-16 16:26:20.000+00
-632	2	623	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-03-24 21:47:34.000+00
-633	2	897	4	Happy with it	Tastes great, shipping took a little long.	2026-03-21 10:28:35.000+00
-634	22	898	4	Great, small nitpicks	Would recommend with a small caveat.	2026-03-18 08:34:43.000+00
-635	2	900	3	Okay for the price	Does the job but nothing special.	2026-03-22 08:50:37.000+00
-636	2	901	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-03-08 18:14:02.000+00
-637	12	902	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-03-11 19:15:05.000+00
-638	33	902	1	Would not buy again	Support was slow and the product was faulty.	2026-03-23 19:15:05.000+00
-639	8	904	4	Happy with it	Tastes great, shipping took a little long.	2026-03-16 17:40:54.000+00
-640	26	486	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-03-27 06:46:34.000+00
-641	21	645	5	Worth every dollar	I have already ordered it again.	2026-03-24 06:53:05.000+00
-642	1	645	4	Happy with it	Tastes great, shipping took a little long.	2026-03-11 06:53:05.000+00
-643	33	909	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2026-03-08 02:03:48.000+00
-644	26	912	4	Happy with it	Good value and easy to use.	2026-03-29 18:39:21.000+00
-645	7	913	3	It is fine	Some days great, some days flat.	2026-03-30 10:21:41.000+00
-646	29	603	4	Great, small nitpicks	Good value and easy to use.	2026-03-24 17:22:20.000+00
-647	6	603	4	Happy with it	Good value and easy to use.	2026-03-23 17:22:20.000+00
-648	26	603	3	Okay for the price	Does the job but nothing special.	2026-03-11 17:22:20.000+00
-649	12	917	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-03-19 06:05:04.000+00
-650	7	450	4	Happy with it	Tastes great, shipping took a little long.	2026-03-21 01:35:38.000+00
-651	2	919	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-04-04 05:44:58.000+00
-652	8	638	3	Okay for the price	Some days great, some days flat.	2026-03-27 09:01:00.000+00
-653	3	921	4	Happy with it	Tastes great, shipping took a little long.	2026-03-31 02:44:42.000+00
-654	21	701	3	Okay for the price	Does the job but nothing special.	2026-04-03 02:53:04.000+00
-655	10	679	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-04-05 17:59:29.000+00
-656	10	105	2	Disappointing	Quality did not match the price.	2026-03-20 02:55:33.000+00
-657	36	309	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-03-27 08:31:59.000+00
-658	29	934	4	Happy with it	Would recommend with a small caveat.	2026-03-24 07:43:49.000+00
-659	26	937	3	It is fine	Some days great, some days flat.	2026-04-05 10:14:58.000+00
-660	2	939	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-03-25 01:51:49.000+00
-661	34	941	1	Would not buy again	Broke after a few weeks.	2026-03-31 07:07:55.000+00
-662	10	360	4	Great, small nitpicks	Good value and easy to use.	2026-03-21 06:01:05.000+00
-663	28	943	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-04-01 22:03:55.000+00
-664	21	41	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-03-20 20:47:07.000+00
-665	22	238	3	Okay for the price	Does the job but nothing special.	2026-04-12 09:58:20.000+00
-666	23	238	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-04-05 09:58:20.000+00
-667	8	951	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-04-05 11:59:02.000+00
-668	2	955	5	Worth every dollar	I have already ordered it again.	2026-04-12 02:17:15.000+00
-669	29	956	4	Happy with it	Good value and easy to use.	2026-04-07 00:26:56.000+00
-670	26	960	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-04-06 13:20:12.000+00
-671	31	135	5	Does exactly what I hoped	I have already ordered it again.	2026-03-28 08:59:05.000+00
-672	7	844	5	Best coffee I have bought	I have already ordered it again.	2026-03-27 14:59:53.000+00
-673	17	650	1	Stopped working	Broke after a few weeks.	2026-04-09 21:18:27.000+00
-674	16	965	5	Does exactly what I hoped	I have already ordered it again.	2026-04-02 01:21:01.000+00
-675	21	965	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-04-07 01:21:01.000+00
-676	16	969	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-04-15 11:56:57.000+00
-677	33	971	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-04-05 03:56:48.000+00
-678	30	972	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-04-01 13:16:08.000+00
-679	8	972	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-04-21 13:16:08.000+00
-680	26	60	3	It is fine	Does the job but nothing special.	2026-04-08 22:45:54.000+00
-681	22	977	2	Disappointing	Needed a lot of tweaking to get a decent result.	2026-04-27 20:41:18.000+00
-682	23	502	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-04-26 09:04:04.000+00
-683	7	978	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-04-14 12:30:24.000+00
-684	34	978	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-04-20 12:30:24.000+00
-685	1	979	4	Great, small nitpicks	Good value and easy to use.	2026-04-21 09:08:31.000+00
-686	27	941	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-04-19 17:24:17.000+00
-687	2	941	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-04-17 17:24:17.000+00
-688	12	832	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-04-20 11:46:52.000+00
-689	22	982	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-04-14 10:55:53.000+00
-690	5	985	4	Very good	Good value and easy to use.	2026-04-26 04:04:56.000+00
-691	13	985	3	Average	Does the job but nothing special.	2026-04-08 04:04:56.000+00
-692	9	986	1	Stopped working	Support was slow and the product was faulty.	2026-04-30 13:27:32.000+00
-693	22	995	4	Solid choice	Good value and easy to use.	2026-04-08 07:32:10.000+00
-694	7	687	5	Does exactly what I hoped	I have already ordered it again.	2026-04-23 12:06:37.000+00
-695	28	997	3	Average	Does the job but nothing special.	2026-04-27 16:11:26.000+00
-696	23	999	3	It is fine	Does the job but nothing special.	2026-04-29 04:26:29.000+00
-697	13	358	4	Great, small nitpicks	Good value and easy to use.	2026-04-14 19:58:18.000+00
-698	12	572	5	Best coffee I have bought	I have already ordered it again.	2026-05-01 14:28:41.000+00
-699	8	1001	4	Very good	Tastes great, shipping took a little long.	2026-04-21 07:47:57.000+00
-700	1	586	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-04-26 21:41:28.000+00
-701	34	164	1	Poor quality	Broke after a few weeks.	2026-04-12 21:21:57.000+00
-702	1	484	5	Worth every dollar	I have already ordered it again.	2026-04-21 09:12:38.000+00
-703	7	1004	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-04-22 06:15:57.000+00
-704	34	1004	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-05-02 06:15:57.000+00
-705	16	1004	5	Best coffee I have bought	I have already ordered it again.	2026-04-15 06:15:57.000+00
-706	33	949	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-04-15 18:13:25.000+00
-707	8	1008	5	Best coffee I have bought	I have already ordered it again.	2026-04-12 20:38:54.000+00
-708	4	848	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-04-23 18:24:48.000+00
-709	28	848	1	Stopped working	Support was slow and the product was faulty.	2026-04-21 18:24:48.000+00
-710	23	848	4	Very good	Would recommend with a small caveat.	2026-05-04 18:24:48.000+00
-711	28	1010	4	Solid choice	Would recommend with a small caveat.	2026-04-27 17:27:37.000+00
-712	3	1011	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-04-17 20:54:33.000+00
-713	7	1013	5	Best coffee I have bought	I have already ordered it again.	2026-04-19 23:21:07.000+00
-714	2	1018	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-04-24 10:58:12.000+00
-715	7	63	5	Does exactly what I hoped	I have already ordered it again.	2026-05-10 09:54:07.000+00
-716	13	63	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-04-22 09:54:07.000+00
-717	33	1021	3	It is fine	Some days great, some days flat.	2026-05-08 05:34:25.000+00
-718	2	328	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-04-27 11:36:51.000+00
-719	8	1023	5	Does exactly what I hoped	I have already ordered it again.	2026-04-26 16:33:30.000+00
-720	5	1023	1	Would not buy again	Broke after a few weeks.	2026-04-28 16:33:30.000+00
-721	22	1028	5	Does exactly what I hoped	I have already ordered it again.	2026-04-23 21:21:15.000+00
-722	21	1028	4	Happy with it	Would recommend with a small caveat.	2026-05-05 21:21:15.000+00
-723	22	130	4	Happy with it	Would recommend with a small caveat.	2026-05-05 20:56:41.000+00
-724	14	1032	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-05-17 16:10:50.000+00
-725	26	249	4	Very good	Good value and easy to use.	2026-04-29 03:59:55.000+00
-726	7	1036	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-05-11 18:36:58.000+00
-727	8	1041	5	Best coffee I have bought	I have already ordered it again.	2026-04-28 22:50:53.000+00
-728	13	987	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-05-18 02:17:56.000+00
-729	10	1044	3	Okay for the price	Some days great, some days flat.	2026-05-05 19:34:48.000+00
-730	8	1049	4	Very good	Good value and easy to use.	2026-05-22 20:34:02.000+00
-731	12	1050	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-05-07 08:09:11.000+00
-732	29	536	2	Could be better	Needed a lot of tweaking to get a decent result.	2026-05-11 10:31:34.000+00
-733	29	1052	4	Solid choice	Good value and easy to use.	2026-05-11 02:22:32.000+00
-734	1	493	4	Very good	Would recommend with a small caveat.	2026-05-05 23:57:07.000+00
-735	19	804	1	Poor quality	Broke after a few weeks.	2026-05-11 06:01:57.000+00
-736	8	1062	4	Solid choice	Tastes great, shipping took a little long.	2026-05-01 19:52:10.000+00
-737	5	1062	5	Does exactly what I hoped	I have already ordered it again.	2026-05-07 19:52:10.000+00
-738	28	559	5	Best coffee I have bought	I have already ordered it again.	2026-05-10 18:29:49.000+00
-739	21	1063	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-05-28 22:29:05.000+00
-740	13	1063	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-05-29 22:29:05.000+00
-741	9	833	5	Best coffee I have bought	I have already ordered it again.	2026-05-16 19:29:47.000+00
-742	8	749	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-05-21 08:56:21.000+00
-743	33	1065	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-05-11 14:42:37.000+00
-744	33	916	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-05-03 05:16:37.000+00
-745	36	1069	4	Solid choice	Tastes great, shipping took a little long.	2026-05-25 20:21:12.000+00
-746	8	1072	4	Happy with it	Tastes great, shipping took a little long.	2026-05-13 21:42:43.000+00
-747	25	1073	5	Worth every dollar	I have already ordered it again.	2026-05-14 03:00:46.000+00
-748	28	791	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-05-19 00:29:16.000+00
-749	5	1001	4	Happy with it	Good value and easy to use.	2026-05-17 14:33:35.000+00
-750	7	1001	5	Worth every dollar	I have already ordered it again.	2026-05-17 14:33:35.000+00
-751	13	372	4	Very good	Good value and easy to use.	2026-05-16 12:38:07.000+00
-752	17	372	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-05-11 12:38:07.000+00
-753	25	1079	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-05-22 16:52:17.000+00
-754	8	1081	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-05-07 02:02:07.000+00
-755	4	443	5	Worth every dollar	I have already ordered it again.	2026-06-02 17:10:02.000+00
-756	6	1083	4	Great, small nitpicks	Good value and easy to use.	2026-05-23 15:54:06.000+00
-757	6	90	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-05-18 21:27:22.000+00
-758	4	90	4	Solid choice	Tastes great, shipping took a little long.	2026-05-14 21:27:22.000+00
-759	14	1086	5	Does exactly what I hoped	I have already ordered it again.	2026-05-15 16:37:48.000+00
-760	7	940	3	Okay for the price	Does the job but nothing special.	2026-05-16 23:33:12.000+00
-761	13	658	3	It is fine	Does the job but nothing special.	2026-05-26 15:52:18.000+00
-762	3	658	3	Average	Does the job but nothing special.	2026-05-29 15:52:18.000+00
-763	30	419	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-06-04 11:00:55.000+00
-764	1	419	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-05-24 11:00:55.000+00
-765	16	419	5	Does exactly what I hoped	I have already ordered it again.	2026-05-26 11:00:55.000+00
-766	7	392	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-05-25 16:25:55.000+00
-767	6	1003	3	Average	Some days great, some days flat.	2026-05-22 01:59:49.000+00
-768	7	1097	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-05-16 20:24:00.000+00
-769	22	1099	4	Great, small nitpicks	Good value and easy to use.	2026-05-25 12:18:38.000+00
-770	3	693	4	Great, small nitpicks	Would recommend with a small caveat.	2026-05-29 18:33:18.000+00
-771	19	253	3	Okay for the price	Does the job but nothing special.	2026-05-21 11:33:06.000+00
-772	7	1102	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-05-23 17:08:42.000+00
-773	3	1104	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-06-07 03:25:15.000+00
-774	7	1105	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-06-01 23:26:22.000+00
-775	2	98	4	Happy with it	Would recommend with a small caveat.	2026-05-20 06:58:24.000+00
-776	12	219	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-06-06 01:41:54.000+00
-777	8	219	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-05-15 01:41:54.000+00
-778	1	181	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-06-01 04:51:01.000+00
-779	10	1107	2	Disappointing	Quality did not match the price.	2026-06-08 19:12:06.000+00
-780	34	65	4	Happy with it	Tastes great, shipping took a little long.	2026-05-20 00:49:30.000+00
-781	33	1109	5	Does exactly what I hoped	I have already ordered it again.	2026-06-12 07:21:05.000+00
-782	18	1115	3	Okay for the price	Does the job but nothing special.	2026-06-07 02:14:33.000+00
-783	8	552	4	Solid choice	Would recommend with a small caveat.	2026-06-08 00:13:07.000+00
-784	25	532	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-05-21 17:03:17.000+00
-785	1	732	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-05-30 13:32:05.000+00
-786	22	1119	4	Very good	Good value and easy to use.	2026-06-08 06:15:53.000+00
-787	30	1119	5	Does exactly what I hoped	I have already ordered it again.	2026-06-05 06:15:53.000+00
-788	30	1120	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-06-02 11:17:47.000+00
-789	8	1121	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-06-01 03:36:23.000+00
-790	13	339	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-06-01 06:20:52.000+00
-791	12	15	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-06-14 11:14:17.000+00
-792	3	1124	5	Best coffee I have bought	I have already ordered it again.	2026-06-01 01:40:03.000+00
-793	21	1124	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-06-04 01:40:03.000+00
-794	6	183	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-05-26 18:13:01.000+00
-795	9	183	4	Very good	Would recommend with a small caveat.	2026-05-25 18:13:01.000+00
-796	3	934	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-06-11 23:12:25.000+00
-797	9	428	4	Solid choice	Would recommend with a small caveat.	2026-05-26 15:43:01.000+00
-798	2	422	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2026-06-06 12:54:02.000+00
-799	35	1128	1	Would not buy again	Broke after a few weeks.	2026-06-10 07:17:01.000+00
-800	17	1130	5	Worth every dollar	I have already ordered it again.	2026-06-03 16:54:34.000+00
-801	31	585	4	Solid choice	Good value and easy to use.	2026-06-06 16:52:23.000+00
-802	17	188	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-06-04 15:37:38.000+00
-803	10	1133	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-05-28 00:07:26.000+00
-804	25	1134	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-06-11 04:23:10.000+00
-805	8	1134	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-06-10 04:23:10.000+00
-806	13	374	3	Okay for the price	Some days great, some days flat.	2026-06-18 19:23:46.000+00
-807	19	1137	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-06-07 02:57:05.000+00
-808	7	1137	4	Solid choice	Tastes great, shipping took a little long.	2026-06-16 02:57:05.000+00
-809	12	595	1	Poor quality	Broke after a few weeks.	2026-06-07 00:15:02.000+00
-810	31	1140	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-06-07 00:51:52.000+00
-811	8	1141	4	Happy with it	Would recommend with a small caveat.	2026-06-14 04:59:30.000+00
-812	10	1141	4	Solid choice	Good value and easy to use.	2026-06-08 04:59:30.000+00
-813	10	518	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-06-12 13:59:28.000+00
-814	26	738	5	Best coffee I have bought	I have already ordered it again.	2026-06-24 00:57:19.000+00
-815	21	738	3	Average	Does the job but nothing special.	2026-06-06 00:57:19.000+00
-816	23	421	5	Worth every dollar	I have already ordered it again.	2026-06-20 01:12:29.000+00
-817	9	1147	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-06-15 07:24:05.000+00
-818	27	1149	3	Average	Some days great, some days flat.	2026-06-01 11:28:57.000+00
-819	16	1150	4	Very good	Good value and easy to use.	2026-06-09 21:51:13.000+00
-820	3	1152	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-06-16 06:32:21.000+00
-821	26	1156	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-06-21 06:26:03.000+00
-822	30	1156	3	Average	Does the job but nothing special.	2026-06-22 06:26:03.000+00
-823	13	1157	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-06-06 11:13:10.000+00
-824	34	108	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-06-12 00:37:43.000+00
-825	1	839	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-06-26 11:22:29.000+00
-826	7	1159	4	Great, small nitpicks	Would recommend with a small caveat.	2026-06-15 03:18:46.000+00
-827	8	1160	4	Solid choice	Would recommend with a small caveat.	2026-06-15 12:35:17.000+00
-828	8	1161	3	Average	Some days great, some days flat.	2026-06-12 08:07:09.000+00
-829	7	1161	4	Very good	Would recommend with a small caveat.	2026-06-08 08:07:09.000+00
-830	30	1167	4	Happy with it	Tastes great, shipping took a little long.	2026-06-19 17:53:32.000+00
-831	31	1171	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-06-19 02:27:46.000+00
-832	32	1171	4	Very good	Tastes great, shipping took a little long.	2026-06-22 02:27:46.000+00
-833	12	1172	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-06-19 02:14:40.000+00
-834	37	1174	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-06-13 16:19:54.000+00
-835	3	1177	2	Could be better	Quality did not match the price.	2026-06-25 22:22:18.000+00
-836	3	1178	3	Okay for the price	Does the job but nothing special.	2026-06-16 15:29:08.000+00
-837	29	1179	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-06-07 12:16:03.000+00
-838	9	1181	4	Happy with it	Tastes great, shipping took a little long.	2026-06-10 04:35:25.000+00
-839	22	212	4	Solid choice	Tastes great, shipping took a little long.	2026-06-08 05:40:08.000+00
-840	14	823	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-06-16 06:13:01.000+00
-841	7	823	3	Average	Some days great, some days flat.	2026-06-27 06:13:01.000+00
-842	5	439	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-07-03 02:42:13.000+00
-843	37	185	4	Great, small nitpicks	Would recommend with a small caveat.	2026-06-15 08:46:14.000+00
-844	6	1187	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-06-20 17:09:09.000+00
-845	27	1189	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-07-01 11:26:40.000+00
-846	20	1191	4	Very good	Would recommend with a small caveat.	2026-07-02 22:33:20.000+00
-847	35	1194	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-06-22 01:55:18.000+00
-848	22	684	3	It is fine	Some days great, some days flat.	2026-06-15 17:23:36.000+00
-849	27	445	4	Happy with it	Would recommend with a small caveat.	2026-06-20 10:31:06.000+00
-850	13	1198	3	Average	Some days great, some days flat.	2026-06-16 07:07:03.000+00
-851	7	396	5	Best coffee I have bought	I have already ordered it again.	2026-06-16 21:55:56.000+00
-852	30	113	3	It is fine	Some days great, some days flat.	2026-07-03 06:36:07.000+00
-853	14	1203	1	Stopped working	Support was slow and the product was faulty.	2026-07-07 07:31:40.000+00
-854	28	1203	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-07-09 07:31:40.000+00
-855	2	1204	3	Average	Does the job but nothing special.	2026-07-10 00:42:08.000+00
-856	5	277	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-06-28 09:33:23.000+00
-857	25	308	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-07-08 19:28:53.000+00
-858	28	1207	4	Happy with it	Good value and easy to use.	2026-06-23 20:39:12.000+00
-859	17	1207	5	Does exactly what I hoped	I have already ordered it again.	2026-06-19 20:39:12.000+00
-860	16	1097	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-06-19 23:48:03.000+00
-861	5	481	1	Would not buy again	Support was slow and the product was faulty.	2026-06-27 00:06:29.000+00
-862	20	481	3	It is fine	Does the job but nothing special.	2026-06-26 00:06:29.000+00
-863	34	1210	4	Happy with it	Good value and easy to use.	2026-06-26 13:49:34.000+00
-864	1	1211	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-06-30 04:22:58.000+00
-865	6	1211	2	Not what I expected	Quality did not match the price.	2026-06-21 04:22:58.000+00
-866	14	1211	2	Disappointing	Quality did not match the price.	2026-06-28 04:22:58.000+00
-867	1	1212	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-07-07 02:20:05.000+00
-868	6	1212	3	It is fine	Does the job but nothing special.	2026-07-11 02:20:05.000+00
-869	6	221	2	Could be better	Quality did not match the price.	2026-07-05 21:04:08.000+00
-870	15	1218	3	It is fine	Some days great, some days flat.	2026-06-19 00:58:10.000+00
-871	4	1223	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-06-26 09:38:44.000+00
-872	17	1023	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-06-24 03:39:13.000+00
-873	14	1230	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-07-10 08:23:47.000+00
-874	22	425	4	Happy with it	Would recommend with a small caveat.	2026-07-08 18:37:11.000+00
-875	37	366	5	Best coffee I have bought	I have already ordered it again.	2026-07-05 22:32:30.000+00
-876	28	366	5	Worth every dollar	I have already ordered it again.	2026-07-13 22:32:30.000+00
-877	1	1129	3	It is fine	Does the job but nothing special.	2026-07-14 22:51:07.000+00
-878	29	1233	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-07-14 03:10:15.000+00
-879	17	1238	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-07-16 19:20:20.000+00
-880	7	1239	4	Solid choice	Would recommend with a small caveat.	2026-07-17 07:34:08.000+00
-881	6	1240	5	Best coffee I have bought	I have already ordered it again.	2026-07-19 03:57:16.000+00
-882	38	1243	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-07-15 22:09:16.000+00
-883	8	1243	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-07-03 22:09:16.000+00
-884	22	473	3	Average	Some days great, some days flat.	2026-06-27 13:06:33.000+00
-885	7	567	3	Okay for the price	Some days great, some days flat.	2026-06-26 15:21:19.000+00
-886	26	613	5	Worth every dollar	I have already ordered it again.	2026-07-13 09:58:17.000+00
-887	30	1254	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-07-06 14:52:31.000+00
-888	19	1255	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-07-12 22:04:33.000+00
-889	38	1258	4	Solid choice	Would recommend with a small caveat.	2026-07-18 17:29:42.000+00
-890	5	1263	3	Average	Does the job but nothing special.	2026-07-08 07:57:08.000+00
-891	7	1265	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2026-07-22 20:28:49.000+00
-892	34	1268	5	Does exactly what I hoped	I have already ordered it again.	2026-07-07 08:02:46.000+00
-893	19	1268	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-07-16 08:02:46.000+00
-894	28	487	5	Worth every dollar	I have already ordered it again.	2026-07-21 14:38:17.000+00
-895	5	610	5	Does exactly what I hoped	I have already ordered it again.	2026-07-19 01:08:07.000+00
-896	8	929	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-07-18 02:44:09.000+00
-897	10	1271	4	Solid choice	Good value and easy to use.	2026-07-21 17:59:08.000+00
-898	18	1190	4	Great, small nitpicks	Good value and easy to use.	2026-07-21 02:02:01.000+00
-899	28	880	4	Solid choice	Good value and easy to use.	2026-07-19 00:33:10.000+00
-900	1	880	5	Does exactly what I hoped	I have already ordered it again.	2026-07-22 00:33:10.000+00
-901	5	494	4	Happy with it	Would recommend with a small caveat.	2026-07-05 21:53:51.000+00
-902	28	1272	5	Does exactly what I hoped	I have already ordered it again.	2026-07-13 23:02:39.000+00
-903	37	1275	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-07-26 07:47:15.000+00
-904	17	784	5	Worth every dollar	I have already ordered it again.	2026-07-21 04:18:00.000+00
-905	28	1276	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-07-13 10:26:00.000+00
-906	27	1277	3	Okay for the price	Some days great, some days flat.	2026-07-18 08:08:50.000+00
-907	6	451	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-07-10 13:13:24.000+00
-908	5	1278	3	Okay for the price	Some days great, some days flat.	2026-07-05 20:18:28.000+00
-909	13	1280	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-07-31 09:44:07.000+00
-910	29	1283	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-07-14 14:51:36.000+00
-911	21	1284	3	Okay for the price	Does the job but nothing special.	2026-07-30 02:24:54.000+00
-912	15	1203	3	Okay for the price	Some days great, some days flat.	2026-08-02 05:53:47.000+00
-913	27	300	3	It is fine	Does the job but nothing special.	2026-07-11 07:22:27.000+00
-914	21	1285	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-07-08 14:31:29.000+00
-915	1	931	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-07-22 13:29:35.000+00
-916	33	615	5	Worth every dollar	I have already ordered it again.	2026-07-22 21:20:53.000+00
-917	6	1288	3	It is fine	Some days great, some days flat.	2026-07-30 08:21:08.000+00
-918	1	1288	2	Not what I expected	Quality did not match the price.	2026-07-29 08:21:08.000+00
-919	26	1289	4	Great, small nitpicks	Good value and easy to use.	2026-07-10 02:14:21.000+00
-920	29	1267	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-07-22 03:00:20.000+00
-921	4	1290	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-07-30 04:48:30.000+00
-922	17	1292	1	Would not buy again	Support was slow and the product was faulty.	2026-07-16 12:47:29.000+00
-923	26	236	4	Solid choice	Would recommend with a small caveat.	2026-07-30 20:39:01.000+00
-924	10	236	5	Does exactly what I hoped	I have already ordered it again.	2026-07-16 20:39:01.000+00
-925	7	1294	4	Very good	Would recommend with a small caveat.	2026-07-17 10:35:44.000+00
-926	34	1299	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-07-15 12:36:46.000+00
-927	2	498	1	Stopped working	Broke after a few weeks.	2026-08-07 02:50:29.000+00
-928	17	1300	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-07-17 09:23:03.000+00
-929	17	1143	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-08-01 19:45:11.000+00
-930	3	1143	5	Does exactly what I hoped	I have already ordered it again.	2026-08-07 19:45:11.000+00
-931	27	195	4	Solid choice	Good value and easy to use.	2026-08-05 23:02:25.000+00
-932	13	195	4	Solid choice	Tastes great, shipping took a little long.	2026-07-29 23:02:25.000+00
-933	27	1302	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-07-21 05:24:38.000+00
-934	30	1303	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-08-08 21:07:08.000+00
-935	10	1303	4	Great, small nitpicks	Good value and easy to use.	2026-08-12 21:07:08.000+00
-936	29	1305	1	Poor quality	Broke after a few weeks.	2026-07-28 19:44:30.000+00
-937	21	463	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-08-03 21:58:50.000+00
-938	1	1308	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-07-27 12:47:10.000+00
-939	35	602	4	Solid choice	Tastes great, shipping took a little long.	2026-08-01 14:48:18.000+00
-940	19	787	4	Very good	Good value and easy to use.	2026-08-05 01:30:03.000+00
-941	34	432	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-07-21 03:49:26.000+00
-942	16	432	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-07-28 03:49:26.000+00
-943	8	432	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-07-18 03:49:26.000+00
-944	5	1311	1	Poor quality	Broke after a few weeks.	2026-08-02 21:29:25.000+00
-945	8	1313	2	Disappointing	Quality did not match the price.	2026-08-02 11:02:33.000+00
-946	26	1314	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-07-21 19:26:02.000+00
-947	8	1315	5	Does exactly what I hoped	I have already ordered it again.	2026-07-22 05:22:06.000+00
-948	26	875	4	Very good	Tastes great, shipping took a little long.	2026-08-10 19:28:34.000+00
-949	2	875	4	Very good	Tastes great, shipping took a little long.	2026-07-22 19:28:34.000+00
-950	8	1317	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-08-11 15:10:56.000+00
-951	7	1008	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-07-28 09:29:35.000+00
-952	36	1307	5	Does exactly what I hoped	I have already ordered it again.	2026-08-01 07:13:00.000+00
-953	29	188	4	Very good	Good value and easy to use.	2026-07-31 11:34:28.000+00
-954	3	711	4	Great, small nitpicks	Good value and easy to use.	2026-07-29 15:06:11.000+00
-955	5	1159	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-07-28 22:20:12.000+00
-956	8	579	4	Solid choice	Good value and easy to use.	2026-08-02 19:36:18.000+00
-957	6	919	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-07-24 21:10:32.000+00
-958	17	1320	4	Solid choice	Good value and easy to use.	2026-08-16 02:35:35.000+00
-959	3	1321	4	Happy with it	Would recommend with a small caveat.	2026-07-27 16:31:36.000+00
-960	21	1321	3	Average	Some days great, some days flat.	2026-07-30 16:31:36.000+00
-961	13	1322	3	It is fine	Some days great, some days flat.	2026-07-23 21:15:34.000+00
-962	9	1322	3	It is fine	Some days great, some days flat.	2026-08-08 21:15:34.000+00
-963	7	189	4	Great, small nitpicks	Would recommend with a small caveat.	2026-07-28 01:25:02.000+00
-964	16	1324	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-07-27 15:22:24.000+00
-965	25	1020	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-08-09 23:53:01.000+00
-966	10	1327	4	Happy with it	Tastes great, shipping took a little long.	2026-08-03 08:30:03.000+00
-967	8	1327	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-08-19 08:30:03.000+00
-968	29	847	3	Average	Does the job but nothing special.	2026-08-15 12:37:50.000+00
-969	27	1065	4	Very good	Good value and easy to use.	2026-08-16 11:16:41.000+00
-970	5	1065	4	Very good	Tastes great, shipping took a little long.	2026-07-29 11:16:41.000+00
-971	1	1173	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-08-04 08:11:02.000+00
-972	12	1331	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-08-01 05:32:42.000+00
-973	34	1334	2	Could be better	Needed a lot of tweaking to get a decent result.	2026-08-18 19:28:04.000+00
-974	7	1336	3	Okay for the price	Some days great, some days flat.	2026-08-17 19:29:08.000+00
-975	2	1338	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-08-21 03:47:31.000+00
-976	8	1339	5	Best coffee I have bought	I have already ordered it again.	2026-08-13 03:26:11.000+00
-977	33	1341	1	Poor quality	Broke after a few weeks.	2026-08-08 03:48:03.000+00
-978	15	1343	4	Very good	Would recommend with a small caveat.	2026-08-08 20:15:22.000+00
-979	29	726	5	Does exactly what I hoped	I have already ordered it again.	2026-08-08 03:25:26.000+00
-980	4	825	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-08-07 17:40:49.000+00
-981	29	480	4	Solid choice	Tastes great, shipping took a little long.	2026-08-19 17:28:12.000+00
-982	19	1128	4	Very good	Good value and easy to use.	2026-08-05 03:47:41.000+00
-983	5	1348	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-08-02 10:45:29.000+00
-984	33	812	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-08-16 01:49:13.000+00
-985	1	710	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-08-16 22:37:32.000+00
-986	32	703	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-08-20 02:39:49.000+00
-987	7	1352	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-08-23 19:27:46.000+00
-988	16	1244	4	Very good	Good value and easy to use.	2026-08-16 19:24:11.000+00
-989	30	1244	4	Very good	Good value and easy to use.	2026-08-12 19:24:11.000+00
-990	5	185	4	Solid choice	Would recommend with a small caveat.	2026-08-13 11:28:34.000+00
-991	26	1354	4	Very good	Would recommend with a small caveat.	2026-08-25 09:53:58.000+00
-992	18	411	4	Very good	Would recommend with a small caveat.	2026-08-26 00:06:41.000+00
-993	34	411	3	Average	Some days great, some days flat.	2026-08-14 00:06:41.000+00
-994	29	1360	4	Very good	Tastes great, shipping took a little long.	2026-08-23 17:23:58.000+00
-995	6	610	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-08-27 16:34:02.000+00
-996	36	610	2	Disappointing	Quality did not match the price.	2026-08-14 16:34:02.000+00
-997	26	1008	4	Happy with it	Good value and easy to use.	2026-08-26 20:52:24.000+00
-998	8	473	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-08-18 23:40:59.000+00
-999	14	1371	3	It is fine	Does the job but nothing special.	2026-08-19 21:47:20.000+00
-1000	29	1372	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-08-25 22:15:51.000+00
-1001	9	1376	4	Solid choice	Good value and easy to use.	2026-09-03 08:01:42.000+00
-1002	5	258	5	Worth every dollar	I have already ordered it again.	2026-08-28 14:03:39.000+00
-1003	25	1378	1	Would not buy again	Support was slow and the product was faulty.	2026-09-02 07:24:57.000+00
-1004	7	1381	2	Could be better	Needed a lot of tweaking to get a decent result.	2026-08-17 19:47:43.000+00
-1005	25	1381	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-08-20 19:47:43.000+00
-1006	26	1383	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-08-18 22:32:12.000+00
-1007	27	1384	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-09-02 11:49:31.000+00
-1008	8	730	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-09-04 04:43:54.000+00
-1009	12	1386	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-08-23 19:06:19.000+00
-1010	7	751	5	Does exactly what I hoped	I have already ordered it again.	2026-08-21 23:42:27.000+00
-1011	17	1388	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-09-05 06:04:59.000+00
-1012	4	1388	5	Best coffee I have bought	I have already ordered it again.	2026-08-20 06:04:59.000+00
-1013	8	1064	5	Best coffee I have bought	I have already ordered it again.	2026-08-30 07:08:25.000+00
-1014	2	1244	5	Worth every dollar	I have already ordered it again.	2026-08-20 06:46:33.000+00
-1015	7	1395	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-09-01 12:07:12.000+00
-1016	34	1397	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-09-01 20:19:45.000+00
-1017	8	1397	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-08-26 20:19:45.000+00
-1018	10	1399	4	Very good	Good value and easy to use.	2026-08-17 17:43:16.000+00
-1019	30	1402	4	Solid choice	Good value and easy to use.	2026-08-26 21:29:17.000+00
-1020	33	1402	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-09-04 21:29:17.000+00
-1021	27	361	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-08-23 07:08:15.000+00
-1022	22	683	4	Happy with it	Would recommend with a small caveat.	2026-08-26 15:26:49.000+00
-1023	1	1408	4	Solid choice	Would recommend with a small caveat.	2026-08-27 11:11:07.000+00
-1024	8	1410	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-08-23 16:26:39.000+00
-1025	28	41	5	Best coffee I have bought	I have already ordered it again.	2026-09-04 04:40:36.000+00
-1026	21	800	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-08-31 17:31:49.000+00
-1027	25	765	5	Does exactly what I hoped	I have already ordered it again.	2026-08-29 10:32:35.000+00
-1028	5	1414	4	Solid choice	Tastes great, shipping took a little long.	2026-08-25 22:32:33.000+00
-1029	8	1122	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-08-25 21:26:44.000+00
-1030	26	1425	5	Best coffee I have bought	I have already ordered it again.	2026-09-03 14:58:03.000+00
-1031	28	500	4	Happy with it	Tastes great, shipping took a little long.	2026-08-29 18:42:12.000+00
-1032	31	1219	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-08-29 09:17:54.000+00
-1033	3	1429	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-08-26 02:51:26.000+00
-1034	25	1429	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-08-24 02:51:26.000+00
-1035	2	1430	4	Great, small nitpicks	Good value and easy to use.	2026-09-13 07:46:43.000+00
-1036	2	1431	4	Happy with it	Good value and easy to use.	2026-09-04 23:38:04.000+00
-1037	35	1152	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-09-09 22:06:01.000+00
-1038	10	1432	3	Okay for the price	Some days great, some days flat.	2026-09-09 18:57:18.000+00
-1039	1	1434	5	Worth every dollar	I have already ordered it again.	2026-09-15 22:52:22.000+00
-1040	3	156	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-08-29 03:39:06.000+00
-1041	6	1436	3	It is fine	Does the job but nothing special.	2026-08-30 07:41:19.000+00
-1042	21	1438	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-08-30 02:27:39.000+00
-1043	25	1439	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-08-30 11:49:35.000+00
-1044	15	1240	3	Okay for the price	Some days great, some days flat.	2026-09-02 17:15:49.000+00
-1045	23	336	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-09-16 08:35:45.000+00
-1046	25	1042	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-09-19 11:17:19.000+00
-1047	17	1445	4	Solid choice	Would recommend with a small caveat.	2026-09-07 01:23:35.000+00
-1048	9	1446	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-09-11 07:14:18.000+00
-1049	7	1061	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-09-11 20:55:53.000+00
-1050	1	1450	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-09-18 02:35:00.000+00
-1051	26	1394	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-09-04 05:23:24.000+00
-1052	7	1454	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-09-02 00:41:25.000+00
-1053	4	1457	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-09-12 00:56:19.000+00
-1054	27	264	5	Best coffee I have bought	I have already ordered it again.	2026-09-05 21:49:21.000+00
-1055	28	264	4	Solid choice	Good value and easy to use.	2026-09-08 21:49:21.000+00
-1056	34	993	4	Happy with it	Tastes great, shipping took a little long.	2026-09-20 00:46:12.000+00
-1057	27	1459	2	Could be better	Needed a lot of tweaking to get a decent result.	2026-09-15 15:10:56.000+00
-1058	21	713	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-09-27 04:16:41.000+00
-1059	36	713	5	Does exactly what I hoped	I have already ordered it again.	2026-09-26 04:16:41.000+00
-1060	30	838	3	Okay for the price	Does the job but nothing special.	2026-09-19 21:32:41.000+00
-1061	14	496	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-09-15 22:08:52.000+00
-1062	35	1460	4	Solid choice	Good value and easy to use.	2026-09-09 04:04:10.000+00
-1063	14	1461	5	Worth every dollar	I have already ordered it again.	2026-09-27 00:39:59.000+00
-1064	21	1462	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-09-05 05:25:42.000+00
-1065	12	1464	5	Worth every dollar	I have already ordered it again.	2026-09-16 06:50:05.000+00
-1066	29	179	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-09-29 14:53:09.000+00
-1067	27	1465	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-09-20 18:01:05.000+00
-1068	23	1465	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-09-10 18:01:05.000+00
-1069	18	1465	4	Great, small nitpicks	Good value and easy to use.	2026-09-06 18:01:05.000+00
-1070	31	1466	5	Does exactly what I hoped	I have already ordered it again.	2026-09-22 12:24:11.000+00
-1071	8	1251	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-10-01 23:39:56.000+00
-1072	18	1467	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-09-25 06:53:35.000+00
-1073	26	1469	5	Does exactly what I hoped	I have already ordered it again.	2026-09-17 06:17:53.000+00
-1074	3	1475	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-09-17 00:57:14.000+00
-1075	26	1477	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-09-11 20:34:47.000+00
-1076	1	1478	4	Happy with it	Tastes great, shipping took a little long.	2026-09-28 20:15:58.000+00
-1077	5	836	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-09-21 05:19:02.000+00
-1078	33	1359	4	Solid choice	Tastes great, shipping took a little long.	2026-09-16 18:00:19.000+00
-1079	1	1482	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-10-02 08:37:31.000+00
-1080	30	1483	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-10-02 05:42:22.000+00
-1081	7	1483	2	Disappointing	Quality did not match the price.	2026-09-21 05:42:22.000+00
-1082	3	671	4	Very good	Good value and easy to use.	2026-09-27 20:52:30.000+00
-1083	10	671	4	Happy with it	Would recommend with a small caveat.	2026-09-20 20:52:30.000+00
-1084	7	616	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-10-02 02:29:39.000+00
-1085	13	1486	4	Happy with it	Good value and easy to use.	2026-10-03 01:37:34.000+00
-1086	3	1158	4	Solid choice	Good value and easy to use.	2026-09-29 14:46:03.000+00
-1087	1	1487	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-09-25 18:49:10.000+00
-1088	25	1461	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-09-18 17:06:08.000+00
-1089	35	1461	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-09-14 17:06:08.000+00
-1090	14	1488	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-10-01 06:16:34.000+00
-1091	26	1490	5	Does exactly what I hoped	I have already ordered it again.	2026-09-28 00:34:20.000+00
-1092	25	637	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-09-16 08:23:38.000+00
-1093	27	1493	5	Worth every dollar	I have already ordered it again.	2026-09-11 17:02:24.000+00
-1094	13	1494	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-09-17 03:07:11.000+00
-1095	8	1495	5	Worth every dollar	I have already ordered it again.	2026-09-23 14:36:54.000+00
-1096	7	1495	4	Solid choice	Good value and easy to use.	2026-09-26 14:36:54.000+00
-1097	21	632	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-10-05 20:52:53.000+00
-1098	16	1497	4	Very good	Good value and easy to use.	2026-10-08 08:45:49.000+00
-1099	7	1497	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-10-10 08:45:49.000+00
-1100	33	223	4	Happy with it	Would recommend with a small caveat.	2026-10-05 03:17:07.000+00
-1101	4	1500	4	Very good	Tastes great, shipping took a little long.	2026-10-01 04:34:41.000+00
-1102	7	1502	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-09-20 16:36:32.000+00
-1103	5	1509	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-10-01 06:46:32.000+00
-1104	29	1509	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-09-19 06:46:32.000+00
-1105	1	894	5	Worth every dollar	I have already ordered it again.	2026-09-19 04:43:08.000+00
-1106	10	1512	5	Worth every dollar	I have already ordered it again.	2026-09-24 03:35:02.000+00
-1107	34	1513	5	Worth every dollar	I have already ordered it again.	2026-10-06 19:59:53.000+00
-1108	25	1515	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-10-02 14:40:57.000+00
-1109	8	1520	4	Great, small nitpicks	Would recommend with a small caveat.	2026-10-10 17:50:10.000+00
-1110	26	1520	1	Poor quality	Broke after a few weeks.	2026-10-10 17:50:10.000+00
-1111	19	1520	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-10-03 17:50:10.000+00
-1112	10	681	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-10-01 02:34:23.000+00
-1113	8	1522	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-10-17 20:02:53.000+00
-1114	14	1525	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-09-25 02:23:25.000+00
-1115	15	1526	4	Very good	Good value and easy to use.	2026-10-11 00:39:47.000+00
-1116	26	482	4	Happy with it	Good value and easy to use.	2026-09-27 09:20:26.000+00
-1117	8	482	5	Worth every dollar	I have already ordered it again.	2026-09-21 09:20:26.000+00
-1118	26	1527	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-10-10 21:40:26.000+00
-1119	26	1528	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-10-12 13:46:47.000+00
-1120	35	203	5	Best coffee I have bought	I have already ordered it again.	2026-10-07 22:10:55.000+00
-1121	27	1320	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-09-25 07:40:37.000+00
-1122	10	1531	2	Could be better	Quality did not match the price.	2026-09-26 10:07:43.000+00
-1123	21	1532	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-09-25 19:09:11.000+00
-1124	8	1533	2	Not what I expected	Quality did not match the price.	2026-10-13 22:58:47.000+00
-1125	17	1534	5	Worth every dollar	I have already ordered it again.	2026-10-06 21:54:12.000+00
-1126	7	274	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-10-01 23:25:47.000+00
-1127	34	274	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-09-25 23:25:47.000+00
-1128	18	1536	3	Average	Some days great, some days flat.	2026-09-25 02:41:41.000+00
-1129	27	1537	1	Poor quality	Broke after a few weeks.	2026-10-23 01:01:18.000+00
-1130	34	1117	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-10-14 21:42:11.000+00
-1131	5	601	5	Best coffee I have bought	I have already ordered it again.	2026-10-16 18:39:14.000+00
-1132	21	601	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-10-02 18:39:14.000+00
-1133	22	540	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-10-06 18:12:20.000+00
-1134	3	540	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-09-28 18:12:20.000+00
-1135	27	1543	5	Does exactly what I hoped	I have already ordered it again.	2026-10-08 07:32:12.000+00
-1136	14	996	5	Best coffee I have bought	I have already ordered it again.	2026-10-12 00:37:52.000+00
-1137	7	1544	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-10-10 04:14:34.000+00
-1138	19	1545	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-10-02 20:30:46.000+00
-1139	7	58	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-10-08 01:09:47.000+00
-1140	14	365	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-10-14 01:07:52.000+00
-1141	37	365	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-10-01 01:07:52.000+00
-1142	26	1551	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-10-14 22:07:01.000+00
-1143	27	1554	5	Does exactly what I hoped	I have already ordered it again.	2026-10-05 02:02:51.000+00
-1144	5	1554	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-10-21 02:02:51.000+00
-1145	21	1555	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-10-23 19:10:55.000+00
-1146	10	1166	5	Does exactly what I hoped	I have already ordered it again.	2026-10-16 23:12:17.000+00
-1147	30	1166	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-10-17 23:12:17.000+00
-1148	3	1563	5	Worth every dollar	I have already ordered it again.	2026-10-24 04:31:18.000+00
-1149	4	1267	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-10-13 00:55:30.000+00
-1150	16	1567	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-10-17 09:43:31.000+00
-1151	1	1568	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-10-09 11:47:18.000+00
-1152	31	1570	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-10-08 19:15:13.000+00
-1153	33	458	3	Average	Some days great, some days flat.	2026-10-09 00:25:32.000+00
-1154	27	1571	4	Very good	Tastes great, shipping took a little long.	2026-10-26 19:50:53.000+00
-1155	36	1340	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-10-21 07:24:43.000+00
-1156	18	1340	4	Great, small nitpicks	Good value and easy to use.	2026-10-15 07:24:43.000+00
-1157	5	1578	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-10-28 20:57:36.000+00
-1158	8	1582	2	Could be better	Needed a lot of tweaking to get a decent result.	2026-10-16 00:10:04.000+00
-1159	23	1584	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-10-17 00:27:18.000+00
-1160	33	581	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-10-23 22:31:32.000+00
-1161	10	581	4	Happy with it	Would recommend with a small caveat.	2026-10-11 22:31:32.000+00
-1162	25	1591	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-10-31 01:54:42.000+00
-1163	29	698	4	Very good	Tastes great, shipping took a little long.	2026-10-29 17:28:25.000+00
-1164	29	1595	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-10-12 17:16:12.000+00
-1165	6	1595	4	Happy with it	Tastes great, shipping took a little long.	2026-10-29 17:16:12.000+00
-1166	10	1007	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-10-18 17:49:46.000+00
-1167	27	567	3	Okay for the price	Some days great, some days flat.	2026-10-21 00:57:18.000+00
-1168	1	1601	4	Happy with it	Would recommend with a small caveat.	2026-10-29 22:02:26.000+00
-1169	31	1602	5	Does exactly what I hoped	I have already ordered it again.	2026-10-28 10:25:46.000+00
-1170	1	1602	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-10-14 10:25:46.000+00
-1171	25	1506	2	Not what I expected	Quality did not match the price.	2026-10-29 15:53:39.000+00
-1172	37	324	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-10-21 17:08:33.000+00
-1173	5	578	4	Very good	Would recommend with a small caveat.	2026-10-23 12:33:25.000+00
-1174	22	1199	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-10-27 03:13:48.000+00
-1175	2	1199	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-10-25 03:13:48.000+00
-1176	1	1249	5	Worth every dollar	I have already ordered it again.	2026-10-27 17:26:49.000+00
-1177	21	1611	4	Very good	Tastes great, shipping took a little long.	2026-10-30 04:32:37.000+00
-1178	26	1500	4	Great, small nitpicks	Good value and easy to use.	2026-10-27 16:56:38.000+00
-1179	21	1587	4	Solid choice	Would recommend with a small caveat.	2026-10-23 23:08:47.000+00
-1180	6	1587	4	Very good	Tastes great, shipping took a little long.	2026-10-29 23:08:47.000+00
-1181	36	1587	5	Best coffee I have bought	I have already ordered it again.	2026-10-27 23:08:47.000+00
-1182	36	1300	5	Does exactly what I hoped	I have already ordered it again.	2026-10-25 17:15:56.000+00
-1183	6	1632	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-10-23 05:24:31.000+00
-1184	7	1651	3	It is fine	Does the job but nothing special.	2026-10-28 03:06:10.000+00
-1185	32	1653	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-10-31 23:01:21.000+00
+1	14	43	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-05-30 17:11:59.000+00
+2	19	43	4	Great, small nitpicks	Would recommend with a small caveat.	2025-05-15 17:11:59.000+00
+3	34	44	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-05-11 06:29:33.000+00
+4	36	48	4	Solid choice	Good value and easy to use.	2025-05-15 01:01:05.000+00
+5	25	50	5	Best coffee I have bought	I have already ordered it again.	2025-05-11 09:02:50.000+00
+6	22	52	5	Does exactly what I hoped	I have already ordered it again.	2025-05-30 13:38:16.000+00
+7	14	55	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-05-27 14:19:39.000+00
+8	13	57	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-05-27 19:19:44.000+00
+9	11	59	5	Worth every dollar	I have already ordered it again.	2025-06-02 17:21:52.000+00
+10	30	43	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-05-21 09:27:13.000+00
+11	36	63	3	It is fine	Some days great, some days flat.	2025-05-16 01:50:33.000+00
+12	35	42	4	Happy with it	Tastes great, shipping took a little long.	2025-05-18 06:49:11.000+00
+13	1	41	2	Could be better	Quality did not match the price.	2025-05-28 23:42:31.000+00
+14	26	54	1	Would not buy again	Broke after a few weeks.	2025-05-24 14:29:58.000+00
+15	17	69	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-06-07 16:21:24.000+00
+16	1	69	4	Great, small nitpicks	Would recommend with a small caveat.	2025-05-28 16:21:24.000+00
+17	17	72	3	It is fine	Does the job but nothing special.	2025-05-18 09:07:55.000+00
+18	13	68	5	Does exactly what I hoped	I have already ordered it again.	2025-05-24 02:43:08.000+00
+19	26	74	4	Happy with it	Tastes great, shipping took a little long.	2025-06-01 09:03:19.000+00
+20	33	75	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-05-21 00:04:16.000+00
+21	8	78	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-05-30 07:11:48.000+00
+22	7	79	5	Worth every dollar	I have already ordered it again.	2025-05-21 04:41:01.000+00
+23	21	82	5	Best coffee I have bought	I have already ordered it again.	2025-06-10 03:49:42.000+00
+24	29	83	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-05-27 18:54:35.000+00
+25	7	84	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-06-08 23:25:07.000+00
+26	37	84	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-06-11 23:25:07.000+00
+27	5	66	3	Average	Some days great, some days flat.	2025-05-30 18:13:23.000+00
+28	12	59	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2025-05-31 00:20:27.000+00
+29	36	91	5	Worth every dollar	I have already ordered it again.	2025-06-03 11:14:24.000+00
+30	12	88	2	Disappointing	Quality did not match the price.	2025-06-08 16:22:09.000+00
+31	26	55	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-06-19 08:55:02.000+00
+32	13	82	3	Average	Does the job but nothing special.	2025-06-12 15:03:33.000+00
+33	1	100	4	Great, small nitpicks	Good value and easy to use.	2025-06-20 02:41:35.000+00
+34	17	49	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-06-24 00:59:49.000+00
+35	17	101	3	Average	Some days great, some days flat.	2025-06-21 07:00:15.000+00
+36	23	101	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-06-16 07:00:15.000+00
+37	23	104	2	Disappointing	Quality did not match the price.	2025-06-12 10:28:27.000+00
+38	7	106	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-06-06 00:10:42.000+00
+39	4	45	3	Average	Does the job but nothing special.	2025-06-01 12:32:49.000+00
+40	13	45	5	Worth every dollar	I have already ordered it again.	2025-06-04 12:32:49.000+00
+41	27	102	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-06-12 23:45:50.000+00
+42	10	91	5	Best coffee I have bought	I have already ordered it again.	2025-06-06 08:52:25.000+00
+43	6	109	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-06-07 16:51:46.000+00
+44	4	111	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-06-23 15:43:00.000+00
+45	28	42	1	Stopped working	Support was slow and the product was faulty.	2025-06-22 22:31:48.000+00
+46	16	114	2	Not what I expected	Quality did not match the price.	2025-06-18 17:55:13.000+00
+47	32	118	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-06-11 04:28:43.000+00
+48	8	108	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-06-12 05:49:02.000+00
+49	7	119	4	Very good	Would recommend with a small caveat.	2025-06-27 02:32:26.000+00
+50	3	120	4	Solid choice	Good value and easy to use.	2025-06-16 20:34:26.000+00
+51	27	120	5	Worth every dollar	I have already ordered it again.	2025-06-24 20:34:26.000+00
+52	27	125	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-06-28 11:12:08.000+00
+53	2	84	1	Stopped working	Support was slow and the product was faulty.	2025-06-22 07:07:58.000+00
+54	23	126	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-06-28 11:12:54.000+00
+55	4	128	4	Great, small nitpicks	Would recommend with a small caveat.	2025-06-23 13:30:30.000+00
+56	13	129	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-06-30 02:01:50.000+00
+57	33	107	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-06-24 06:00:59.000+00
+58	25	134	4	Very good	Good value and easy to use.	2025-06-25 04:20:12.000+00
+59	3	134	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-07-04 04:20:12.000+00
+60	1	51	3	Average	Some days great, some days flat.	2025-06-20 05:09:12.000+00
+61	8	139	4	Very good	Would recommend with a small caveat.	2025-06-24 06:09:15.000+00
+62	28	139	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-07-09 06:09:15.000+00
+63	14	143	3	Average	Some days great, some days flat.	2025-06-23 23:00:55.000+00
+64	9	145	4	Solid choice	Good value and easy to use.	2025-06-17 02:25:58.000+00
+65	29	148	4	Solid choice	Would recommend with a small caveat.	2025-06-21 21:09:56.000+00
+66	31	152	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-07-06 04:27:44.000+00
+67	27	45	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-07-03 16:42:09.000+00
+68	30	156	4	Very good	Good value and easy to use.	2025-07-09 02:19:51.000+00
+69	2	157	5	Does exactly what I hoped	I have already ordered it again.	2025-07-11 07:14:02.000+00
+70	10	158	5	Best coffee I have bought	I have already ordered it again.	2025-06-26 22:29:17.000+00
+71	35	159	4	Great, small nitpicks	Good value and easy to use.	2025-07-06 22:30:30.000+00
+72	7	161	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-07-10 00:17:24.000+00
+73	12	162	4	Happy with it	Would recommend with a small caveat.	2025-07-11 23:16:19.000+00
+74	33	162	4	Great, small nitpicks	Good value and easy to use.	2025-07-15 23:16:19.000+00
+75	17	118	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-06-26 03:54:41.000+00
+76	35	118	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-06-24 03:54:41.000+00
+77	7	77	3	Okay for the price	Some days great, some days flat.	2025-07-17 23:56:37.000+00
+78	29	167	5	Worth every dollar	I have already ordered it again.	2025-07-13 09:49:12.000+00
+79	25	173	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-07-04 00:00:58.000+00
+80	33	175	5	Does exactly what I hoped	I have already ordered it again.	2025-06-28 14:06:51.000+00
+81	37	177	4	Very good	Good value and easy to use.	2025-07-01 16:43:50.000+00
+82	2	178	5	Best coffee I have bought	I have already ordered it again.	2025-07-02 02:19:23.000+00
+83	30	179	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-07-22 15:42:27.000+00
+84	34	159	4	Solid choice	Good value and easy to use.	2025-07-04 19:26:21.000+00
+85	22	159	4	Great, small nitpicks	Tastes great, shipping took a little long.	2025-07-26 19:26:21.000+00
+86	2	184	4	Solid choice	Would recommend with a small caveat.	2025-07-24 14:06:27.000+00
+87	3	186	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-07-16 01:26:38.000+00
+88	29	187	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-07-06 16:39:12.000+00
+89	5	188	1	Stopped working	Broke after a few weeks.	2025-07-15 09:13:18.000+00
+90	1	188	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-07-04 09:13:18.000+00
+91	36	177	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-07-16 11:51:17.000+00
+92	31	69	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-07-28 14:44:00.000+00
+93	17	67	3	Average	Some days great, some days flat.	2025-07-14 12:26:54.000+00
+94	28	121	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-07-21 01:23:57.000+00
+95	35	121	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-07-26 01:23:57.000+00
+96	30	150	3	Okay for the price	Some days great, some days flat.	2025-07-19 22:10:14.000+00
+97	2	195	3	Okay for the price	Does the job but nothing special.	2025-07-25 00:09:25.000+00
+98	4	201	4	Solid choice	Tastes great, shipping took a little long.	2025-08-02 17:35:49.000+00
+99	17	45	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2025-08-05 09:40:34.000+00
+100	30	45	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-07-18 09:40:34.000+00
+101	26	133	3	It is fine	Does the job but nothing special.	2025-07-28 14:50:07.000+00
+102	25	205	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-07-28 15:55:26.000+00
+103	25	120	2	Disappointing	Needed a lot of tweaking to get a decent result.	2025-07-18 19:50:59.000+00
+104	29	201	4	Happy with it	Good value and easy to use.	2025-07-22 02:37:44.000+00
+105	6	201	2	Not what I expected	Quality did not match the price.	2025-08-03 02:37:44.000+00
+106	4	211	4	Very good	Would recommend with a small caveat.	2025-08-04 07:46:06.000+00
+107	7	93	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-08-03 01:34:42.000+00
+108	8	212	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-08-09 01:57:43.000+00
+109	3	114	4	Very good	Would recommend with a small caveat.	2025-08-11 22:50:55.000+00
+110	30	117	4	Very good	Would recommend with a small caveat.	2025-07-27 14:42:11.000+00
+111	25	69	3	Average	Some days great, some days flat.	2025-07-25 22:28:21.000+00
+112	35	21	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-07-22 03:36:07.000+00
+113	23	215	4	Happy with it	Good value and easy to use.	2025-07-25 00:35:34.000+00
+114	14	216	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-08-06 08:09:56.000+00
+115	5	216	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-08-06 08:09:56.000+00
+116	14	176	4	Solid choice	Tastes great, shipping took a little long.	2025-08-01 14:56:48.000+00
+117	30	217	5	Best coffee I have bought	I have already ordered it again.	2025-08-05 16:56:03.000+00
+118	1	217	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-08-01 16:56:03.000+00
+119	34	219	3	Average	Some days great, some days flat.	2025-07-23 15:31:05.000+00
+120	1	223	5	Best coffee I have bought	I have already ordered it again.	2025-07-23 18:44:08.000+00
+121	22	223	5	Best coffee I have bought	I have already ordered it again.	2025-08-04 18:44:08.000+00
+122	10	225	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-08-05 22:40:31.000+00
+123	10	105	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-08-05 21:27:05.000+00
+124	10	230	5	Worth every dollar	I have already ordered it again.	2025-08-03 12:50:38.000+00
+125	30	145	4	Very good	Tastes great, shipping took a little long.	2025-08-07 22:14:11.000+00
+126	19	115	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-08-07 01:51:18.000+00
+127	33	148	5	Best coffee I have bought	I have already ordered it again.	2025-08-09 04:01:10.000+00
+128	9	138	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-08-02 21:13:06.000+00
+129	13	132	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-08-08 04:59:17.000+00
+130	34	239	5	Does exactly what I hoped	I have already ordered it again.	2025-08-22 01:28:22.000+00
+131	28	242	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-08-25 02:20:42.000+00
+132	14	69	4	Very good	Good value and easy to use.	2025-08-20 01:42:44.000+00
+133	34	244	4	Happy with it	Tastes great, shipping took a little long.	2025-08-22 17:06:56.000+00
+134	8	244	4	Great, small nitpicks	Tastes great, shipping took a little long.	2025-08-20 17:06:56.000+00
+135	26	65	4	Very good	Tastes great, shipping took a little long.	2025-08-15 20:43:09.000+00
+136	2	246	3	Okay for the price	Some days great, some days flat.	2025-08-25 22:06:28.000+00
+137	3	248	5	Best coffee I have bought	I have already ordered it again.	2025-08-17 03:51:07.000+00
+138	30	250	5	Does exactly what I hoped	I have already ordered it again.	2025-08-26 06:17:48.000+00
+139	33	95	4	Great, small nitpicks	Would recommend with a small caveat.	2025-08-23 21:24:41.000+00
+140	26	222	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-08-17 12:44:13.000+00
+141	1	210	5	Does exactly what I hoped	I have already ordered it again.	2025-08-26 23:16:29.000+00
+142	33	258	3	Average	Does the job but nothing special.	2025-08-20 05:40:24.000+00
+143	33	261	4	Solid choice	Tastes great, shipping took a little long.	2025-08-21 23:38:50.000+00
+144	7	262	4	Very good	Good value and easy to use.	2025-08-19 19:40:37.000+00
+145	28	185	4	Solid choice	Good value and easy to use.	2025-08-30 18:46:33.000+00
+146	3	263	4	Happy with it	Tastes great, shipping took a little long.	2025-08-31 10:37:38.000+00
+147	13	264	5	Does exactly what I hoped	I have already ordered it again.	2025-08-23 21:46:58.000+00
+148	17	271	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-08-23 12:01:29.000+00
+149	33	271	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-08-26 12:01:29.000+00
+150	12	75	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-08-18 18:43:31.000+00
+151	34	146	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-09-06 02:58:53.000+00
+152	26	275	5	Best coffee I have bought	I have already ordered it again.	2025-09-14 01:06:18.000+00
+153	21	204	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-08-24 11:22:31.000+00
+154	7	204	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-08-31 11:22:31.000+00
+155	34	280	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-08-31 17:03:09.000+00
+156	29	166	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-09-01 05:27:28.000+00
+157	26	282	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-09-06 03:25:40.000+00
+158	2	283	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-09-04 18:42:41.000+00
+159	19	284	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-08-30 01:12:47.000+00
+160	19	285	4	Happy with it	Good value and easy to use.	2025-09-13 23:37:36.000+00
+161	11	285	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2025-08-30 23:37:36.000+00
+162	4	286	5	Does exactly what I hoped	I have already ordered it again.	2025-09-03 23:11:22.000+00
+163	33	288	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-09-16 20:35:40.000+00
+164	4	289	4	Solid choice	Tastes great, shipping took a little long.	2025-08-31 12:25:04.000+00
+165	38	118	4	Happy with it	Tastes great, shipping took a little long.	2025-08-30 23:53:38.000+00
+166	29	294	4	Happy with it	Good value and easy to use.	2025-09-08 03:36:18.000+00
+167	11	83	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-09-03 18:04:27.000+00
+168	17	296	3	It is fine	Some days great, some days flat.	2025-09-09 12:20:42.000+00
+169	7	298	5	Worth every dollar	I have already ordered it again.	2025-09-07 04:05:01.000+00
+170	26	301	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-09-07 02:42:10.000+00
+171	13	60	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-09-11 05:10:33.000+00
+172	14	303	4	Very good	Would recommend with a small caveat.	2025-09-18 21:16:40.000+00
+173	12	306	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-09-05 10:11:30.000+00
+174	31	307	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-09-09 00:01:51.000+00
+175	29	235	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-09-20 14:55:08.000+00
+176	24	309	5	Does exactly what I hoped	I have already ordered it again.	2025-09-16 00:05:44.000+00
+177	1	311	1	Stopped working	Broke after a few weeks.	2025-09-08 11:18:28.000+00
+178	8	114	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-09-09 00:19:42.000+00
+179	27	194	4	Very good	Would recommend with a small caveat.	2025-09-30 12:50:49.000+00
+180	32	315	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-09-12 16:23:50.000+00
+181	21	238	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-09-08 21:41:35.000+00
+182	7	184	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-09-18 12:16:39.000+00
+183	26	75	5	Best coffee I have bought	I have already ordered it again.	2025-09-09 02:23:56.000+00
+184	23	43	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-09-15 01:33:19.000+00
+185	1	319	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-09-18 14:14:40.000+00
+186	29	321	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-09-28 23:28:03.000+00
+187	28	132	5	Does exactly what I hoped	I have already ordered it again.	2025-09-06 00:34:32.000+00
+188	28	322	3	It is fine	Some days great, some days flat.	2025-09-15 07:58:15.000+00
+189	7	323	2	Not what I expected	Quality did not match the price.	2025-09-11 01:30:37.000+00
+190	7	324	2	Not what I expected	Quality did not match the price.	2025-09-24 22:42:23.000+00
+191	34	194	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-09-15 10:07:57.000+00
+192	7	328	4	Very good	Tastes great, shipping took a little long.	2025-09-26 21:35:20.000+00
+193	31	330	5	Does exactly what I hoped	I have already ordered it again.	2025-09-29 18:28:56.000+00
+194	13	191	1	Would not buy again	Support was slow and the product was faulty.	2025-09-20 06:02:20.000+00
+195	14	191	2	Disappointing	Quality did not match the price.	2025-09-28 06:02:20.000+00
+196	2	334	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-09-22 20:16:53.000+00
+197	8	338	3	Okay for the price	Does the job but nothing special.	2025-09-15 17:06:19.000+00
+198	1	342	5	Best coffee I have bought	I have already ordered it again.	2025-09-28 11:20:35.000+00
+199	10	342	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-09-26 11:20:35.000+00
+200	2	343	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-10-11 00:14:21.000+00
+201	33	343	5	Does exactly what I hoped	I have already ordered it again.	2025-09-21 00:14:21.000+00
+202	33	350	5	Does exactly what I hoped	I have already ordered it again.	2025-09-25 10:51:16.000+00
+203	10	264	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-10-06 09:40:07.000+00
+204	21	264	3	Average	Some days great, some days flat.	2025-10-15 09:40:07.000+00
+205	35	351	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-09-24 12:17:16.000+00
+206	8	355	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-09-20 05:13:48.000+00
+207	30	165	4	Very good	Good value and easy to use.	2025-10-15 12:51:43.000+00
+208	1	358	5	Best coffee I have bought	I have already ordered it again.	2025-10-08 18:34:28.000+00
+209	4	79	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-09-29 07:08:38.000+00
+210	34	363	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-10-01 08:00:47.000+00
+211	1	364	4	Great, small nitpicks	Good value and easy to use.	2025-10-15 19:21:01.000+00
+212	30	162	2	Disappointing	Quality did not match the price.	2025-10-06 23:17:01.000+00
+213	12	217	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-10-14 19:07:45.000+00
+214	13	314	5	Best coffee I have bought	I have already ordered it again.	2025-10-13 19:49:47.000+00
+215	8	366	5	Best coffee I have bought	I have already ordered it again.	2025-10-11 18:56:18.000+00
+216	25	367	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-10-22 17:27:58.000+00
+217	1	159	4	Solid choice	Good value and easy to use.	2025-10-18 10:03:20.000+00
+218	26	51	3	Average	Some days great, some days flat.	2025-10-09 13:36:24.000+00
+219	8	370	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-10-24 12:42:58.000+00
+220	33	96	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-10-19 00:08:01.000+00
+221	14	358	3	It is fine	Does the job but nothing special.	2025-11-04 03:33:35.000+00
+222	6	66	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-10-27 23:17:14.000+00
+223	13	208	3	Okay for the price	Some days great, some days flat.	2025-10-06 21:47:03.000+00
+224	17	375	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-10-25 17:44:33.000+00
+225	14	283	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-10-13 20:51:30.000+00
+226	7	135	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-10-19 21:56:01.000+00
+227	31	237	4	Very good	Good value and easy to use.	2025-10-14 11:15:10.000+00
+228	22	381	4	Happy with it	Good value and easy to use.	2025-10-24 05:59:59.000+00
+229	37	382	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-10-12 16:03:39.000+00
+230	27	100	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-10-16 08:19:55.000+00
+231	8	392	3	Average	Some days great, some days flat.	2025-11-01 09:17:26.000+00
+232	5	394	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2025-10-28 11:19:16.000+00
+233	36	394	5	Worth every dollar	I have already ordered it again.	2025-10-30 11:19:16.000+00
+234	14	339	4	Very good	Would recommend with a small caveat.	2025-10-20 06:45:59.000+00
+235	14	259	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-10-17 05:50:04.000+00
+236	17	327	1	Poor quality	Broke after a few weeks.	2025-11-07 11:22:19.000+00
+237	25	300	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-11-05 08:31:42.000+00
+238	14	148	4	Solid choice	Would recommend with a small caveat.	2025-10-20 03:02:02.000+00
+239	18	53	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-10-17 09:58:01.000+00
+240	12	165	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-10-17 15:26:00.000+00
+241	37	400	5	Does exactly what I hoped	I have already ordered it again.	2025-11-10 21:26:24.000+00
+242	26	402	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-11-18 00:34:20.000+00
+243	14	403	4	Very good	Would recommend with a small caveat.	2025-11-11 23:47:49.000+00
+244	5	403	4	Great, small nitpicks	Would recommend with a small caveat.	2025-10-26 23:47:49.000+00
+245	8	404	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-11-13 05:22:49.000+00
+246	7	406	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-11-07 06:08:33.000+00
+247	23	407	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-11-07 06:23:05.000+00
+248	15	410	4	Happy with it	Good value and easy to use.	2025-11-11 08:43:03.000+00
+249	25	410	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-11-12 08:43:03.000+00
+250	36	421	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-10-27 17:04:57.000+00
+251	36	422	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-11-11 22:53:23.000+00
+252	21	75	2	Could be better	Quality did not match the price.	2025-11-12 04:39:02.000+00
+253	33	63	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-11-05 20:01:19.000+00
+254	22	215	4	Great, small nitpicks	Good value and easy to use.	2025-11-13 10:17:34.000+00
+255	8	428	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-10-28 13:04:17.000+00
+256	38	430	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-10-28 08:53:14.000+00
+257	8	431	3	Okay for the price	Does the job but nothing special.	2025-11-21 16:43:40.000+00
+258	26	432	4	Solid choice	Tastes great, shipping took a little long.	2025-11-01 21:14:42.000+00
+259	33	434	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-11-24 07:26:17.000+00
+260	7	344	3	Okay for the price	Does the job but nothing special.	2025-11-11 17:05:13.000+00
+261	13	344	4	Solid choice	Good value and easy to use.	2025-11-13 17:05:13.000+00
+262	7	436	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-11-17 11:13:03.000+00
+263	12	260	5	Does exactly what I hoped	I have already ordered it again.	2025-11-16 04:28:34.000+00
+264	8	437	2	Disappointing	Quality did not match the price.	2025-11-15 18:59:26.000+00
+265	34	437	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-11-21 18:59:26.000+00
+266	25	439	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-11-15 09:09:49.000+00
+267	32	403	2	Disappointing	Needed a lot of tweaking to get a decent result.	2025-11-10 20:42:19.000+00
+268	16	367	4	Very good	Would recommend with a small caveat.	2025-11-22 23:14:03.000+00
+269	27	444	5	Best coffee I have bought	I have already ordered it again.	2025-11-22 01:03:01.000+00
+270	37	289	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-11-03 05:38:50.000+00
+271	1	448	3	It is fine	Some days great, some days flat.	2025-11-26 21:12:39.000+00
+272	36	315	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-11-25 01:36:25.000+00
+273	1	450	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-11-28 05:48:41.000+00
+274	30	450	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-11-24 05:48:41.000+00
+275	11	457	3	Okay for the price	Does the job but nothing special.	2025-11-26 04:11:18.000+00
+276	14	457	3	It is fine	Some days great, some days flat.	2025-11-08 04:11:18.000+00
+277	6	459	3	Average	Some days great, some days flat.	2025-11-12 05:04:03.000+00
+278	4	459	5	Best coffee I have bought	I have already ordered it again.	2025-11-20 05:04:03.000+00
+279	8	56	5	Worth every dollar	I have already ordered it again.	2025-11-15 12:34:34.000+00
+280	8	202	5	Does exactly what I hoped	I have already ordered it again.	2025-11-14 15:43:47.000+00
+281	20	390	4	Happy with it	Tastes great, shipping took a little long.	2025-11-14 10:37:09.000+00
+282	7	390	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-11-18 10:37:09.000+00
+283	2	464	4	Solid choice	Tastes great, shipping took a little long.	2025-11-21 14:41:31.000+00
+284	5	117	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-11-26 13:25:57.000+00
+285	19	466	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-11-12 18:34:40.000+00
+286	28	466	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-11-11 18:34:40.000+00
+287	36	467	3	Okay for the price	Does the job but nothing special.	2025-11-11 21:06:47.000+00
+288	3	469	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-11-27 12:44:44.000+00
+289	36	470	5	Does exactly what I hoped	I have already ordered it again.	2025-12-01 09:52:37.000+00
+290	5	471	4	Great, small nitpicks	Tastes great, shipping took a little long.	2025-11-21 05:33:53.000+00
+291	5	472	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-11-25 14:58:06.000+00
+292	1	77	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-11-19 16:15:52.000+00
+293	7	474	4	Great, small nitpicks	Good value and easy to use.	2025-12-01 10:07:41.000+00
+294	9	476	5	Best coffee I have bought	I have already ordered it again.	2025-11-14 08:38:42.000+00
+295	1	61	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-11-27 23:22:55.000+00
+296	26	480	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-11-17 22:22:36.000+00
+297	3	287	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-11-17 13:21:15.000+00
+298	36	481	5	Best coffee I have bought	I have already ordered it again.	2025-11-26 12:33:32.000+00
+299	26	485	5	Does exactly what I hoped	I have already ordered it again.	2025-11-24 18:25:26.000+00
+300	19	486	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-11-23 18:35:10.000+00
+301	16	329	4	Happy with it	Good value and easy to use.	2025-11-14 06:34:59.000+00
+302	35	433	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-11-24 10:45:49.000+00
+303	3	269	2	Could be better	Quality did not match the price.	2025-11-25 21:13:49.000+00
+304	36	491	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-12-01 20:58:35.000+00
+305	37	478	4	Great, small nitpicks	Would recommend with a small caveat.	2025-11-21 10:00:40.000+00
+306	5	228	4	Solid choice	Would recommend with a small caveat.	2025-11-15 13:31:53.000+00
+307	26	496	5	Worth every dollar	I have already ordered it again.	2025-11-25 00:54:44.000+00
+308	6	499	5	Worth every dollar	I have already ordered it again.	2025-11-17 05:52:16.000+00
+309	21	503	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-12-08 03:36:34.000+00
+310	37	460	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-11-29 07:17:37.000+00
+311	26	362	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-12-02 11:56:37.000+00
+312	7	412	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-12-01 13:53:40.000+00
+313	35	412	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-12-03 13:53:40.000+00
+314	36	366	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-12-07 13:53:05.000+00
+315	36	509	4	Solid choice	Good value and easy to use.	2025-12-03 07:37:02.000+00
+316	7	510	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-11-30 11:46:50.000+00
+317	14	229	4	Very good	Tastes great, shipping took a little long.	2025-12-05 19:40:14.000+00
+318	28	514	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-12-05 04:03:10.000+00
+319	8	344	3	It is fine	Some days great, some days flat.	2025-12-10 22:20:06.000+00
+320	23	344	5	Best coffee I have bought	I have already ordered it again.	2025-12-01 22:20:06.000+00
+321	37	516	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-11-20 21:09:10.000+00
+322	23	91	4	Solid choice	Tastes great, shipping took a little long.	2025-11-20 22:28:30.000+00
+323	33	517	3	Average	Does the job but nothing special.	2025-11-27 06:54:33.000+00
+324	18	519	4	Very good	Would recommend with a small caveat.	2025-11-21 09:04:23.000+00
+325	1	519	5	Worth every dollar	I have already ordered it again.	2025-11-18 09:04:23.000+00
+326	25	356	5	Does exactly what I hoped	I have already ordered it again.	2025-12-09 07:32:33.000+00
+327	23	515	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-11-25 07:37:45.000+00
+328	38	504	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-12-13 08:06:26.000+00
+329	4	521	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-12-09 10:58:02.000+00
+330	35	522	4	Happy with it	Would recommend with a small caveat.	2025-12-06 21:05:17.000+00
+331	36	251	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-12-12 15:11:01.000+00
+332	38	525	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-11-28 20:56:15.000+00
+333	1	102	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-11-26 00:47:26.000+00
+334	26	102	4	Solid choice	Good value and easy to use.	2025-12-09 00:47:26.000+00
+335	12	526	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-11-29 23:52:35.000+00
+336	38	527	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-12-15 02:30:34.000+00
+337	34	528	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-12-07 14:49:37.000+00
+338	20	219	3	It is fine	Some days great, some days flat.	2025-12-12 03:00:38.000+00
+339	26	203	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-11-28 03:47:15.000+00
+340	21	203	2	Disappointing	Quality did not match the price.	2025-12-09 03:47:15.000+00
+341	36	534	3	Okay for the price	Some days great, some days flat.	2025-12-20 02:51:32.000+00
+342	21	539	4	Great, small nitpicks	Would recommend with a small caveat.	2025-12-09 17:16:38.000+00
+343	4	222	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-12-03 19:34:58.000+00
+344	28	541	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-12-12 05:45:17.000+00
+345	28	542	4	Solid choice	Tastes great, shipping took a little long.	2025-11-26 23:17:22.000+00
+346	37	543	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-12-02 04:16:15.000+00
+347	7	234	4	Great, small nitpicks	Would recommend with a small caveat.	2025-12-12 19:40:31.000+00
+348	26	398	4	Great, small nitpicks	Would recommend with a small caveat.	2025-12-08 15:18:35.000+00
+349	2	245	4	Happy with it	Tastes great, shipping took a little long.	2025-11-30 10:21:26.000+00
+350	25	245	3	Average	Does the job but nothing special.	2025-12-15 10:21:26.000+00
+351	8	70	5	Best coffee I have bought	I have already ordered it again.	2025-12-05 21:30:07.000+00
+352	5	548	4	Great, small nitpicks	Good value and easy to use.	2025-12-07 04:41:13.000+00
+353	37	549	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-11-27 02:43:26.000+00
+354	33	551	2	Could be better	Quality did not match the price.	2025-12-08 01:40:38.000+00
+355	8	552	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-12-11 02:31:17.000+00
+356	7	554	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-12-14 10:15:20.000+00
+357	36	554	4	Solid choice	Tastes great, shipping took a little long.	2025-12-19 10:15:20.000+00
+358	38	268	1	Poor quality	Broke after a few weeks.	2025-12-13 18:37:56.000+00
+359	5	559	4	Very good	Would recommend with a small caveat.	2025-12-09 22:27:24.000+00
+360	17	560	4	Happy with it	Good value and easy to use.	2025-12-11 22:56:44.000+00
+361	25	560	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-12-07 22:56:44.000+00
+362	8	182	5	Does exactly what I hoped	I have already ordered it again.	2025-12-04 11:05:27.000+00
+363	24	182	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-12-19 11:05:27.000+00
+364	2	182	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-12-16 11:05:27.000+00
+365	28	442	5	Does exactly what I hoped	I have already ordered it again.	2025-12-18 12:19:38.000+00
+366	23	442	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-12-17 12:19:38.000+00
+367	34	379	5	Worth every dollar	I have already ordered it again.	2025-12-11 17:37:36.000+00
+368	10	358	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-12-08 00:03:44.000+00
+369	22	397	4	Great, small nitpicks	Tastes great, shipping took a little long.	2025-12-17 01:15:27.000+00
+370	5	567	3	Okay for the price	Does the job but nothing special.	2025-12-05 07:03:17.000+00
+371	23	568	3	Okay for the price	Does the job but nothing special.	2025-12-08 19:21:36.000+00
+372	36	504	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-12-12 00:57:12.000+00
+373	1	142	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-12-21 06:28:17.000+00
+374	7	297	4	Very good	Good value and easy to use.	2025-12-11 15:00:38.000+00
+375	29	459	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-12-10 23:46:22.000+00
+376	33	459	5	Worth every dollar	I have already ordered it again.	2025-12-19 23:46:22.000+00
+377	14	574	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-12-24 21:25:59.000+00
+378	20	336	4	Happy with it	Tastes great, shipping took a little long.	2025-12-06 11:08:48.000+00
+379	27	336	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-12-08 11:08:48.000+00
+380	5	336	4	Happy with it	Good value and easy to use.	2025-12-08 11:08:48.000+00
+381	9	82	4	Solid choice	Would recommend with a small caveat.	2025-12-09 13:26:31.000+00
+382	22	580	4	Solid choice	Good value and easy to use.	2025-12-22 04:32:45.000+00
+383	33	580	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-12-07 04:32:45.000+00
+384	37	581	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-12-09 03:12:33.000+00
+385	37	113	4	Solid choice	Tastes great, shipping took a little long.	2025-12-20 13:15:56.000+00
+386	4	480	5	Worth every dollar	I have already ordered it again.	2025-12-13 18:14:15.000+00
+387	16	325	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-12-11 22:15:29.000+00
+388	13	454	1	Poor quality	Support was slow and the product was faulty.	2025-12-16 19:26:55.000+00
+389	36	454	4	Great, small nitpicks	Good value and easy to use.	2025-12-24 19:26:55.000+00
+390	25	361	3	Average	Some days great, some days flat.	2025-12-16 02:47:03.000+00
+391	4	585	4	Solid choice	Would recommend with a small caveat.	2025-12-29 09:06:25.000+00
+392	25	553	5	Worth every dollar	I have already ordered it again.	2025-12-14 09:01:48.000+00
+393	38	553	5	Does exactly what I hoped	I have already ordered it again.	2025-12-19 09:01:48.000+00
+394	8	587	4	Very good	Tastes great, shipping took a little long.	2025-12-12 01:17:45.000+00
+395	10	309	5	Worth every dollar	I have already ordered it again.	2025-12-19 17:40:00.000+00
+396	15	589	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-12-22 09:39:14.000+00
+397	38	589	2	Could be better	Quality did not match the price.	2025-12-15 09:39:14.000+00
+398	28	594	4	Solid choice	Tastes great, shipping took a little long.	2025-12-10 02:28:01.000+00
+399	24	394	4	Happy with it	Good value and easy to use.	2026-01-03 16:28:38.000+00
+400	21	221	3	Average	Some days great, some days flat.	2025-12-07 02:36:10.000+00
+401	5	58	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-12-20 15:42:56.000+00
+402	15	58	5	Best coffee I have bought	I have already ordered it again.	2025-12-13 15:42:56.000+00
+403	20	523	4	Great, small nitpicks	Would recommend with a small caveat.	2025-12-25 07:08:26.000+00
+404	18	603	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-12-09 06:48:01.000+00
+405	2	172	2	Not what I expected	Quality did not match the price.	2025-12-10 14:15:01.000+00
+406	13	610	4	Very good	Tastes great, shipping took a little long.	2025-12-09 03:12:33.000+00
+407	13	612	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-12-09 01:29:31.000+00
+408	23	370	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-12-21 12:39:48.000+00
+409	17	123	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-12-23 16:53:58.000+00
+410	27	488	4	Solid choice	Tastes great, shipping took a little long.	2025-12-09 02:46:25.000+00
+411	8	618	4	Great, small nitpicks	Tastes great, shipping took a little long.	2025-12-26 14:07:29.000+00
+412	6	619	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-12-23 08:55:21.000+00
+413	33	619	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-12-15 08:55:21.000+00
+414	16	621	4	Very good	Tastes great, shipping took a little long.	2025-12-25 22:51:14.000+00
+415	4	623	4	Happy with it	Tastes great, shipping took a little long.	2025-12-22 22:49:55.000+00
+416	15	31	3	Average	Does the job but nothing special.	2025-12-15 21:09:52.000+00
+417	1	386	5	Does exactly what I hoped	I have already ordered it again.	2025-12-16 04:04:03.000+00
+418	37	627	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-12-08 04:51:37.000+00
+419	37	628	4	Great, small nitpicks	Good value and easy to use.	2025-12-27 00:12:13.000+00
+420	18	630	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-12-31 17:59:55.000+00
+421	3	630	3	Okay for the price	Some days great, some days flat.	2025-12-14 17:59:55.000+00
+422	36	634	5	Does exactly what I hoped	I have already ordered it again.	2025-12-24 01:16:01.000+00
+423	31	186	5	Does exactly what I hoped	I have already ordered it again.	2025-12-24 04:45:17.000+00
+424	7	638	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-12-24 04:48:25.000+00
+425	14	639	4	Great, small nitpicks	Would recommend with a small caveat.	2025-12-11 23:33:48.000+00
+426	16	643	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-12-28 16:57:55.000+00
+427	34	643	4	Happy with it	Tastes great, shipping took a little long.	2025-12-17 16:57:55.000+00
+428	4	597	2	Could be better	Quality did not match the price.	2025-12-27 07:37:57.000+00
+429	3	646	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-12-20 04:51:16.000+00
+430	4	647	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-12-17 19:59:07.000+00
+431	14	218	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-12-29 04:05:20.000+00
+432	1	218	4	Happy with it	Would recommend with a small caveat.	2025-12-26 04:05:20.000+00
+433	18	652	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-12-11 10:31:50.000+00
+434	24	656	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-12-30 07:35:43.000+00
+435	37	262	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-12-27 18:33:21.000+00
+436	25	48	4	Solid choice	Tastes great, shipping took a little long.	2025-12-24 00:00:27.000+00
+437	2	660	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-01-01 05:08:08.000+00
+438	27	542	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-12-24 21:28:27.000+00
+439	33	304	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-12-20 13:39:39.000+00
+440	9	662	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2025-12-23 14:54:47.000+00
+441	13	592	4	Very good	Good value and easy to use.	2025-12-31 12:52:43.000+00
+442	38	666	5	Best coffee I have bought	I have already ordered it again.	2025-12-15 11:13:04.000+00
+443	5	668	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-01-05 15:19:37.000+00
+444	21	670	4	Great, small nitpicks	Tastes great, shipping took a little long.	2025-12-20 20:28:59.000+00
+445	24	672	5	Worth every dollar	Delivery was quick and the packaging was great.	2025-12-27 13:35:46.000+00
+446	26	672	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2025-12-30 13:35:46.000+00
+447	26	675	3	Average	Does the job but nothing special.	2025-12-27 06:27:02.000+00
+448	32	677	2	Not what I expected	Quality did not match the price.	2025-12-23 16:43:40.000+00
+449	7	678	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-12-23 22:42:07.000+00
+450	21	682	2	Disappointing	Needed a lot of tweaking to get a decent result.	2026-01-03 21:49:05.000+00
+451	26	577	5	Does exactly what I hoped	I have already ordered it again.	2025-12-26 20:53:44.000+00
+452	25	209	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2025-12-20 11:12:25.000+00
+453	11	684	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-01-10 05:45:59.000+00
+454	6	45	5	Does exactly what I hoped	I have already ordered it again.	2025-12-18 12:41:06.000+00
+455	8	687	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-12-16 01:56:08.000+00
+456	37	687	4	Happy with it	Would recommend with a small caveat.	2026-01-07 01:56:08.000+00
+457	7	376	4	Solid choice	Would recommend with a small caveat.	2026-01-11 01:38:34.000+00
+458	5	107	5	Arrived fresh and smells amazing	I have already ordered it again.	2025-12-26 04:00:46.000+00
+459	37	491	3	Average	Does the job but nothing special.	2025-12-27 06:00:38.000+00
+460	14	491	2	Disappointing	Quality did not match the price.	2026-01-04 06:00:38.000+00
+461	7	690	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-01-11 08:38:12.000+00
+462	7	691	4	Very good	Tastes great, shipping took a little long.	2025-12-28 12:09:27.000+00
+463	14	407	4	Great, small nitpicks	Good value and easy to use.	2025-12-28 00:49:25.000+00
+464	22	694	2	Not what I expected	Quality did not match the price.	2026-01-11 05:10:57.000+00
+465	2	695	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2025-12-21 05:30:25.000+00
+466	37	696	5	Does exactly what I hoped	I have already ordered it again.	2026-01-02 05:42:47.000+00
+467	34	510	4	Happy with it	Tastes great, shipping took a little long.	2026-01-07 04:54:24.000+00
+468	14	527	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-01-04 05:41:24.000+00
+469	33	702	5	Does exactly what I hoped	I have already ordered it again.	2025-12-26 04:50:55.000+00
+470	36	704	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-01-07 22:37:14.000+00
+471	28	705	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-12-27 00:17:51.000+00
+472	38	705	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2025-12-28 00:17:51.000+00
+473	21	706	5	Worth every dollar	I have already ordered it again.	2025-12-27 06:55:53.000+00
+474	3	581	5	Worth every dollar	Smooth, balanced and consistent every morning.	2025-12-27 04:42:39.000+00
+475	28	79	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2025-12-23 07:48:32.000+00
+476	34	709	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-01-06 07:26:28.000+00
+477	22	711	4	Happy with it	Good value and easy to use.	2026-01-06 23:44:29.000+00
+478	15	500	4	Solid choice	Tastes great, shipping took a little long.	2026-01-08 00:37:22.000+00
+479	23	512	4	Great, small nitpicks	Good value and easy to use.	2026-01-04 22:30:01.000+00
+480	7	395	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-01-20 04:27:41.000+00
+481	25	395	5	Does exactly what I hoped	I have already ordered it again.	2026-01-18 04:27:41.000+00
+482	23	721	4	Solid choice	Good value and easy to use.	2026-01-06 06:01:04.000+00
+483	19	721	4	Solid choice	Tastes great, shipping took a little long.	2026-01-07 06:01:04.000+00
+484	22	723	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-01-19 00:36:25.000+00
+485	2	724	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-01-18 22:20:39.000+00
+486	38	725	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-01-18 12:29:45.000+00
+487	26	726	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-01-14 04:20:11.000+00
+488	10	728	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-01-17 23:33:18.000+00
+489	19	729	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-01-03 16:44:21.000+00
+490	10	730	4	Very good	Would recommend with a small caveat.	2026-01-22 09:27:18.000+00
+491	38	495	4	Solid choice	Would recommend with a small caveat.	2026-01-10 12:35:38.000+00
+492	7	187	4	Very good	Tastes great, shipping took a little long.	2026-01-16 02:05:45.000+00
+493	38	187	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-01-10 02:05:45.000+00
+494	29	616	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-01-19 09:03:30.000+00
+495	23	616	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2025-12-31 09:03:30.000+00
+496	4	473	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-01-02 04:06:53.000+00
+497	14	473	4	Very good	Good value and easy to use.	2026-01-04 04:06:53.000+00
+498	13	737	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-01-08 08:41:32.000+00
+499	22	738	2	Disappointing	Needed a lot of tweaking to get a decent result.	2026-01-18 16:08:28.000+00
+500	21	369	5	Worth every dollar	I have already ordered it again.	2026-01-04 11:29:01.000+00
+501	4	369	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-01-23 11:29:01.000+00
+502	11	740	4	Happy with it	Tastes great, shipping took a little long.	2026-01-10 02:32:58.000+00
+503	23	181	4	Solid choice	Good value and easy to use.	2026-01-04 10:20:40.000+00
+504	33	743	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-01-07 15:40:26.000+00
+505	22	744	3	Average	Does the job but nothing special.	2026-01-18 23:55:01.000+00
+506	26	749	5	Best coffee I have bought	I have already ordered it again.	2026-01-29 21:42:28.000+00
+507	2	753	5	Best coffee I have bought	I have already ordered it again.	2026-01-08 21:44:48.000+00
+508	8	710	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-01-21 01:51:42.000+00
+509	13	429	2	Could be better	Needed a lot of tweaking to get a decent result.	2026-01-08 03:12:45.000+00
+510	26	757	2	Disappointing	Quality did not match the price.	2026-01-10 17:47:28.000+00
+511	2	759	4	Very good	Good value and easy to use.	2026-01-13 04:08:53.000+00
+512	4	156	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-01-23 03:32:57.000+00
+513	34	763	3	Okay for the price	Some days great, some days flat.	2026-02-01 10:55:52.000+00
+514	19	763	3	It is fine	Does the job but nothing special.	2026-01-20 10:55:52.000+00
+515	8	767	3	Average	Does the job but nothing special.	2026-01-27 23:13:50.000+00
+516	30	767	4	Solid choice	Good value and easy to use.	2026-01-18 23:13:50.000+00
+517	26	769	4	Happy with it	Good value and easy to use.	2026-01-25 04:27:46.000+00
+518	37	205	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-01-14 11:07:28.000+00
+519	26	772	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-01-31 04:13:59.000+00
+520	2	774	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-01-29 12:03:42.000+00
+521	8	500	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-01-22 16:07:11.000+00
+522	6	776	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-02-03 06:31:49.000+00
+523	26	369	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-01-21 00:17:42.000+00
+524	28	778	4	Great, small nitpicks	Would recommend with a small caveat.	2026-01-17 10:08:43.000+00
+525	2	779	5	Does exactly what I hoped	I have already ordered it again.	2026-01-28 10:44:56.000+00
+526	33	544	2	Disappointing	Quality did not match the price.	2026-02-01 04:23:48.000+00
+527	7	780	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-01-15 10:46:57.000+00
+528	11	780	4	Very good	Good value and easy to use.	2026-02-01 10:46:57.000+00
+529	8	547	5	Worth every dollar	I have already ordered it again.	2026-02-02 00:41:21.000+00
+530	2	782	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-01-14 07:38:39.000+00
+531	12	688	5	Best coffee I have bought	I have already ordered it again.	2026-01-21 02:25:45.000+00
+532	25	688	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-01-22 02:25:45.000+00
+533	9	529	4	Solid choice	Good value and easy to use.	2026-01-29 18:47:45.000+00
+534	15	24	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-02-03 19:39:52.000+00
+535	8	783	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-01-21 10:40:58.000+00
+536	2	784	4	Happy with it	Good value and easy to use.	2026-01-16 19:12:11.000+00
+537	16	535	3	Average	Some days great, some days flat.	2026-02-01 08:14:45.000+00
+538	13	535	3	Okay for the price	Does the job but nothing special.	2026-01-20 08:14:45.000+00
+539	29	786	5	Worth every dollar	I have already ordered it again.	2026-01-29 06:18:57.000+00
+540	33	462	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-01-27 18:58:19.000+00
+541	30	462	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-01-19 18:58:19.000+00
+542	4	235	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-01-22 19:47:06.000+00
+543	8	312	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2026-01-27 02:33:34.000+00
+544	28	138	1	Stopped working	Broke after a few weeks.	2026-01-28 17:33:37.000+00
+545	8	789	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-02-06 00:45:49.000+00
+546	23	726	4	Happy with it	Good value and easy to use.	2026-02-05 06:24:59.000+00
+547	35	440	5	Best coffee I have bought	I have already ordered it again.	2026-02-08 12:43:16.000+00
+548	2	794	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-02-01 00:34:05.000+00
+549	18	562	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2026-01-28 23:02:25.000+00
+550	9	587	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-02-06 19:13:31.000+00
+551	2	795	2	Disappointing	Quality did not match the price.	2026-01-27 05:55:45.000+00
+552	21	797	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-01-24 13:36:00.000+00
+553	30	798	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-02-01 11:00:18.000+00
+554	7	799	2	Could be better	Needed a lot of tweaking to get a decent result.	2026-01-26 17:18:15.000+00
+555	14	202	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-01-31 19:23:10.000+00
+556	13	372	4	Very good	Good value and easy to use.	2026-02-11 10:16:26.000+00
+557	1	805	5	Best coffee I have bought	I have already ordered it again.	2026-01-25 07:19:53.000+00
+558	7	806	5	Does exactly what I hoped	I have already ordered it again.	2026-01-24 09:54:47.000+00
+559	5	257	4	Great, small nitpicks	Good value and easy to use.	2026-02-07 11:34:06.000+00
+560	3	812	4	Solid choice	Tastes great, shipping took a little long.	2026-01-30 15:08:46.000+00
+561	12	432	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-02-15 00:06:44.000+00
+562	4	116	3	Okay for the price	Some days great, some days flat.	2026-02-14 04:04:26.000+00
+563	8	815	4	Happy with it	Good value and easy to use.	2026-02-11 02:18:56.000+00
+564	26	818	4	Solid choice	Would recommend with a small caveat.	2026-02-05 03:53:12.000+00
+565	34	819	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-02-02 03:49:31.000+00
+566	2	822	5	Does exactly what I hoped	I have already ordered it again.	2026-02-24 02:47:52.000+00
+567	21	822	4	Solid choice	Tastes great, shipping took a little long.	2026-02-21 02:47:52.000+00
+568	15	822	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-02-22 02:47:52.000+00
+569	8	823	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-02-02 17:38:50.000+00
+570	8	265	2	Disappointing	Needed a lot of tweaking to get a decent result.	2026-02-04 02:06:04.000+00
+571	26	829	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-02-03 07:50:05.000+00
+572	13	414	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-02-23 19:13:39.000+00
+573	19	414	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-02-14 19:13:39.000+00
+574	5	716	2	Could be better	Quality did not match the price.	2026-02-09 07:29:42.000+00
+575	7	716	4	Great, small nitpicks	Good value and easy to use.	2026-02-14 07:29:42.000+00
+576	26	832	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-02-09 18:32:56.000+00
+577	35	834	5	Worth every dollar	I have already ordered it again.	2026-02-23 06:51:05.000+00
+578	30	702	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-02-06 00:17:01.000+00
+579	7	505	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-02-24 23:25:52.000+00
+580	8	554	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-02-23 19:58:21.000+00
+581	4	419	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-02-11 17:54:40.000+00
+582	17	839	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-02-11 04:26:22.000+00
+583	10	839	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-02-19 04:26:22.000+00
+584	21	839	5	Worth every dollar	I have already ordered it again.	2026-02-26 04:26:22.000+00
+585	8	843	5	Does exactly what I hoped	I have already ordered it again.	2026-02-27 19:24:16.000+00
+586	25	845	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-02-15 06:29:32.000+00
+587	4	320	5	Best coffee I have bought	I have already ordered it again.	2026-02-09 04:31:19.000+00
+588	29	320	5	Worth every dollar	I have already ordered it again.	2026-02-27 04:31:19.000+00
+589	14	846	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-02-12 10:19:19.000+00
+590	13	663	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-02-20 04:48:26.000+00
+591	12	843	5	Does exactly what I hoped	I have already ordered it again.	2026-02-12 06:49:01.000+00
+592	26	454	2	Disappointing	Quality did not match the price.	2026-02-24 10:08:42.000+00
+593	7	849	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-02-14 04:19:29.000+00
+594	30	608	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-02-10 19:57:26.000+00
+595	4	347	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-02-21 19:36:08.000+00
+596	5	347	4	Very good	Good value and easy to use.	2026-03-10 19:36:08.000+00
+597	16	854	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-02-20 11:43:38.000+00
+598	29	551	5	Worth every dollar	I have already ordered it again.	2026-02-28 00:04:04.000+00
+599	2	457	5	Does exactly what I hoped	I have already ordered it again.	2026-03-06 22:24:06.000+00
+600	1	858	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-02-25 18:44:54.000+00
+601	34	713	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-03-08 00:18:18.000+00
+602	3	865	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-02-24 15:15:02.000+00
+603	9	509	5	Worth every dollar	I have already ordered it again.	2026-03-12 22:09:14.000+00
+604	22	186	3	Average	Does the job but nothing special.	2026-03-05 23:36:46.000+00
+605	28	867	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-02-27 17:16:27.000+00
+606	2	382	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-03-07 08:30:06.000+00
+607	33	868	3	Average	Some days great, some days flat.	2026-03-13 18:53:43.000+00
+608	4	868	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-03-15 18:53:43.000+00
+609	26	567	5	Does exactly what I hoped	I have already ordered it again.	2026-03-08 19:55:58.000+00
+610	7	397	5	Best coffee I have bought	I have already ordered it again.	2026-03-13 22:28:06.000+00
+611	23	722	4	Very good	Good value and easy to use.	2026-03-02 07:00:52.000+00
+612	2	806	4	Great, small nitpicks	Would recommend with a small caveat.	2026-03-09 10:04:10.000+00
+613	3	872	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-02-27 12:20:36.000+00
+614	1	872	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-03-16 12:20:36.000+00
+615	22	430	5	Best coffee I have bought	I have already ordered it again.	2026-03-08 16:12:29.000+00
+616	22	873	4	Happy with it	Good value and easy to use.	2026-02-24 16:38:39.000+00
+617	7	874	3	Average	Does the job but nothing special.	2026-03-05 04:02:30.000+00
+618	28	876	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-03-18 10:41:04.000+00
+619	4	879	3	It is fine	Does the job but nothing special.	2026-02-25 17:11:27.000+00
+620	5	880	4	Happy with it	Good value and easy to use.	2026-03-14 02:26:24.000+00
+621	38	880	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-03-12 02:26:24.000+00
+622	15	883	4	Very good	Good value and easy to use.	2026-03-08 02:04:14.000+00
+623	24	782	4	Happy with it	Tastes great, shipping took a little long.	2026-03-25 11:02:17.000+00
+624	11	888	4	Very good	Tastes great, shipping took a little long.	2026-03-15 21:03:57.000+00
+625	9	733	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-02-27 19:12:36.000+00
+626	8	733	4	Solid choice	Good value and easy to use.	2026-03-13 19:12:36.000+00
+627	28	892	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2026-03-03 21:17:25.000+00
+628	23	872	4	Solid choice	Tastes great, shipping took a little long.	2026-03-24 16:51:32.000+00
+629	30	659	5	Worth every dollar	I have already ordered it again.	2026-03-16 22:12:33.000+00
+630	36	896	4	Solid choice	Good value and easy to use.	2026-03-14 17:22:36.000+00
+631	27	623	4	Happy with it	Would recommend with a small caveat.	2026-03-24 21:47:34.000+00
+632	38	897	4	Happy with it	Tastes great, shipping took a little long.	2026-03-21 10:28:35.000+00
+633	33	898	4	Great, small nitpicks	Would recommend with a small caveat.	2026-03-18 08:34:43.000+00
+634	7	899	3	Okay for the price	Does the job but nothing special.	2026-03-21 20:45:56.000+00
+635	7	137	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-03-05 13:28:53.000+00
+636	2	901	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-03-11 18:14:02.000+00
+637	2	902	1	Would not buy again	Support was slow and the product was faulty.	2026-03-23 19:15:05.000+00
+638	9	732	4	Happy with it	Tastes great, shipping took a little long.	2026-03-10 07:19:27.000+00
+639	7	904	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-04-03 17:40:54.000+00
+640	9	904	5	Worth every dollar	I have already ordered it again.	2026-03-28 17:40:54.000+00
+641	26	486	4	Happy with it	Tastes great, shipping took a little long.	2026-03-08 06:46:34.000+00
+642	8	198	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2026-03-07 23:37:57.000+00
+643	31	911	4	Happy with it	Good value and easy to use.	2026-03-28 23:00:48.000+00
+644	12	281	3	It is fine	Some days great, some days flat.	2026-03-28 10:44:04.000+00
+645	26	912	4	Great, small nitpicks	Good value and easy to use.	2026-03-25 18:39:21.000+00
+646	29	603	4	Happy with it	Good value and easy to use.	2026-03-23 17:22:20.000+00
+647	1	603	3	Okay for the price	Does the job but nothing special.	2026-03-11 17:22:20.000+00
+648	2	911	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-03-21 06:58:04.000+00
+649	2	866	4	Happy with it	Tastes great, shipping took a little long.	2026-03-18 19:29:06.000+00
+650	4	376	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-04-02 22:23:00.000+00
+651	35	474	3	Okay for the price	Some days great, some days flat.	2026-03-26 05:24:11.000+00
+652	26	356	4	Happy with it	Tastes great, shipping took a little long.	2026-03-28 23:49:20.000+00
+653	10	924	3	Okay for the price	Does the job but nothing special.	2026-03-31 14:05:04.000+00
+654	1	926	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-04-03 22:36:35.000+00
+655	4	929	2	Disappointing	Quality did not match the price.	2026-03-21 15:56:36.000+00
+656	8	930	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-03-29 19:30:18.000+00
+657	4	932	4	Happy with it	Would recommend with a small caveat.	2026-03-21 17:42:34.000+00
+658	14	934	3	It is fine	Some days great, some days flat.	2026-04-08 07:43:49.000+00
+659	27	938	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-03-31 08:13:13.000+00
+660	2	939	1	Would not buy again	Broke after a few weeks.	2026-04-01 01:51:49.000+00
+661	21	913	4	Great, small nitpicks	Good value and easy to use.	2026-03-19 02:40:04.000+00
+662	8	942	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-04-01 03:38:34.000+00
+663	3	486	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-03-23 22:40:45.000+00
+664	31	486	3	Okay for the price	Does the job but nothing special.	2026-04-11 22:40:45.000+00
+665	21	41	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-04-01 20:47:07.000+00
+666	2	951	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-04-05 11:59:02.000+00
+667	1	953	5	Worth every dollar	I have already ordered it again.	2026-04-12 05:54:38.000+00
+668	2	954	4	Happy with it	Good value and easy to use.	2026-04-08 04:36:49.000+00
+669	26	775	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-04-10 18:43:13.000+00
+670	16	962	5	Does exactly what I hoped	I have already ordered it again.	2026-03-28 18:10:24.000+00
+671	31	962	5	Best coffee I have bought	I have already ordered it again.	2026-03-29 18:10:24.000+00
+672	12	650	1	Stopped working	Broke after a few weeks.	2026-04-09 21:18:27.000+00
+673	17	650	5	Does exactly what I hoped	I have already ordered it again.	2026-03-30 21:18:27.000+00
+674	5	965	3	Average	Does the job but nothing special.	2026-04-07 01:21:01.000+00
+675	8	247	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-04-16 14:10:17.000+00
+676	3	970	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-04-01 09:54:13.000+00
+677	1	960	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-03-31 17:23:16.000+00
+678	30	972	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-04-21 13:16:08.000+00
+679	28	972	3	It is fine	Does the job but nothing special.	2026-04-07 13:16:08.000+00
+680	10	975	2	Disappointing	Needed a lot of tweaking to get a decent result.	2026-04-24 06:06:04.000+00
+681	32	881	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-04-20 20:50:18.000+00
+682	34	502	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-04-17 09:04:04.000+00
+683	23	502	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-04-23 09:04:04.000+00
+684	25	727	4	Great, small nitpicks	Good value and easy to use.	2026-04-21 01:21:23.000+00
+685	9	980	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-04-17 20:33:49.000+00
+686	27	941	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-04-17 17:24:17.000+00
+687	14	941	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-04-19 17:24:17.000+00
+688	23	506	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-04-14 23:19:10.000+00
+689	22	982	3	It is fine	Does the job but nothing special.	2026-04-25 10:55:53.000+00
+690	5	985	3	Average	Does the job but nothing special.	2026-04-08 04:04:56.000+00
+691	13	985	1	Stopped working	Support was slow and the product was faulty.	2026-04-26 04:04:56.000+00
+692	14	994	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-04-08 01:43:59.000+00
+693	22	995	4	Great, small nitpicks	Would recommend with a small caveat.	2026-04-24 07:32:10.000+00
+694	35	37	3	Average	Does the job but nothing special.	2026-04-25 06:47:36.000+00
+695	16	998	3	It is fine	Does the job but nothing special.	2026-04-28 21:15:54.000+00
+696	26	998	4	Great, small nitpicks	Good value and easy to use.	2026-04-16 21:15:54.000+00
+697	28	358	5	Best coffee I have bought	I have already ordered it again.	2026-04-26 19:58:18.000+00
+698	5	1001	4	Very good	Tastes great, shipping took a little long.	2026-04-21 07:47:57.000+00
+699	10	1002	4	Very good	Good value and easy to use.	2026-04-23 15:29:28.000+00
+700	4	1002	1	Poor quality	Broke after a few weeks.	2026-04-11 15:29:28.000+00
+701	6	687	5	Worth every dollar	I have already ordered it again.	2026-04-20 07:41:44.000+00
+702	5	636	3	Okay for the price	Does the job but nothing special.	2026-04-25 23:22:30.000+00
+703	7	521	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-05-02 21:08:12.000+00
+704	7	1004	5	Best coffee I have bought	I have already ordered it again.	2026-04-15 06:15:57.000+00
+705	14	966	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-04-15 02:33:31.000+00
+706	33	949	5	Best coffee I have bought	I have already ordered it again.	2026-04-15 18:13:25.000+00
+707	3	594	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-04-23 02:13:10.000+00
+708	4	848	1	Stopped working	Support was slow and the product was faulty.	2026-04-21 18:24:48.000+00
+709	28	848	4	Very good	Would recommend with a small caveat.	2026-05-04 18:24:48.000+00
+710	5	235	4	Solid choice	Would recommend with a small caveat.	2026-04-23 00:20:05.000+00
+711	7	1010	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-04-21 17:27:37.000+00
+712	17	1013	5	Best coffee I have bought	I have already ordered it again.	2026-04-19 23:21:07.000+00
+713	7	1017	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-04-28 08:47:45.000+00
+714	2	63	5	Does exactly what I hoped	I have already ordered it again.	2026-05-10 09:54:07.000+00
+715	7	63	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-04-22 09:54:07.000+00
+716	21	770	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2026-05-06 10:28:27.000+00
+717	21	440	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-04-30 03:27:34.000+00
+718	19	1022	5	Does exactly what I hoped	I have already ordered it again.	2026-04-28 09:23:09.000+00
+719	8	1023	2	Disappointing	Quality did not match the price.	2026-04-28 16:33:30.000+00
+720	7	1028	5	Does exactly what I hoped	I have already ordered it again.	2026-04-23 21:21:15.000+00
+721	17	1028	4	Happy with it	Would recommend with a small caveat.	2026-05-05 21:21:15.000+00
+722	12	130	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-05-05 20:56:41.000+00
+723	8	1031	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-05-14 21:34:47.000+00
+724	2	1034	4	Very good	Good value and easy to use.	2026-05-01 20:29:45.000+00
+725	7	362	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-05-15 13:34:43.000+00
+726	1	1040	5	Best coffee I have bought	I have already ordered it again.	2026-04-28 15:02:17.000+00
+727	27	1041	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-05-15 22:50:53.000+00
+728	6	600	3	Okay for the price	Some days great, some days flat.	2026-05-02 23:12:22.000+00
+729	21	634	4	Very good	Good value and easy to use.	2026-05-21 21:19:30.000+00
+730	8	1049	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-05-10 20:34:02.000+00
+731	33	640	2	Could be better	Needed a lot of tweaking to get a decent result.	2026-05-10 15:30:27.000+00
+732	9	1051	4	Solid choice	Good value and easy to use.	2026-05-10 19:01:00.000+00
+733	17	796	4	Very good	Would recommend with a small caveat.	2026-05-09 08:10:34.000+00
+734	36	1060	1	Poor quality	Broke after a few weeks.	2026-05-08 21:09:42.000+00
+735	5	42	4	Solid choice	Tastes great, shipping took a little long.	2026-05-04 17:50:37.000+00
+736	27	42	5	Does exactly what I hoped	I have already ordered it again.	2026-05-10 17:50:37.000+00
+737	5	1062	5	Best coffee I have bought	I have already ordered it again.	2026-05-10 19:52:10.000+00
+738	10	559	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-05-22 18:29:49.000+00
+739	28	559	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-05-23 18:29:49.000+00
+740	21	1063	5	Best coffee I have bought	I have already ordered it again.	2026-05-19 22:29:05.000+00
+741	12	1064	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-05-24 01:09:31.000+00
+742	32	727	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-05-12 04:00:16.000+00
+743	29	1066	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-05-03 07:56:44.000+00
+744	5	1068	2	Disappointing	Needed a lot of tweaking to get a decent result.	2026-05-27 11:51:34.000+00
+745	6	248	4	Happy with it	Tastes great, shipping took a little long.	2026-05-15 16:45:15.000+00
+746	8	1072	5	Worth every dollar	I have already ordered it again.	2026-05-10 21:42:43.000+00
+747	7	1077	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-05-20 09:42:29.000+00
+748	5	791	4	Happy with it	Good value and easy to use.	2026-05-15 00:29:16.000+00
+749	28	791	5	Worth every dollar	I have already ordered it again.	2026-05-15 00:29:16.000+00
+750	16	372	4	Very good	Good value and easy to use.	2026-05-16 12:38:07.000+00
+751	17	372	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-05-11 12:38:07.000+00
+752	25	1079	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-05-22 16:52:17.000+00
+753	8	1081	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-05-07 02:02:07.000+00
+754	4	443	5	Worth every dollar	I have already ordered it again.	2026-06-02 17:10:02.000+00
+755	6	1083	4	Great, small nitpicks	Good value and easy to use.	2026-05-23 15:54:06.000+00
+756	6	90	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-05-18 21:27:22.000+00
+757	4	90	4	Solid choice	Tastes great, shipping took a little long.	2026-05-14 21:27:22.000+00
+758	14	1086	5	Does exactly what I hoped	I have already ordered it again.	2026-05-15 16:37:48.000+00
+759	7	940	3	Okay for the price	Does the job but nothing special.	2026-05-16 23:33:12.000+00
+760	13	658	3	It is fine	Does the job but nothing special.	2026-05-26 15:52:18.000+00
+761	3	658	3	Average	Does the job but nothing special.	2026-05-29 15:52:18.000+00
+762	30	419	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-06-04 11:00:55.000+00
+763	1	419	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-05-24 11:00:55.000+00
+764	16	419	5	Does exactly what I hoped	I have already ordered it again.	2026-05-26 11:00:55.000+00
+765	7	392	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-05-25 16:25:55.000+00
+766	6	1003	3	Average	Some days great, some days flat.	2026-05-22 01:59:49.000+00
+767	7	1097	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-05-16 20:24:00.000+00
+768	22	1099	4	Great, small nitpicks	Good value and easy to use.	2026-05-25 12:18:38.000+00
+769	3	693	4	Great, small nitpicks	Would recommend with a small caveat.	2026-05-29 18:33:18.000+00
+770	19	253	3	Okay for the price	Does the job but nothing special.	2026-05-21 11:33:06.000+00
+771	7	1102	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-05-23 17:08:42.000+00
+772	21	1104	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-06-07 03:25:15.000+00
+773	7	506	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-06-06 21:09:55.000+00
+774	17	1105	4	Happy with it	Would recommend with a small caveat.	2026-05-18 23:26:22.000+00
+775	14	703	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-06-06 07:31:55.000+00
+776	12	219	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-05-15 01:41:54.000+00
+777	17	290	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-06-01 07:41:36.000+00
+778	1	181	3	Average	Does the job but nothing special.	2026-06-08 04:51:01.000+00
+779	8	1107	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-05-20 19:12:06.000+00
+780	8	1108	5	Does exactly what I hoped	I have already ordered it again.	2026-06-10 00:06:10.000+00
+781	5	1115	3	Okay for the price	Does the job but nothing special.	2026-06-07 02:14:33.000+00
+782	8	1115	4	Solid choice	Would recommend with a small caveat.	2026-06-10 02:14:33.000+00
+783	18	1115	4	Very good	Tastes great, shipping took a little long.	2026-05-21 02:14:33.000+00
+784	2	732	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-05-30 13:32:05.000+00
+785	15	1119	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-06-08 06:15:53.000+00
+786	22	1119	4	Great, small nitpicks	Would recommend with a small caveat.	2026-06-05 06:15:53.000+00
+787	21	690	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-06-02 02:16:07.000+00
+788	8	1121	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-06-01 03:36:23.000+00
+789	13	339	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-06-01 06:20:52.000+00
+790	12	15	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-06-14 11:14:17.000+00
+791	3	1124	5	Best coffee I have bought	I have already ordered it again.	2026-06-01 01:40:03.000+00
+792	21	1124	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-06-04 01:40:03.000+00
+793	6	183	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-05-26 18:13:01.000+00
+794	9	183	4	Very good	Would recommend with a small caveat.	2026-05-25 18:13:01.000+00
+795	3	934	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-06-11 23:12:25.000+00
+796	9	428	4	Solid choice	Would recommend with a small caveat.	2026-05-26 15:43:01.000+00
+797	2	422	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2026-06-06 12:54:02.000+00
+798	35	1128	1	Would not buy again	Broke after a few weeks.	2026-06-10 07:17:01.000+00
+799	17	1130	5	Worth every dollar	I have already ordered it again.	2026-06-03 16:54:34.000+00
+800	31	585	4	Solid choice	Good value and easy to use.	2026-06-06 16:52:23.000+00
+801	17	188	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-06-04 15:37:38.000+00
+802	25	1134	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-05-31 04:23:10.000+00
+803	18	1134	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-06-11 04:23:10.000+00
+804	31	1135	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-06-10 12:44:31.000+00
+805	5	374	3	Okay for the price	Some days great, some days flat.	2026-06-18 19:23:46.000+00
+806	7	1137	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-06-07 02:57:05.000+00
+807	10	1138	4	Solid choice	Tastes great, shipping took a little long.	2026-06-12 07:37:30.000+00
+808	17	1140	1	Poor quality	Broke after a few weeks.	2026-06-05 00:51:52.000+00
+809	25	1141	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-06-07 04:59:30.000+00
+810	10	1141	4	Happy with it	Would recommend with a small caveat.	2026-06-14 04:59:30.000+00
+811	17	689	4	Solid choice	Good value and easy to use.	2026-06-08 01:20:06.000+00
+812	2	518	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-06-12 13:59:28.000+00
+813	21	738	5	Best coffee I have bought	I have already ordered it again.	2026-06-24 00:57:19.000+00
+814	30	738	3	Average	Does the job but nothing special.	2026-06-06 00:57:19.000+00
+815	10	50	5	Worth every dollar	I have already ordered it again.	2026-06-20 10:11:10.000+00
+816	9	1148	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-06-20 20:08:05.000+00
+817	22	1149	2	Disappointing	Needed a lot of tweaking to get a decent result.	2026-06-01 11:28:57.000+00
+818	14	1151	4	Very good	Good value and easy to use.	2026-06-14 00:48:25.000+00
+819	30	1152	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-06-16 06:32:21.000+00
+820	30	1156	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-06-21 06:26:03.000+00
+821	14	108	3	Average	Does the job but nothing special.	2026-06-24 00:20:07.000+00
+822	2	1158	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-06-03 05:18:04.000+00
+823	5	116	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-06-09 10:25:52.000+00
+824	7	1159	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-06-27 03:18:46.000+00
+825	5	1160	4	Great, small nitpicks	Would recommend with a small caveat.	2026-06-13 12:35:17.000+00
+826	8	1161	4	Solid choice	Would recommend with a small caveat.	2026-06-18 08:07:09.000+00
+827	33	1163	3	Average	Some days great, some days flat.	2026-06-11 05:50:23.000+00
+828	1	1163	4	Very good	Would recommend with a small caveat.	2026-06-07 05:50:23.000+00
+829	9	1168	4	Happy with it	Tastes great, shipping took a little long.	2026-06-17 20:03:52.000+00
+830	1	1172	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-06-19 02:14:40.000+00
+831	9	1172	4	Very good	Tastes great, shipping took a little long.	2026-06-22 02:14:40.000+00
+832	21	976	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-06-21 10:02:15.000+00
+833	27	1176	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-06-18 07:23:03.000+00
+834	17	675	2	Could be better	Quality did not match the price.	2026-06-25 04:03:44.000+00
+835	29	1179	3	Okay for the price	Does the job but nothing special.	2026-06-13 12:16:03.000+00
+836	14	1181	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-06-07 04:35:25.000+00
+837	7	823	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-06-15 06:13:01.000+00
+838	21	439	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-06-10 02:42:13.000+00
+839	5	439	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-06-14 02:42:13.000+00
+840	30	1182	3	Average	Some days great, some days flat.	2026-06-26 02:55:31.000+00
+841	26	185	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-07-06 08:46:14.000+00
+842	29	1184	4	Great, small nitpicks	Would recommend with a small caveat.	2026-06-14 12:22:56.000+00
+843	27	1189	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-06-21 11:26:40.000+00
+844	26	1193	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-06-30 03:42:32.000+00
+845	26	1194	5	Best coffee I have bought	I have already ordered it again.	2026-06-30 01:55:18.000+00
+846	26	1197	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-06-25 13:47:01.000+00
+847	13	1198	4	Very good	Would recommend with a small caveat.	2026-06-17 07:07:03.000+00
+848	17	808	4	Happy with it	Would recommend with a small caveat.	2026-06-24 06:22:24.000+00
+849	7	396	3	Average	Some days great, some days flat.	2026-06-17 21:55:56.000+00
+850	26	1200	5	Best coffee I have bought	I have already ordered it again.	2026-06-14 20:46:11.000+00
+851	27	155	3	It is fine	Some days great, some days flat.	2026-07-06 12:36:19.000+00
+852	5	277	1	Stopped working	Support was slow and the product was faulty.	2026-07-03 09:33:23.000+00
+853	8	781	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-07-07 11:15:19.000+00
+854	17	781	3	Average	Does the job but nothing special.	2026-07-09 11:15:19.000+00
+855	25	308	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-06-29 19:28:53.000+00
+856	38	1207	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-07-09 20:39:12.000+00
+857	16	1097	3	Average	Does the job but nothing special.	2026-06-23 23:48:03.000+00
+858	22	1208	5	Does exactly what I hoped	I have already ordered it again.	2026-06-19 23:06:35.000+00
+859	22	1209	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-06-20 21:39:35.000+00
+860	1	1211	1	Would not buy again	Support was slow and the product was faulty.	2026-06-27 04:22:58.000+00
+861	6	1211	3	It is fine	Does the job but nothing special.	2026-06-26 04:22:58.000+00
+862	1	1212	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-06-29 02:20:05.000+00
+863	21	1213	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-07-05 07:28:57.000+00
+864	7	1214	2	Not what I expected	Quality did not match the price.	2026-06-23 09:22:39.000+00
+865	2	1214	2	Disappointing	Quality did not match the price.	2026-06-30 09:22:39.000+00
+866	26	1214	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-07-05 09:22:39.000+00
+867	2	1215	3	It is fine	Does the job but nothing special.	2026-07-11 15:56:43.000+00
+868	3	1219	2	Could be better	Quality did not match the price.	2026-07-03 09:05:15.000+00
+869	8	1220	4	Solid choice	Would recommend with a small caveat.	2026-06-22 15:42:18.000+00
+870	2	167	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-07-01 12:02:40.000+00
+871	14	1230	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-06-27 08:23:47.000+00
+872	6	425	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-07-07 18:37:11.000+00
+873	33	1231	4	Happy with it	Would recommend with a small caveat.	2026-07-09 16:09:52.000+00
+874	1	1129	5	Best coffee I have bought	I have already ordered it again.	2026-07-08 22:51:07.000+00
+875	6	1129	5	Worth every dollar	I have already ordered it again.	2026-07-16 22:51:07.000+00
+876	3	1235	3	It is fine	Does the job but nothing special.	2026-07-14 16:06:48.000+00
+877	2	1237	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-07-14 19:51:38.000+00
+878	38	1240	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-07-20 03:57:16.000+00
+879	20	1241	4	Solid choice	Would recommend with a small caveat.	2026-07-19 04:42:54.000+00
+880	22	473	4	Very good	Would recommend with a small caveat.	2026-07-17 13:06:33.000+00
+881	8	860	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-07-15 21:34:07.000+00
+882	1	860	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-07-03 21:34:07.000+00
+883	2	860	4	Solid choice	Tastes great, shipping took a little long.	2026-06-27 21:34:07.000+00
+884	29	1246	3	Okay for the price	Some days great, some days flat.	2026-06-30 20:49:55.000+00
+885	8	832	5	Worth every dollar	I have already ordered it again.	2026-07-13 04:54:38.000+00
+886	26	105	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-07-08 20:18:48.000+00
+887	38	1258	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-07-17 17:29:42.000+00
+888	28	1262	4	Solid choice	Would recommend with a small caveat.	2026-07-16 22:16:40.000+00
+889	7	1265	3	Average	Does the job but nothing special.	2026-07-08 20:28:49.000+00
+890	34	1268	2	Not what I expected	Needed a lot of tweaking to get a decent result.	2026-07-25 08:02:46.000+00
+891	35	610	5	Does exactly what I hoped	I have already ordered it again.	2026-07-07 01:08:07.000+00
+892	16	929	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-07-14 02:44:09.000+00
+893	10	1271	5	Worth every dollar	I have already ordered it again.	2026-07-19 17:59:08.000+00
+894	9	713	4	Great, small nitpicks	Would recommend with a small caveat.	2026-07-24 09:22:51.000+00
+895	28	880	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-07-22 00:33:10.000+00
+896	1	880	4	Solid choice	Good value and easy to use.	2026-07-23 00:33:10.000+00
+897	14	1272	4	Great, small nitpicks	Good value and easy to use.	2026-07-23 23:02:39.000+00
+898	10	1273	4	Solid choice	Good value and easy to use.	2026-07-18 03:13:22.000+00
+899	26	882	5	Does exactly what I hoped	I have already ordered it again.	2026-07-20 14:39:32.000+00
+900	9	1274	4	Happy with it	Would recommend with a small caveat.	2026-07-05 03:56:25.000+00
+901	4	1274	5	Does exactly what I hoped	I have already ordered it again.	2026-07-12 03:56:25.000+00
+902	26	1277	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-07-25 08:08:50.000+00
+903	5	1278	5	Worth every dollar	I have already ordered it again.	2026-07-22 20:18:28.000+00
+904	30	1279	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-07-17 09:20:18.000+00
+905	4	1280	4	Great, small nitpicks	Would recommend with a small caveat.	2026-07-24 09:44:07.000+00
+906	33	420	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-07-10 22:43:53.000+00
+907	15	1283	3	Okay for the price	Some days great, some days flat.	2026-07-06 14:51:36.000+00
+908	21	1284	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-07-26 02:24:54.000+00
+909	17	931	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-07-16 13:29:35.000+00
+910	1	931	3	Okay for the price	Does the job but nothing special.	2026-07-31 13:29:35.000+00
+911	32	615	4	Great, small nitpicks	Would recommend with a small caveat.	2026-07-30 21:20:53.000+00
+912	8	1286	3	It is fine	Does the job but nothing special.	2026-07-07 22:31:10.000+00
+913	26	609	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-07-13 06:56:25.000+00
+914	6	398	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-07-26 13:02:56.000+00
+915	6	1288	5	Worth every dollar	I have already ordered it again.	2026-07-23 08:21:08.000+00
+916	29	1267	3	It is fine	Some days great, some days flat.	2026-07-29 03:00:20.000+00
+917	6	1267	2	Not what I expected	Quality did not match the price.	2026-07-28 03:00:20.000+00
+918	23	786	4	Great, small nitpicks	Good value and easy to use.	2026-07-10 04:41:44.000+00
+919	34	1291	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-07-25 08:51:13.000+00
+920	4	885	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-08-02 02:17:57.000+00
+921	10	236	1	Would not buy again	Support was slow and the product was faulty.	2026-07-14 20:39:01.000+00
+922	37	250	4	Solid choice	Would recommend with a small caveat.	2026-07-31 00:44:14.000+00
+923	23	250	5	Does exactly what I hoped	I have already ordered it again.	2026-07-17 00:44:14.000+00
+924	12	1297	4	Very good	Would recommend with a small caveat.	2026-07-20 02:35:30.000+00
+925	17	1300	4	Solid choice	Good value and easy to use.	2026-07-13 09:23:03.000+00
+926	1	1301	1	Stopped working	Broke after a few weeks.	2026-08-04 22:32:17.000+00
+927	17	1143	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-07-25 19:45:11.000+00
+928	38	1029	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-07-27 03:37:44.000+00
+929	37	960	5	Does exactly what I hoped	I have already ordered it again.	2026-08-04 23:23:18.000+00
+930	25	1303	4	Solid choice	Good value and easy to use.	2026-08-11 21:07:08.000+00
+931	10	1303	4	Solid choice	Tastes great, shipping took a little long.	2026-08-04 21:07:08.000+00
+932	13	1306	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-07-20 10:16:00.000+00
+933	17	1307	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-08-03 00:03:02.000+00
+934	1	1308	4	Great, small nitpicks	Good value and easy to use.	2026-08-07 12:47:10.000+00
+935	35	602	1	Poor quality	Broke after a few weeks.	2026-07-30 14:48:18.000+00
+936	23	602	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-08-06 14:48:18.000+00
+937	16	432	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-07-27 03:49:26.000+00
+938	26	1311	4	Solid choice	Tastes great, shipping took a little long.	2026-08-02 21:29:25.000+00
+939	8	1312	4	Very good	Good value and easy to use.	2026-08-05 11:28:44.000+00
+940	8	1313	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-07-22 11:02:33.000+00
+941	26	1314	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-07-31 19:26:02.000+00
+942	19	1314	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-07-21 19:26:02.000+00
+943	26	875	3	Okay for the price	Does the job but nothing special.	2026-08-01 19:28:34.000+00
+944	3	611	2	Disappointing	Quality did not match the price.	2026-08-01 23:25:51.000+00
+945	8	1317	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-07-25 15:10:56.000+00
+946	8	1008	5	Does exactly what I hoped	I have already ordered it again.	2026-07-23 09:29:35.000+00
+947	25	1318	4	Very good	Tastes great, shipping took a little long.	2026-08-13 13:34:32.000+00
+948	17	1318	4	Very good	Tastes great, shipping took a little long.	2026-07-25 13:34:32.000+00
+949	36	1307	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-08-08 07:13:00.000+00
+950	34	1307	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-07-29 07:13:00.000+00
+951	26	188	4	Great, small nitpicks	Would recommend with a small caveat.	2026-08-03 11:34:28.000+00
+952	3	711	4	Very good	Good value and easy to use.	2026-07-29 15:06:11.000+00
+953	17	95	4	Great, small nitpicks	Good value and easy to use.	2026-07-29 04:44:59.000+00
+954	14	919	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-07-22 21:10:32.000+00
+955	6	919	4	Solid choice	Good value and easy to use.	2026-07-30 21:10:32.000+00
+956	23	1321	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-07-30 16:31:36.000+00
+957	13	1322	4	Solid choice	Good value and easy to use.	2026-08-14 21:15:34.000+00
+958	9	1322	4	Happy with it	Would recommend with a small caveat.	2026-07-25 21:15:34.000+00
+959	7	189	3	Average	Some days great, some days flat.	2026-07-29 01:25:02.000+00
+960	26	126	3	It is fine	Some days great, some days flat.	2026-07-25 20:27:30.000+00
+961	12	1324	3	It is fine	Some days great, some days flat.	2026-08-09 15:22:24.000+00
+962	5	1324	4	Great, small nitpicks	Would recommend with a small caveat.	2026-07-28 15:22:24.000+00
+963	19	705	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-07-27 05:59:13.000+00
+964	10	1327	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-08-12 08:30:03.000+00
+965	2	1198	4	Happy with it	Tastes great, shipping took a little long.	2026-08-01 01:30:05.000+00
+966	26	1065	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-08-17 11:16:41.000+00
+967	5	1065	3	Average	Does the job but nothing special.	2026-08-14 11:16:41.000+00
+968	34	277	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-08-18 07:42:17.000+00
+969	9	1328	4	Very good	Tastes great, shipping took a little long.	2026-07-28 22:41:59.000+00
+970	26	159	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-08-01 22:57:10.000+00
+971	7	1199	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-08-02 05:04:32.000+00
+972	7	1336	2	Could be better	Needed a lot of tweaking to get a decent result.	2026-08-20 19:29:08.000+00
+973	8	1339	3	Okay for the price	Some days great, some days flat.	2026-08-14 03:26:11.000+00
+974	5	1340	4	Solid choice	Good value and easy to use.	2026-08-19 19:57:07.000+00
+975	13	1341	5	Best coffee I have bought	I have already ordered it again.	2026-08-13 03:48:03.000+00
+976	2	825	1	Poor quality	Broke after a few weeks.	2026-08-14 17:40:49.000+00
+977	22	1344	4	Very good	Would recommend with a small caveat.	2026-08-07 11:42:15.000+00
+978	27	887	5	Does exactly what I hoped	I have already ordered it again.	2026-08-09 12:39:21.000+00
+979	27	1062	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-08-02 08:57:50.000+00
+980	6	809	4	Solid choice	Tastes great, shipping took a little long.	2026-08-16 23:09:02.000+00
+981	10	812	4	Very good	Good value and easy to use.	2026-08-02 01:49:13.000+00
+982	1	710	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-07-31 22:37:32.000+00
+983	5	703	3	Okay for the price	Does the job but nothing special.	2026-08-19 02:39:49.000+00
+984	7	1352	4	Solid choice	Tastes great, shipping took a little long.	2026-08-17 19:27:46.000+00
+985	30	464	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-08-18 17:35:24.000+00
+986	18	185	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-08-27 11:28:34.000+00
+987	7	1353	4	Very good	Good value and easy to use.	2026-08-16 21:51:01.000+00
+988	19	297	4	Very good	Good value and easy to use.	2026-08-17 16:36:52.000+00
+989	26	1354	4	Solid choice	Would recommend with a small caveat.	2026-08-11 09:53:58.000+00
+990	23	1359	4	Very good	Would recommend with a small caveat.	2026-08-28 17:10:09.000+00
+991	20	1362	4	Very good	Would recommend with a small caveat.	2026-08-23 01:18:08.000+00
+992	30	1362	3	Average	Some days great, some days flat.	2026-08-11 01:18:08.000+00
+993	14	691	4	Very good	Tastes great, shipping took a little long.	2026-08-25 03:30:24.000+00
+994	25	1008	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-08-24 20:52:24.000+00
+995	7	473	2	Disappointing	Quality did not match the price.	2026-08-12 23:40:59.000+00
+996	8	473	4	Happy with it	Good value and easy to use.	2026-08-27 23:40:59.000+00
+997	14	1368	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-08-22 06:06:25.000+00
+998	3	1373	3	It is fine	Does the job but nothing special.	2026-08-17 07:22:23.000+00
+999	9	1376	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-08-26 08:01:42.000+00
+1000	5	258	4	Solid choice	Good value and easy to use.	2026-09-03 14:03:39.000+00
+1001	17	1377	5	Worth every dollar	I have already ordered it again.	2026-08-26 06:09:38.000+00
+1002	25	1380	1	Would not buy again	Support was slow and the product was faulty.	2026-08-28 10:16:26.000+00
+1003	26	1382	2	Could be better	Needed a lot of tweaking to get a decent result.	2026-08-21 15:53:26.000+00
+1004	17	1384	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-08-21 11:49:31.000+00
+1005	8	730	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-08-22 04:43:54.000+00
+1006	12	1386	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-09-01 19:06:19.000+00
+1007	1	751	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-09-02 23:42:27.000+00
+1008	22	751	4	Happy with it	Tastes great, shipping took a little long.	2026-08-25 23:42:27.000+00
+1009	4	1388	5	Does exactly what I hoped	I have already ordered it again.	2026-08-24 06:04:59.000+00
+1010	5	486	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-09-05 18:28:58.000+00
+1011	29	486	5	Best coffee I have bought	I have already ordered it again.	2026-08-20 18:28:58.000+00
+1012	25	1244	5	Best coffee I have bought	I have already ordered it again.	2026-08-26 06:46:33.000+00
+1013	15	424	5	Worth every dollar	I have already ordered it again.	2026-08-24 00:38:57.000+00
+1014	4	1397	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-09-02 20:19:45.000+00
+1015	34	199	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-08-30 23:25:50.000+00
+1016	10	1399	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-08-24 17:43:16.000+00
+1017	33	1402	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-08-16 21:29:17.000+00
+1018	17	1404	4	Solid choice	Good value and easy to use.	2026-09-01 18:18:55.000+00
+1019	33	1404	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-09-10 18:18:55.000+00
+1020	2	683	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-08-29 15:26:49.000+00
+1021	35	502	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-08-21 06:13:40.000+00
+1022	16	1001	4	Solid choice	Would recommend with a small caveat.	2026-08-25 15:56:03.000+00
+1023	23	1323	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-08-25 15:50:08.000+00
+1024	31	1150	5	Best coffee I have bought	I have already ordered it again.	2026-09-03 16:40:51.000+00
+1025	8	975	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-08-31 09:36:08.000+00
+1026	22	1412	5	Does exactly what I hoped	I have already ordered it again.	2026-08-28 20:09:09.000+00
+1027	32	1416	4	Solid choice	Tastes great, shipping took a little long.	2026-08-29 03:17:39.000+00
+1028	21	1418	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-08-28 00:15:30.000+00
+1029	4	998	5	Best coffee I have bought	I have already ordered it again.	2026-09-08 15:40:15.000+00
+1030	22	1219	3	Average	Some days great, some days flat.	2026-09-04 09:17:54.000+00
+1031	35	1427	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-08-26 00:39:19.000+00
+1032	15	690	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-08-27 21:26:16.000+00
+1033	36	532	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-08-27 16:09:32.000+00
+1034	17	1431	4	Great, small nitpicks	Good value and easy to use.	2026-09-21 23:38:04.000+00
+1035	8	1152	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-08-28 22:06:01.000+00
+1036	36	1432	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-09-15 18:57:18.000+00
+1037	30	1435	3	Okay for the price	Some days great, some days flat.	2026-09-03 23:02:43.000+00
+1038	33	1435	5	Worth every dollar	I have already ordered it again.	2026-09-15 23:02:43.000+00
+1039	14	198	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-08-30 03:28:13.000+00
+1040	14	958	3	It is fine	Does the job but nothing special.	2026-08-29 13:48:10.000+00
+1041	26	260	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-08-29 16:10:08.000+00
+1042	28	907	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-09-02 01:54:29.000+00
+1043	7	336	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-09-05 08:35:45.000+00
+1044	5	234	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-09-14 08:33:02.000+00
+1045	9	1446	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-09-19 07:14:18.000+00
+1046	22	1447	4	Solid choice	Would recommend with a small caveat.	2026-09-07 18:33:29.000+00
+1047	2	669	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-09-09 18:49:17.000+00
+1048	8	1448	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-09-14 08:09:00.000+00
+1049	26	1394	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-09-21 05:23:24.000+00
+1050	28	1455	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-09-02 23:34:51.000+00
+1051	4	1457	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-08-31 00:56:19.000+00
+1052	9	1368	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-09-16 19:24:34.000+00
+1053	17	1458	5	Best coffee I have bought	I have already ordered it again.	2026-09-05 05:00:11.000+00
+1054	29	819	4	Solid choice	Good value and easy to use.	2026-09-07 17:01:29.000+00
+1055	21	1459	4	Happy with it	Tastes great, shipping took a little long.	2026-09-24 15:10:56.000+00
+1056	30	838	2	Could be better	Needed a lot of tweaking to get a decent result.	2026-09-15 21:32:41.000+00
+1057	14	496	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-09-28 22:08:52.000+00
+1058	31	496	5	Does exactly what I hoped	I have already ordered it again.	2026-09-27 22:08:52.000+00
+1059	35	1460	3	Okay for the price	Does the job but nothing special.	2026-09-19 04:04:10.000+00
+1060	12	1460	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-09-12 04:04:10.000+00
+1061	26	1461	4	Solid choice	Good value and easy to use.	2026-09-10 00:39:59.000+00
+1062	6	1463	5	Worth every dollar	I have already ordered it again.	2026-09-24 11:55:59.000+00
+1063	27	1465	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-09-06 18:01:05.000+00
+1064	18	1465	5	Worth every dollar	I have already ordered it again.	2026-09-16 18:01:05.000+00
+1065	34	1176	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-09-30 06:48:42.000+00
+1066	30	15	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-09-21 01:19:47.000+00
+1067	14	15	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-09-11 01:19:47.000+00
+1068	5	1466	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-09-08 12:24:11.000+00
+1069	18	1467	5	Does exactly what I hoped	I have already ordered it again.	2026-09-24 06:53:35.000+00
+1070	26	1469	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-09-29 06:17:53.000+00
+1071	31	191	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-09-25 01:45:07.000+00
+1072	1	1470	5	Does exactly what I hoped	I have already ordered it again.	2026-09-17 01:10:35.000+00
+1073	17	60	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-09-18 05:31:45.000+00
+1074	1	60	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-09-09 05:31:45.000+00
+1075	8	1479	4	Happy with it	Tastes great, shipping took a little long.	2026-09-28 02:47:45.000+00
+1076	33	1359	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-09-19 18:00:19.000+00
+1077	27	1482	4	Solid choice	Tastes great, shipping took a little long.	2026-09-19 08:37:31.000+00
+1078	14	671	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-10-02 20:52:30.000+00
+1079	3	671	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-10-03 20:52:30.000+00
+1080	10	671	2	Disappointing	Quality did not match the price.	2026-09-22 20:52:30.000+00
+1081	28	616	4	Very good	Good value and easy to use.	2026-09-29 02:29:39.000+00
+1082	33	616	4	Happy with it	Would recommend with a small caveat.	2026-09-22 02:29:39.000+00
+1083	33	1485	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-10-01 23:18:38.000+00
+1084	18	1158	4	Happy with it	Good value and easy to use.	2026-10-02 14:46:03.000+00
+1085	25	1461	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-10-02 17:06:08.000+00
+1086	35	1461	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-09-23 17:06:08.000+00
+1087	12	596	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-09-15 16:41:45.000+00
+1088	14	1488	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-09-18 06:16:34.000+00
+1089	1	1489	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-09-30 01:45:22.000+00
+1090	26	637	5	Does exactly what I hoped	I have already ordered it again.	2026-09-28 08:23:38.000+00
+1091	19	1493	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-09-15 17:02:24.000+00
+1092	7	1495	5	Worth every dollar	I have already ordered it again.	2026-09-15 14:36:54.000+00
+1093	8	632	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-09-17 20:52:53.000+00
+1094	33	1334	5	Worth every dollar	I have already ordered it again.	2026-09-20 06:36:44.000+00
+1095	35	1334	4	Solid choice	Good value and easy to use.	2026-09-23 06:36:44.000+00
+1096	9	1496	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-10-04 22:02:15.000+00
+1097	33	223	4	Very good	Good value and easy to use.	2026-10-11 03:17:07.000+00
+1098	4	1500	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-10-08 04:34:41.000+00
+1099	33	1418	4	Happy with it	Would recommend with a small caveat.	2026-09-29 15:20:38.000+00
+1100	34	1418	4	Very good	Tastes great, shipping took a little long.	2026-09-30 15:20:38.000+00
+1101	22	1506	4	Happy with it	Would recommend with a small caveat.	2026-09-20 17:35:31.000+00
+1102	29	1510	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-10-03 08:46:40.000+00
+1103	35	316	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-09-18 23:29:31.000+00
+1104	13	518	5	Worth every dollar	I have already ordered it again.	2026-09-20 02:50:11.000+00
+1105	2	622	5	Worth every dollar	I have already ordered it again.	2026-09-22 19:21:22.000+00
+1106	2	1515	5	Worth every dollar	I have already ordered it again.	2026-10-06 14:40:57.000+00
+1107	23	264	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-10-02 17:13:27.000+00
+1108	13	1054	4	Great, small nitpicks	Would recommend with a small caveat.	2026-10-12 00:57:03.000+00
+1109	29	318	1	Poor quality	Broke after a few weeks.	2026-10-09 21:24:11.000+00
+1110	23	1522	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-10-07 20:02:53.000+00
+1111	8	1522	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-10-04 20:02:53.000+00
+1112	33	1523	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-10-15 22:20:54.000+00
+1113	26	1285	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-09-22 17:58:53.000+00
+1114	17	622	4	Very good	Good value and easy to use.	2026-10-10 06:55:00.000+00
+1115	26	1527	4	Happy with it	Good value and easy to use.	2026-09-28 21:40:26.000+00
+1116	26	1528	5	Worth every dollar	I have already ordered it again.	2026-09-22 13:46:47.000+00
+1117	23	1365	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-10-14 04:31:41.000+00
+1118	2	1529	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-10-12 17:57:49.000+00
+1119	5	1529	5	Best coffee I have bought	I have already ordered it again.	2026-10-07 17:57:49.000+00
+1120	21	1532	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-09-26 19:09:11.000+00
+1121	8	1533	2	Could be better	Quality did not match the price.	2026-09-30 22:58:47.000+00
+1122	7	1534	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-09-23 21:54:12.000+00
+1123	17	1534	2	Not what I expected	Quality did not match the price.	2026-10-10 21:54:12.000+00
+1124	10	1134	5	Worth every dollar	I have already ordered it again.	2026-10-10 09:06:51.000+00
+1125	8	1535	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-10-01 09:06:29.000+00
+1126	16	1536	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-09-25 02:41:41.000+00
+1127	34	1117	3	Average	Some days great, some days flat.	2026-09-26 21:42:11.000+00
+1128	5	601	1	Poor quality	Broke after a few weeks.	2026-10-19 18:39:14.000+00
+1129	7	601	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-10-17 18:39:14.000+00
+1130	7	382	5	Best coffee I have bought	I have already ordered it again.	2026-10-18 07:59:54.000+00
+1131	23	761	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-10-04 06:26:14.000+00
+1132	18	540	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-10-06 18:12:20.000+00
+1133	33	1540	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-09-30 05:28:18.000+00
+1134	19	1545	5	Does exactly what I hoped	I have already ordered it again.	2026-10-09 20:30:46.000+00
+1135	26	479	5	Best coffee I have bought	I have already ordered it again.	2026-10-12 00:31:38.000+00
+1136	30	1546	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-10-11 04:02:12.000+00
+1137	31	1546	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-10-06 04:02:12.000+00
+1138	14	365	5	Arrived fresh and smells amazing	Delivery was quick and the packaging was great.	2026-10-05 01:07:52.000+00
+1139	27	365	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-10-14 01:07:52.000+00
+1140	37	1548	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-10-03 09:42:58.000+00
+1141	17	1552	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-10-18 01:35:17.000+00
+1142	21	1555	5	Does exactly what I hoped	I have already ordered it again.	2026-10-06 19:10:55.000+00
+1143	4	1555	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-10-22 19:10:55.000+00
+1144	10	1166	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-10-21 23:12:17.000+00
+1145	2	1166	5	Does exactly what I hoped	I have already ordered it again.	2026-10-16 23:12:17.000+00
+1146	29	1556	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-10-17 17:56:42.000+00
+1147	9	1567	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-10-04 09:43:31.000+00
+1148	33	458	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-10-21 00:25:32.000+00
+1149	35	458	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-10-10 00:25:32.000+00
+1150	27	1571	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-10-11 19:50:53.000+00
+1151	32	1572	3	Average	Some days great, some days flat.	2026-10-13 17:34:35.000+00
+1152	13	1301	4	Very good	Tastes great, shipping took a little long.	2026-10-24 09:04:57.000+00
+1153	27	1578	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-10-16 20:57:36.000+00
+1154	5	1578	4	Great, small nitpicks	Good value and easy to use.	2026-10-10 20:57:36.000+00
+1155	12	1240	4	Happy with it	Tastes great, shipping took a little long.	2026-10-29 20:22:50.000+00
+1156	7	1584	2	Could be better	Needed a lot of tweaking to get a decent result.	2026-10-16 00:27:18.000+00
+1157	7	1520	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-10-14 16:47:08.000+00
+1158	14	1587	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-10-29 11:57:22.000+00
+1159	26	1588	4	Happy with it	Would recommend with a small caveat.	2026-10-11 01:20:10.000+00
+1160	2	960	5	Worth every dollar	Delivery was quick and the packaging was great.	2026-10-29 10:29:47.000+00
+1161	10	1007	4	Very good	Tastes great, shipping took a little long.	2026-10-27 17:49:46.000+00
+1162	33	125	4	Great, small nitpicks	Tastes great, shipping took a little long.	2026-10-14 10:37:07.000+00
+1163	8	1597	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-10-21 01:08:29.000+00
+1164	26	583	3	Okay for the price	Some days great, some days flat.	2026-10-23 05:50:27.000+00
+1165	2	1599	2	Could be better	Needed a lot of tweaking to get a decent result.	2026-10-31 03:22:06.000+00
+1166	19	1506	4	Happy with it	Would recommend with a small caveat.	2026-10-29 15:53:39.000+00
+1167	37	1506	5	Does exactly what I hoped	I have already ordered it again.	2026-10-27 15:53:39.000+00
+1168	13	1336	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-10-17 22:41:03.000+00
+1169	27	1604	5	Worth every dollar	Smooth, balanced and consistent every morning.	2026-10-26 23:08:03.000+00
+1170	6	261	5	Arrived fresh and smells amazing	I have already ordered it again.	2026-10-24 00:24:50.000+00
+1171	22	1199	3	It is fine	Some days great, some days flat.	2026-10-27 03:13:48.000+00
+1172	37	1249	5	Arrived fresh and smells amazing	Smooth, balanced and consistent every morning.	2026-10-31 17:26:49.000+00
+1173	8	1609	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-10-28 14:13:05.000+00
+1174	13	1610	5	Worth every dollar	I have already ordered it again.	2026-10-21 17:12:21.000+00
+1175	21	1613	4	Very good	Tastes great, shipping took a little long.	2026-10-31 22:39:28.000+00
+1176	31	1148	5	Does exactly what I hoped	Smooth, balanced and consistent every morning.	2026-10-28 15:29:00.000+00
+1177	21	1619	4	Solid choice	Would recommend with a small caveat.	2026-10-28 06:13:52.000+00
+1178	37	1621	5	Best coffee I have bought	Delivery was quick and the packaging was great.	2026-10-29 02:15:39.000+00
+1179	16	1621	5	Best coffee I have bought	I have already ordered it again.	2026-10-27 02:15:39.000+00
+1180	7	1624	5	Does exactly what I hoped	I have already ordered it again.	2026-10-23 06:52:53.000+00
+1181	13	1634	5	Does exactly what I hoped	Delivery was quick and the packaging was great.	2026-10-26 23:21:25.000+00
+1182	26	1654	3	It is fine	Does the job but nothing special.	2026-10-31 01:04:17.000+00
+1183	1	1657	5	Best coffee I have bought	Smooth, balanced and consistent every morning.	2026-10-28 20:12:44.000+00
 \.
 
 COPY support_tickets (ticket_id, customer_id, order_id, subject, priority, status, assignee, created_at, resolved_at) FROM stdin;
-1	45	5	Where is my order	high	resolved	Tom Becker	2025-05-03 09:27:22.000+00	2025-05-04 18:27:22.000+00
-2	60	20	Change my subscription	normal	closed	Sarah Okafor	2025-05-15 14:45:56.000+00	2025-05-18 13:45:56.000+00
-3	63	24	Where is my order	urgent	closed	Jonas Weber	2025-05-12 04:50:33.000+00	2025-05-12 23:50:33.000+00
-4	64	25	Package arrived damaged	low	closed	Maya Chen	2025-05-16 07:00:27.000+00	2025-05-18 13:00:27.000+00
-5	70	37	Refund status	low	closed	Sarah Okafor	2025-05-17 02:25:07.000+00	2025-05-18 23:25:07.000+00
-6	66	39	Coupon code not working	low	open	Priya Nair	2025-05-21 19:30:34.000+00	\N
-7	75	44	Wrong item received	low	resolved	Maya Chen	2025-05-19 21:04:16.000+00	2025-05-22 06:04:16.000+00
-8	76	46	Where is my order	normal	closed	Sarah Okafor	2025-05-23 08:19:14.000+00	2025-05-24 00:19:14.000+00
-9	68	49	Package arrived damaged	high	resolved	Maya Chen	2025-05-19 11:46:26.000+00	2025-05-22 10:46:26.000+00
-10	90	68	Where is my order	normal	resolved	Luis Ortega	2025-05-31 08:34:34.000+00	2025-06-02 18:34:34.000+00
-11	95	77	Where is my order	normal	resolved	Luis Ortega	2025-06-02 22:57:31.000+00	2025-06-04 22:57:31.000+00
-12	98	82	Coupon code not working	normal	closed	Sarah Okafor	2025-06-04 05:15:55.000+00	2025-06-06 04:15:55.000+00
-13	100	84	Update my shipping address	high	closed	Maya Chen	2025-05-26 21:41:35.000+00	2025-05-26 23:41:35.000+00
-14	106	91	Coupon code not working	high	resolved	Jonas Weber	2025-05-31 13:10:42.000+00	2025-06-01 19:10:42.000+00
-15	108	98	Coupon code not working	high	resolved	Luis Ortega	2025-06-04 03:35:33.000+00	2025-06-05 05:35:33.000+00
-16	109	99	Where is my order	low	closed	Jonas Weber	2025-06-03 12:51:46.000+00	2025-06-03 16:51:46.000+00
-17	55	106	Where is my order	urgent	resolved	Luis Ortega	2025-06-04 13:23:47.000+00	2025-06-06 16:23:47.000+00
-18	116	111	Refund status	low	closed	Jonas Weber	2025-05-31 22:00:19.000+00	2025-06-03 20:00:19.000+00
-19	72	116	Change my subscription	high	resolved	Tom Becker	2025-06-06 10:41:48.000+00	2025-06-07 17:41:48.000+00
-20	98	123	Where is my order	normal	closed	Priya Nair	2025-06-08 21:15:02.000+00	2025-06-09 17:15:02.000+00
-21	103	131	Refund status	high	closed	Maya Chen	2025-06-05 22:52:48.000+00	2025-06-07 12:52:48.000+00
-22	137	149	Update my shipping address	normal	closed	Jonas Weber	2025-06-16 22:38:38.000+00	2025-06-18 03:38:38.000+00
-23	140	155	Change my subscription	normal	open	Tom Becker	2025-06-13 10:07:03.000+00	\N
-24	149	167	Question about roast date	normal	resolved	Jonas Weber	2025-06-17 18:08:31.000+00	2025-06-18 09:08:31.000+00
-25	164	188	Wrong item received	normal	closed	Luis Ortega	2025-06-23 02:19:45.000+00	2025-06-25 18:19:45.000+00
-26	189	229	Package arrived damaged	low	closed	Sarah Okafor	2025-07-06 00:52:26.000+00	2025-07-07 09:52:26.000+00
-27	22	235	Change my subscription	high	closed	Sarah Okafor	2025-07-11 06:33:51.000+00	2025-07-13 19:33:51.000+00
-28	192	244	Grinder is noisy	high	closed	Maya Chen	2025-07-08 07:36:49.000+00	2025-07-10 00:36:49.000+00
-29	194	247	Where is my order	high	closed	Sarah Okafor	2025-07-06 00:57:51.000+00	2025-07-07 10:57:51.000+00
-30	195	248	Coupon code not working	normal	closed	Maya Chen	2025-07-11 19:09:25.000+00	2025-07-12 13:09:25.000+00
-31	78	253	Change my subscription	normal	closed	Tom Becker	2025-07-11 07:34:18.000+00	2025-07-11 09:34:18.000+00
-32	201	257	Question about roast date	normal	resolved	Maya Chen	2025-07-10 19:35:49.000+00	2025-07-11 02:35:49.000+00
-33	202	258	Wrong item received	low	closed	Luis Ortega	2025-07-08 23:16:48.000+00	2025-07-10 19:16:48.000+00
-34	99	270	Wrong item received	normal	closed	Priya Nair	2025-07-19 03:14:24.000+00	2025-07-20 17:14:24.000+00
-35	206	272	Where is my order	low	closed	Luis Ortega	2025-07-14 12:29:32.000+00	2025-07-14 18:29:32.000+00
-36	122	273	Package arrived damaged	high	closed	Maya Chen	2025-07-18 10:45:08.000+00	2025-07-20 21:45:08.000+00
-37	212	287	Coupon code not working	low	resolved	Tom Becker	2025-07-18 00:57:43.000+00	2025-07-18 13:57:43.000+00
-38	174	296	Coupon code not working	low	closed	Luis Ortega	2025-07-19 12:27:04.000+00	2025-07-19 23:27:04.000+00
-39	176	299	Question about roast date	low	resolved	Sarah Okafor	2025-07-24 23:56:48.000+00	2025-07-27 20:56:48.000+00
-40	218	302	Machine will not heat water	normal	resolved	Tom Becker	2025-07-27 15:58:19.000+00	2025-07-28 02:58:19.000+00
-41	220	305	Where is my order	normal	open	Sarah Okafor	2025-07-21 23:22:44.000+00	\N
-42	222	308	Coupon code not working	low	closed	Jonas Weber	2025-07-22 02:15:26.000+00	2025-07-23 22:15:26.000+00
-43	223	309	Update my shipping address	normal	resolved	Jonas Weber	2025-07-26 19:44:08.000+00	2025-07-28 01:44:08.000+00
-44	156	311	Update my shipping address	low	closed	Maya Chen	2025-07-25 06:56:00.000+00	2025-07-25 16:56:00.000+00
-45	226	316	Wrong item received	low	resolved	Sarah Okafor	2025-07-20 16:24:58.000+00	2025-07-21 09:24:58.000+00
-46	178	328	Where is my order	normal	closed	Jonas Weber	2025-07-26 04:58:04.000+00	2025-07-26 09:58:04.000+00
-47	232	332	Where is my order	normal	closed	Tom Becker	2025-08-01 19:58:01.000+00	2025-08-04 14:58:01.000+00
-48	234	336	Package arrived damaged	normal	closed	Jonas Weber	2025-08-04 17:21:05.000+00	2025-08-07 10:21:05.000+00
-49	132	347	Where is my order	high	closed	Priya Nair	2025-08-07 15:59:17.000+00	2025-08-09 11:59:17.000+00
-50	182	351	Refund status	normal	closed	Luis Ortega	2025-08-02 17:04:15.000+00	2025-08-05 16:04:15.000+00
-51	241	352	Question about roast date	normal	resolved	Priya Nair	2025-07-31 04:16:02.000+00	2025-07-31 12:16:02.000+00
-52	150	354	Update my shipping address	normal	closed	Sarah Okafor	2025-08-03 12:52:46.000+00	2025-08-04 18:52:46.000+00
-53	232	360	Refund status	normal	resolved	Tom Becker	2025-08-13 22:09:49.000+00	2025-08-14 18:09:49.000+00
-54	248	365	Package arrived damaged	high	closed	Jonas Weber	2025-08-12 08:51:07.000+00	2025-08-14 05:51:07.000+00
-55	251	368	Package arrived damaged	low	closed	Sarah Okafor	2025-08-13 08:27:44.000+00	2025-08-15 16:27:44.000+00
-56	257	377	Machine will not heat water	normal	open	Tom Becker	2025-08-13 16:37:14.000+00	\N
-57	262	386	Update my shipping address	normal	closed	Tom Becker	2025-08-19 14:40:37.000+00	2025-08-22 06:40:37.000+00
-58	134	393	Package arrived damaged	normal	closed	Luis Ortega	2025-08-20 17:36:44.000+00	2025-08-21 05:36:44.000+00
-59	148	400	Where is my order	high	closed	Luis Ortega	2025-08-18 12:35:46.000+00	2025-08-21 08:35:46.000+00
-60	273	406	Update my shipping address	low	closed	Tom Becker	2025-08-18 18:58:03.000+00	2025-08-19 12:58:03.000+00
-61	274	407	Wrong item received	normal	resolved	Tom Becker	2025-08-14 09:40:01.000+00	2025-08-16 11:40:01.000+00
-62	280	415	Coupon code not working	normal	resolved	Priya Nair	2025-08-20 00:03:09.000+00	2025-08-20 15:03:09.000+00
-63	232	418	Where is my order	normal	resolved	Maya Chen	2025-08-18 04:15:57.000+00	2025-08-20 13:15:57.000+00
-64	293	434	Where is my order	high	closed	Jonas Weber	2025-08-25 01:59:29.000+00	2025-08-26 07:59:29.000+00
-65	49	443	Where is my order	normal	closed	Jonas Weber	2025-08-31 09:15:12.000+00	2025-09-02 22:15:12.000+00
-66	307	455	Grinder is noisy	low	closed	Tom Becker	2025-09-02 05:01:51.000+00	2025-09-03 20:01:51.000+00
-67	308	456	Refund status	high	resolved	Tom Becker	2025-08-27 01:30:22.000+00	2025-08-29 14:30:22.000+00
-68	235	457	Refund status	low	closed	Maya Chen	2025-09-02 06:55:08.000+00	2025-09-03 09:55:08.000+00
-69	314	466	Refund status	normal	resolved	Jonas Weber	2025-09-05 11:08:13.000+00	2025-09-08 02:08:13.000+00
-70	315	467	Package arrived damaged	normal	resolved	Sarah Okafor	2025-08-29 21:23:50.000+00	2025-08-30 23:23:50.000+00
-71	318	475	Where is my order	normal	closed	Jonas Weber	2025-09-09 17:36:56.000+00	2025-09-10 07:36:56.000+00
-72	319	478	Change my subscription	low	closed	Priya Nair	2025-09-03 03:14:40.000+00	2025-09-03 13:14:40.000+00
-73	98	493	Change my subscription	low	closed	Luis Ortega	2025-09-06 20:03:25.000+00	2025-09-09 19:03:25.000+00
-74	328	494	Change my subscription	urgent	resolved	Luis Ortega	2025-09-09 07:35:20.000+00	2025-09-11 08:35:20.000+00
-75	113	506	Where is my order	normal	closed	Sarah Okafor	2025-09-14 03:14:42.000+00	2025-09-16 06:14:42.000+00
-76	245	511	Wrong item received	low	resolved	Jonas Weber	2025-09-14 18:26:05.000+00	2025-09-15 00:26:05.000+00
-77	345	520	Question about roast date	normal	closed	Maya Chen	2025-09-23 18:46:20.000+00	2025-09-25 17:46:20.000+00
-78	353	535	Grinder is noisy	low	closed	Luis Ortega	2025-09-22 08:15:56.000+00	2025-09-23 02:15:56.000+00
-79	355	542	Question about roast date	low	resolved	Luis Ortega	2025-09-18 04:13:48.000+00	2025-09-18 14:13:48.000+00
-80	69	560	Wrong item received	low	resolved	Sarah Okafor	2025-09-27 20:09:28.000+00	2025-09-30 06:09:28.000+00
-81	366	572	Change my subscription	urgent	closed	Tom Becker	2025-09-27 03:56:18.000+00	2025-09-28 12:56:18.000+00
-82	140	577	Change my subscription	normal	resolved	Priya Nair	2025-09-25 06:20:54.000+00	2025-09-28 02:20:54.000+00
-83	157	580	Grinder is noisy	normal	closed	Maya Chen	2025-09-30 23:37:07.000+00	2025-10-02 02:37:07.000+00
-84	370	584	Refund status	high	closed	Maya Chen	2025-10-04 00:42:58.000+00	2025-10-04 19:42:58.000+00
-85	353	593	Grinder is noisy	normal	closed	Jonas Weber	2025-10-06 14:26:01.000+00	2025-10-08 05:26:01.000+00
-86	374	596	Coupon code not working	low	resolved	Luis Ortega	2025-10-04 02:36:22.000+00	2025-10-04 13:36:22.000+00
-87	208	597	Grinder is noisy	normal	closed	Jonas Weber	2025-10-08 14:47:03.000+00	2025-10-08 22:47:03.000+00
-88	378	602	Package arrived damaged	normal	closed	Jonas Weber	2025-10-10 18:47:11.000+00	2025-10-11 01:47:11.000+00
-89	387	621	Package arrived damaged	low	resolved	Priya Nair	2025-10-08 04:39:11.000+00	2025-10-09 11:39:11.000+00
-90	388	622	Where is my order	low	closed	Priya Nair	2025-10-08 21:57:43.000+00	2025-10-10 08:57:43.000+00
-91	395	633	Refund status	normal	closed	Tom Becker	2025-10-13 21:38:11.000+00	2025-10-14 11:38:11.000+00
-92	327	635	Where is my order	high	closed	Maya Chen	2025-10-19 11:22:19.000+00	2025-10-21 17:22:19.000+00
-93	300	636	Question about roast date	high	closed	Priya Nair	2025-10-11 08:31:42.000+00	2025-10-14 01:31:42.000+00
-94	335	643	Refund status	low	closed	Maya Chen	2025-10-21 06:28:40.000+00	2025-10-23 17:28:40.000+00
-95	399	649	Package arrived damaged	normal	closed	Maya Chen	2025-10-17 02:19:12.000+00	2025-10-17 20:19:12.000+00
-96	412	667	Where is my order	high	closed	Jonas Weber	2025-10-21 23:42:38.000+00	2025-10-23 15:42:38.000+00
-97	422	678	Refund status	low	closed	Jonas Weber	2025-10-30 14:53:23.000+00	2025-11-02 02:53:23.000+00
-98	423	681	Package arrived damaged	urgent	resolved	Jonas Weber	2025-10-27 02:31:02.000+00	2025-10-29 13:31:02.000+00
-99	22	684	Update my shipping address	normal	closed	Tom Becker	2025-11-02 13:10:27.000+00	2025-11-03 19:10:27.000+00
-100	425	686	Package arrived damaged	low	resolved	Luis Ortega	2025-10-24 18:00:20.000+00	2025-10-27 18:00:20.000+00
-101	68	694	Wrong item received	high	closed	Sarah Okafor	2025-10-25 05:42:10.000+00	2025-10-27 16:42:10.000+00
-102	260	704	Package arrived damaged	normal	resolved	Jonas Weber	2025-11-05 23:28:34.000+00	2025-11-08 05:28:34.000+00
-103	439	711	Refund status	normal	pending	Maya Chen	2025-11-08 01:09:49.000+00	\N
-104	411	712	Wrong item received	low	closed	Tom Becker	2025-11-01 13:47:12.000+00	2025-11-02 14:47:12.000+00
-105	442	719	Machine will not heat water	high	closed	Tom Becker	2025-11-04 22:13:44.000+00	2025-11-05 16:13:44.000+00
-106	402	721	Where is my order	low	resolved	Sarah Okafor	2025-10-31 15:49:18.000+00	2025-11-01 23:49:18.000+00
-107	446	728	Where is my order	high	closed	Luis Ortega	2025-10-30 18:44:04.000+00	2025-11-02 17:44:04.000+00
-108	450	735	Change my subscription	high	pending	Jonas Weber	2025-11-09 15:48:41.000+00	\N
-109	156	743	Where is my order	high	closed	Jonas Weber	2025-11-08 18:57:29.000+00	2025-11-09 04:57:29.000+00
-110	160	745	Refund status	normal	pending	Maya Chen	2025-11-13 06:46:10.000+00	\N
-111	56	754	Question about roast date	normal	closed	Priya Nair	2025-11-04 06:34:34.000+00	2025-11-06 00:34:34.000+00
-112	354	795	Where is my order	normal	resolved	Priya Nair	2025-11-08 04:16:09.000+00	2025-11-11 02:16:09.000+00
-113	487	799	Coupon code not working	high	closed	Priya Nair	2025-11-08 21:38:47.000+00	2025-11-10 14:38:47.000+00
-114	499	821	Machine will not heat water	low	closed	Luis Ortega	2025-11-11 23:52:16.000+00	2025-11-12 13:52:16.000+00
-115	460	832	Coupon code not working	low	closed	Tom Becker	2025-11-13 10:17:37.000+00	2025-11-15 08:17:37.000+00
-116	505	836	Coupon code not working	normal	closed	Tom Becker	2025-11-13 06:05:18.000+00	2025-11-15 17:05:18.000+00
-117	283	843	Where is my order	high	closed	Priya Nair	2025-11-15 20:20:51.000+00	2025-11-18 19:20:51.000+00
-118	249	849	Update my shipping address	normal	resolved	Sarah Okafor	2025-11-21 03:50:48.000+00	2025-11-23 08:50:48.000+00
-119	344	859	Where is my order	low	resolved	Jonas Weber	2025-11-23 16:20:06.000+00	2025-11-25 10:20:06.000+00
-120	91	861	Change my subscription	low	closed	Tom Becker	2025-11-17 18:28:30.000+00	2025-11-18 23:28:30.000+00
-121	271	864	Wrong item received	normal	closed	Sarah Okafor	2025-11-17 09:02:00.000+00	2025-11-19 11:02:00.000+00
-122	356	866	Where is my order	normal	closed	Luis Ortega	2025-11-16 07:32:33.000+00	2025-11-17 22:32:33.000+00
-123	203	890	Where is my order	normal	resolved	Sarah Okafor	2025-11-27 02:47:15.000+00	2025-11-28 15:47:15.000+00
-124	533	893	Change my subscription	high	resolved	Sarah Okafor	2025-11-19 06:23:03.000+00	2025-11-21 14:23:03.000+00
-125	536	897	Where is my order	urgent	resolved	Jonas Weber	2025-11-23 20:45:14.000+00	2025-11-25 19:45:14.000+00
-126	544	908	Where is my order	high	closed	Priya Nair	2025-11-30 20:00:59.000+00	2025-12-03 14:00:59.000+00
-127	549	918	Where is my order	low	resolved	Maya Chen	2025-11-21 16:43:26.000+00	2025-11-22 07:43:26.000+00
-128	555	925	Wrong item received	low	resolved	Tom Becker	2025-12-03 15:44:11.000+00	2025-12-04 11:44:11.000+00
-129	326	930	Package arrived damaged	normal	closed	Tom Becker	2025-11-24 23:05:17.000+00	2025-11-27 09:05:17.000+00
-130	559	936	Grinder is noisy	high	resolved	Jonas Weber	2025-11-24 07:27:24.000+00	2025-11-25 14:27:24.000+00
-131	436	941	Package arrived damaged	low	resolved	Tom Becker	2025-11-27 16:19:58.000+00	2025-11-28 14:19:58.000+00
-132	561	942	Where is my order	normal	resolved	Sarah Okafor	2025-11-30 03:25:49.000+00	2025-12-02 13:25:49.000+00
-133	334	944	Package arrived damaged	low	closed	Sarah Okafor	2025-11-30 15:55:47.000+00	2025-12-02 20:55:47.000+00
-134	566	953	Where is my order	normal	resolved	Jonas Weber	2025-11-30 17:30:32.000+00	2025-12-01 11:30:32.000+00
-135	402	957	Refund status	normal	resolved	Jonas Weber	2025-12-01 12:27:08.000+00	2025-12-03 17:27:08.000+00
-136	570	959	Where is my order	high	resolved	Maya Chen	2025-12-03 15:35:56.000+00	2025-12-04 08:35:56.000+00
-137	142	966	Where is my order	normal	closed	Sarah Okafor	2025-11-27 09:28:17.000+00	2025-11-28 20:28:17.000+00
-138	496	971	Machine will not heat water	high	resolved	Priya Nair	2025-11-29 08:45:36.000+00	2025-12-02 02:45:36.000+00
-139	480	985	Where is my order	normal	closed	Jonas Weber	2025-12-08 05:14:15.000+00	2025-12-09 11:14:15.000+00
-140	586	996	Where is my order	low	closed	Luis Ortega	2025-12-02 11:11:48.000+00	2025-12-03 02:11:48.000+00
-141	587	997	Where is my order	low	closed	Jonas Weber	2025-12-09 12:17:45.000+00	2025-12-09 21:17:45.000+00
-142	590	1002	Machine will not heat water	high	resolved	Sarah Okafor	2025-12-11 03:39:47.000+00	2025-12-12 11:39:47.000+00
-143	361	1007	Where is my order	high	pending	Sarah Okafor	2025-12-08 04:12:44.000+00	\N
-144	605	1024	Where is my order	normal	resolved	Priya Nair	2025-12-04 02:57:37.000+00	2025-12-05 11:57:37.000+00
-145	607	1026	Package arrived damaged	high	resolved	Maya Chen	2025-12-07 01:07:09.000+00	2025-12-07 04:07:09.000+00
-146	610	1030	Refund status	normal	resolved	Jonas Weber	2025-12-04 15:12:33.000+00	2025-12-06 09:12:33.000+00
-147	248	1033	Machine will not heat water	high	closed	Jonas Weber	2025-12-06 12:30:57.000+00	2025-12-09 03:30:57.000+00
-148	620	1048	Package arrived damaged	low	pending	Luis Ortega	2025-12-08 19:05:14.000+00	\N
-149	31	1052	Where is my order	normal	closed	Priya Nair	2025-12-12 17:09:52.000+00	2025-12-15 12:09:52.000+00
-150	627	1057	Change my subscription	normal	closed	Maya Chen	2025-12-06 18:51:37.000+00	2025-12-08 18:51:37.000+00
-151	98	1060	Where is my order	low	closed	Sarah Okafor	2025-12-07 09:34:22.000+00	2025-12-08 06:34:22.000+00
-152	630	1061	Machine will not heat water	low	closed	Priya Nair	2025-12-05 04:59:55.000+00	2025-12-06 00:59:55.000+00
-153	632	1064	Coupon code not working	low	closed	Jonas Weber	2025-12-10 01:56:52.000+00	2025-12-12 16:56:52.000+00
-154	84	1070	Change my subscription	low	closed	Jonas Weber	2025-12-13 00:37:12.000+00	2025-12-13 04:37:12.000+00
-155	637	1074	Machine will not heat water	low	closed	Sarah Okafor	2025-12-12 19:47:32.000+00	2025-12-15 00:47:32.000+00
-156	500	1080	Package arrived damaged	normal	closed	Luis Ortega	2025-12-08 21:13:04.000+00	2025-12-09 13:13:04.000+00
-157	643	1082	Coupon code not working	normal	closed	Priya Nair	2025-12-03 10:57:55.000+00	2025-12-05 04:57:55.000+00
-158	656	1098	Where is my order	low	closed	Luis Ortega	2025-12-07 18:35:43.000+00	2025-12-10 16:35:43.000+00
-159	153	1127	Package arrived damaged	high	closed	Sarah Okafor	2025-12-11 09:07:14.000+00	2025-12-13 00:07:14.000+00
-160	680	1134	Grinder is noisy	normal	pending	Sarah Okafor	2025-12-14 22:40:22.000+00	\N
-161	682	1136	Coupon code not working	high	resolved	Maya Chen	2025-12-16 23:49:05.000+00	2025-12-18 20:49:05.000+00
-162	689	1150	Package arrived damaged	high	resolved	Sarah Okafor	2025-12-15 03:48:01.000+00	2025-12-17 06:48:01.000+00
-163	257	1164	Change my subscription	low	closed	Sarah Okafor	2025-12-24 00:19:49.000+00	2025-12-25 22:19:49.000+00
-164	674	1168	Where is my order	high	closed	Sarah Okafor	2025-12-26 02:17:23.000+00	2025-12-28 03:17:23.000+00
-165	697	1170	Question about roast date	normal	closed	Priya Nair	2025-12-24 08:27:19.000+00	2025-12-25 13:27:19.000+00
-166	699	1172	Refund status	normal	resolved	Jonas Weber	2025-12-19 07:04:05.000+00	2025-12-21 17:04:05.000+00
-167	703	1177	Refund status	normal	resolved	Jonas Weber	2025-12-16 16:20:01.000+00	2025-12-16 21:20:01.000+00
-168	79	1187	Update my shipping address	normal	closed	Jonas Weber	2025-12-18 13:48:32.000+00	2025-12-21 04:48:32.000+00
-169	709	1190	Update my shipping address	normal	closed	Luis Ortega	2025-12-19 13:26:28.000+00	2025-12-19 17:26:28.000+00
-170	710	1191	Change my subscription	normal	closed	Priya Nair	2025-12-21 15:15:38.000+00	2025-12-22 09:15:38.000+00
-171	500	1194	Refund status	normal	closed	Sarah Okafor	2025-12-28 14:37:22.000+00	2025-12-30 06:37:22.000+00
-172	713	1195	Wrong item received	low	closed	Maya Chen	2025-12-23 03:40:19.000+00	2025-12-25 12:40:19.000+00
-173	718	1201	Coupon code not working	normal	resolved	Luis Ortega	2025-12-23 19:51:40.000+00	2025-12-25 09:51:40.000+00
-174	437	1203	Update my shipping address	low	closed	Jonas Weber	2025-12-31 06:22:41.000+00	2026-01-02 08:22:41.000+00
-175	719	1205	Machine will not heat water	normal	closed	Tom Becker	2025-12-27 18:28:28.000+00	2025-12-28 10:28:28.000+00
-176	721	1207	Where is my order	normal	closed	Sarah Okafor	2025-12-28 18:01:04.000+00	2025-12-31 08:01:04.000+00
-177	64	1220	Refund status	normal	closed	Tom Becker	2025-12-29 21:15:05.000+00	2025-12-31 21:15:05.000+00
-178	733	1228	Refund status	low	resolved	Maya Chen	2025-12-29 03:37:46.000+00	2025-12-31 21:37:46.000+00
-179	187	1230	Where is my order	normal	closed	Jonas Weber	2026-01-03 09:05:45.000+00	2026-01-03 16:05:45.000+00
-180	616	1233	Change my subscription	urgent	closed	Jonas Weber	2026-01-06 16:03:30.000+00	2026-01-08 00:03:30.000+00
-181	741	1246	Grinder is noisy	low	resolved	Maya Chen	2026-01-06 20:46:28.000+00	2026-01-07 03:46:28.000+00
-182	742	1247	Package arrived damaged	high	resolved	Luis Ortega	2025-12-30 07:57:33.000+00	2025-12-30 10:57:33.000+00
-183	744	1251	Where is my order	normal	closed	Jonas Weber	2025-12-31 09:55:01.000+00	2026-01-01 07:55:01.000+00
-184	244	1255	Refund status	high	resolved	Sarah Okafor	2026-01-08 22:40:05.000+00	2026-01-09 09:40:05.000+00
-185	751	1262	Refund status	urgent	resolved	Sarah Okafor	2026-01-10 12:55:03.000+00	2026-01-11 05:55:03.000+00
-186	710	1266	Where is my order	normal	closed	Priya Nair	2026-01-02 20:51:42.000+00	2026-01-05 00:51:42.000+00
-187	755	1267	Wrong item received	low	closed	Tom Becker	2026-01-10 17:49:42.000+00	2026-01-11 22:49:42.000+00
-188	762	1280	Package arrived damaged	low	closed	Priya Nair	2026-01-03 07:55:50.000+00	2026-01-05 18:55:50.000+00
-189	763	1281	Where is my order	low	closed	Maya Chen	2026-01-12 07:55:52.000+00	2026-01-15 00:55:52.000+00
-190	765	1283	Change my subscription	low	resolved	Sarah Okafor	2026-01-09 22:44:31.000+00	2026-01-11 00:44:31.000+00
-191	513	1289	Where is my order	high	closed	Tom Becker	2026-01-12 13:28:37.000+00	2026-01-15 12:28:37.000+00
-192	772	1294	Where is my order	low	resolved	Luis Ortega	2026-01-02 21:13:59.000+00	2026-01-03 17:13:59.000+00
-193	500	1298	Package arrived damaged	normal	closed	Priya Nair	2026-01-13 06:07:11.000+00	2026-01-13 12:07:11.000+00
-194	778	1307	Where is my order	low	resolved	Sarah Okafor	2026-01-08 01:08:43.000+00	2026-01-10 16:08:43.000+00
-195	547	1312	Where is my order	normal	closed	Priya Nair	2026-01-07 03:41:21.000+00	2026-01-07 20:41:21.000+00
-196	788	1336	Refund status	normal	open	Maya Chen	2026-01-21 09:20:12.000+00	\N
-197	790	1338	Where is my order	high	closed	Luis Ortega	2026-01-23 01:23:59.000+00	2026-01-23 11:23:59.000+00
-198	791	1339	Where is my order	high	closed	Priya Nair	2026-01-18 02:21:02.000+00	2026-01-19 15:21:02.000+00
-199	587	1348	Where is my order	urgent	closed	Maya Chen	2026-01-15 22:13:31.000+00	2026-01-18 09:13:31.000+00
-200	202	1359	Where is my order	high	resolved	Priya Nair	2026-01-20 00:23:10.000+00	2026-01-20 08:23:10.000+00
-201	665	1362	Change my subscription	normal	closed	Tom Becker	2026-01-25 11:55:20.000+00	2026-01-27 15:55:20.000+00
-202	749	1368	Where is my order	normal	closed	Jonas Weber	2026-01-22 02:48:41.000+00	2026-01-23 06:48:41.000+00
-203	809	1375	Grinder is noisy	low	resolved	Luis Ortega	2026-01-21 18:53:26.000+00	2026-01-24 04:53:26.000+00
-204	810	1376	Change my subscription	normal	closed	Maya Chen	2026-01-25 02:29:00.000+00	2026-01-25 05:29:00.000+00
-205	432	1381	Where is my order	normal	pending	Luis Ortega	2026-01-29 00:06:44.000+00	\N
-206	116	1385	Refund status	low	resolved	Jonas Weber	2026-01-24 01:04:26.000+00	2026-01-25 16:04:26.000+00
-207	816	1387	Question about roast date	low	closed	Luis Ortega	2026-02-01 19:43:53.000+00	2026-02-03 06:43:53.000+00
-208	642	1397	Where is my order	normal	resolved	Jonas Weber	2026-02-01 22:18:34.000+00	2026-02-02 01:18:34.000+00
-209	265	1408	Change my subscription	low	pending	Jonas Weber	2026-01-29 10:06:04.000+00	\N
-210	830	1416	Where is my order	high	closed	Luis Ortega	2026-01-28 02:30:40.000+00	2026-01-29 12:30:40.000+00
-211	188	1434	Question about roast date	normal	closed	Maya Chen	2026-02-09 03:42:58.000+00	2026-02-10 11:42:58.000+00
-212	840	1436	Change my subscription	normal	closed	Maya Chen	2026-02-04 08:15:00.000+00	2026-02-07 04:15:00.000+00
-213	844	1441	Update my shipping address	high	closed	Luis Ortega	2026-02-12 03:55:05.000+00	2026-02-13 23:55:05.000+00
-214	846	1444	Coupon code not working	normal	closed	Tom Becker	2026-02-09 17:19:19.000+00	2026-02-09 21:19:19.000+00
-215	848	1452	Refund status	high	closed	Priya Nair	2026-02-06 22:01:27.000+00	2026-02-08 05:01:27.000+00
-216	852	1458	Package arrived damaged	urgent	closed	Jonas Weber	2026-02-08 18:33:20.000+00	2026-02-11 04:33:20.000+00
-217	567	1465	Update my shipping address	urgent	closed	Maya Chen	2026-02-09 05:53:28.000+00	2026-02-10 20:53:28.000+00
-218	856	1469	Wrong item received	normal	closed	Jonas Weber	2026-02-11 01:41:16.000+00	2026-02-11 06:41:16.000+00
-219	452	1471	Update my shipping address	normal	closed	Maya Chen	2026-02-15 22:28:59.000+00	2026-02-18 04:28:59.000+00
-220	186	1487	Grinder is noisy	normal	resolved	Priya Nair	2026-02-21 03:36:46.000+00	2026-02-24 00:36:46.000+00
-221	234	1489	Update my shipping address	high	closed	Jonas Weber	2026-02-21 07:36:37.000+00	2026-02-22 16:36:37.000+00
-222	869	1494	Change my subscription	high	resolved	Luis Ortega	2026-02-15 22:57:04.000+00	2026-02-16 08:57:04.000+00
-223	338	1495	Package arrived damaged	normal	closed	Maya Chen	2026-02-17 22:13:17.000+00	2026-02-18 12:13:17.000+00
-224	705	1502	Where is my order	urgent	resolved	Maya Chen	2026-02-23 12:31:20.000+00	2026-02-25 16:31:20.000+00
-225	872	1505	Wrong item received	low	closed	Priya Nair	2026-02-25 23:20:36.000+00	2026-02-26 21:20:36.000+00
-226	875	1510	Where is my order	low	closed	Tom Becker	2026-02-22 01:49:55.000+00	2026-02-23 00:49:55.000+00
-227	882	1522	Refund status	low	closed	Sarah Okafor	2026-02-25 23:37:44.000+00	2026-02-27 18:37:44.000+00
-228	728	1523	Where is my order	high	closed	Luis Ortega	2026-02-23 00:30:06.000+00	2026-02-25 18:30:06.000+00
-229	558	1540	Change my subscription	normal	closed	Tom Becker	2026-03-06 05:53:08.000+00	2026-03-08 18:53:08.000+00
-230	872	1546	Package arrived damaged	low	closed	Jonas Weber	2026-03-03 14:51:32.000+00	2026-03-04 04:51:32.000+00
-231	548	1548	Change my subscription	high	closed	Sarah Okafor	2026-03-08 20:16:40.000+00	2026-03-11 12:16:40.000+00
-232	138	1554	Where is my order	low	resolved	Sarah Okafor	2026-03-09 22:19:39.000+00	2026-03-10 06:19:39.000+00
-233	261	1557	Coupon code not working	normal	pending	Jonas Weber	2026-02-28 22:26:20.000+00	\N
-234	899	1561	Package arrived damaged	high	resolved	Tom Becker	2026-03-03 01:45:56.000+00	2026-03-05 20:45:56.000+00
-235	645	1574	Where is my order	low	resolved	Jonas Weber	2026-03-06 11:53:05.000+00	2026-03-06 14:53:05.000+00
-236	912	1586	Coupon code not working	normal	pending	Jonas Weber	2026-03-10 21:39:21.000+00	\N
-237	913	1587	Refund status	low	closed	Tom Becker	2026-03-14 01:21:41.000+00	2026-03-14 18:21:41.000+00
-238	603	1588	Where is my order	normal	resolved	Luis Ortega	2026-03-05 18:22:20.000+00	2026-03-07 19:22:20.000+00
-239	356	1605	Question about roast date	normal	closed	Maya Chen	2026-03-12 15:49:20.000+00	2026-03-14 11:49:20.000+00
-240	577	1607	Question about roast date	low	resolved	Jonas Weber	2026-03-16 22:24:39.000+00	2026-03-17 07:24:39.000+00
-241	927	1615	Machine will not heat water	high	closed	Priya Nair	2026-03-09 02:27:39.000+00	2026-03-11 17:27:39.000+00
-242	751	1616	Where is my order	urgent	resolved	Priya Nair	2026-03-19 12:15:46.000+00	2026-03-22 00:15:46.000+00
-243	76	1624	Change my subscription	normal	closed	Luis Ortega	2026-03-22 03:38:50.000+00	2026-03-23 10:38:50.000+00
-244	309	1625	Update my shipping address	normal	closed	Tom Becker	2026-03-20 05:31:59.000+00	2026-03-22 01:31:59.000+00
-245	526	1628	Update my shipping address	normal	closed	Maya Chen	2026-03-14 07:23:06.000+00	2026-03-17 06:23:06.000+00
-246	936	1632	Package arrived damaged	normal	closed	Sarah Okafor	2026-03-12 01:16:49.000+00	2026-03-12 11:16:49.000+00
-247	913	1639	Where is my order	normal	resolved	Priya Nair	2026-03-14 22:40:04.000+00	2026-03-16 19:40:04.000+00
-248	132	1641	Where is my order	high	closed	Priya Nair	2026-03-23 17:16:11.000+00	2026-03-25 03:16:11.000+00
-249	945	1648	Change my subscription	normal	closed	Luis Ortega	2026-03-23 03:05:42.000+00	2026-03-24 11:05:42.000+00
-250	657	1660	Refund status	low	closed	Priya Nair	2026-03-24 23:25:15.000+00	2026-03-27 06:25:15.000+00
-251	247	1686	Where is my order	normal	resolved	Luis Ortega	2026-03-29 01:10:17.000+00	2026-03-29 20:10:17.000+00
-252	969	1688	Where is my order	low	closed	Maya Chen	2026-03-28 22:56:57.000+00	2026-03-31 14:56:57.000+00
-253	973	1696	Grinder is noisy	high	resolved	Luis Ortega	2026-03-26 22:11:52.000+00	2026-03-27 17:11:52.000+00
-254	977	1703	Machine will not heat water	high	closed	Sarah Okafor	2026-04-07 23:41:18.000+00	2026-04-08 21:41:18.000+00
-255	727	1709	Where is my order	normal	closed	Sarah Okafor	2026-04-03 06:21:23.000+00	2026-04-05 00:21:23.000+00
-256	979	1711	Package arrived damaged	low	resolved	Priya Nair	2026-04-07 07:08:31.000+00	2026-04-07 14:08:31.000+00
-257	991	1731	Where is my order	normal	closed	Maya Chen	2026-04-11 16:51:27.000+00	2026-04-14 08:51:27.000+00
-258	996	1737	Package arrived damaged	high	closed	Priya Nair	2026-04-09 21:39:26.000+00	2026-04-10 18:39:26.000+00
-259	358	1743	Change my subscription	high	closed	Jonas Weber	2026-04-09 18:58:18.000+00	2026-04-10 15:58:18.000+00
-260	572	1744	Where is my order	high	resolved	Priya Nair	2026-04-14 08:28:41.000+00	2026-04-14 20:28:41.000+00
-261	493	1752	Machine will not heat water	normal	closed	Jonas Weber	2026-04-16 21:40:38.000+00	2026-04-18 09:40:38.000+00
-262	277	1756	Where is my order	normal	closed	Luis Ortega	2026-04-07 20:24:45.000+00	2026-04-10 08:24:45.000+00
-263	521	1759	Machine will not heat water	low	closed	Sarah Okafor	2026-04-14 02:08:12.000+00	2026-04-15 10:08:12.000+00
-264	1008	1768	Coupon code not working	low	resolved	Luis Ortega	2026-04-18 03:38:54.000+00	2026-04-19 20:38:54.000+00
-265	1014	1778	Package arrived damaged	normal	open	Sarah Okafor	2026-04-12 20:48:04.000+00	\N
-266	1020	1787	Change my subscription	high	closed	Jonas Weber	2026-04-18 12:41:11.000+00	2026-04-19 07:41:11.000+00
-267	1025	1798	Coupon code not working	high	resolved	Tom Becker	2026-04-22 06:29:37.000+00	2026-04-24 19:29:37.000+00
-268	1031	1812	Question about roast date	normal	pending	Jonas Weber	2026-04-18 16:34:47.000+00	\N
-269	326	1815	Coupon code not working	high	closed	Sarah Okafor	2026-04-18 18:40:44.000+00	2026-04-21 09:40:44.000+00
-270	471	1818	Wrong item received	high	closed	Sarah Okafor	2026-04-18 14:58:25.000+00	2026-04-19 10:58:25.000+00
-271	977	1827	Where is my order	high	closed	Maya Chen	2026-04-20 03:28:30.000+00	2026-04-22 01:28:30.000+00
-272	1040	1828	Refund status	low	closed	Jonas Weber	2026-04-21 17:02:17.000+00	2026-04-23 00:02:17.000+00
-273	1053	1851	Question about roast date	low	closed	Luis Ortega	2026-04-26 16:44:00.000+00	2026-04-27 08:44:00.000+00
-274	826	1855	Coupon code not working	low	closed	Maya Chen	2026-04-26 21:46:39.000+00	2026-04-27 05:46:39.000+00
-275	1063	1866	Where is my order	low	closed	Priya Nair	2026-04-30 10:29:05.000+00	2026-05-02 23:29:05.000+00
-276	848	1871	Refund status	low	resolved	Tom Becker	2026-05-04 05:24:05.000+00	2026-05-06 10:24:05.000+00
-277	727	1875	Update my shipping address	urgent	resolved	Maya Chen	2026-05-02 14:00:16.000+00	2026-05-03 05:00:16.000+00
-278	1075	1889	Machine will not heat water	low	closed	Priya Nair	2026-05-04 16:55:19.000+00	2026-05-06 02:55:19.000+00
-279	1081	1900	Update my shipping address	normal	closed	Maya Chen	2026-05-07 02:02:07.000+00	2026-05-10 00:02:07.000+00
-280	940	1914	Change my subscription	normal	closed	Luis Ortega	2026-05-10 18:33:12.000+00	2026-05-12 06:33:12.000+00
-281	1093	1922	Change my subscription	normal	closed	Tom Becker	2026-05-18 21:17:29.000+00	2026-05-21 02:17:29.000+00
-282	1099	1929	Coupon code not working	normal	closed	Tom Becker	2026-05-13 13:18:38.000+00	2026-05-16 01:18:38.000+00
-283	693	1930	Question about roast date	high	open	Maya Chen	2026-05-13 17:33:18.000+00	\N
-284	1105	1943	Update my shipping address	normal	closed	Tom Becker	2026-05-19 02:26:22.000+00	2026-05-21 23:26:22.000+00
-285	181	1949	Coupon code not working	low	resolved	Maya Chen	2026-05-13 12:51:01.000+00	2026-05-13 21:51:01.000+00
-286	1112	1959	Coupon code not working	normal	closed	Tom Becker	2026-05-22 22:28:25.000+00	2026-05-25 04:28:25.000+00
-287	248	1962	Grinder is noisy	low	closed	Tom Becker	2026-05-13 08:14:52.000+00	2026-05-16 08:14:52.000+00
-288	532	1965	Where is my order	urgent	closed	Jonas Weber	2026-05-13 19:03:17.000+00	2026-05-16 13:03:17.000+00
-289	1119	1971	Change my subscription	normal	resolved	Priya Nair	2026-05-15 20:15:53.000+00	2026-05-17 22:15:53.000+00
-290	1036	1974	Where is my order	high	resolved	Priya Nair	2026-05-17 03:38:42.000+00	2026-05-17 11:38:42.000+00
-291	1135	2006	Grinder is noisy	high	resolved	Maya Chen	2026-05-21 21:44:31.000+00	2026-05-22 16:44:31.000+00
-292	967	2017	Where is my order	low	closed	Luis Ortega	2026-05-30 23:28:18.000+00	2026-05-31 17:28:18.000+00
-293	1142	2020	Package arrived damaged	high	closed	Tom Becker	2026-05-26 22:01:11.000+00	2026-05-27 20:01:11.000+00
-294	1162	2052	Update my shipping address	low	closed	Sarah Okafor	2026-06-07 22:32:26.000+00	2026-06-10 01:32:26.000+00
-295	1164	2054	Where is my order	low	closed	Luis Ortega	2026-06-06 12:55:23.000+00	2026-06-07 19:55:23.000+00
-296	1170	2065	Package arrived damaged	normal	closed	Priya Nair	2026-06-06 19:50:37.000+00	2026-06-08 07:50:37.000+00
-297	140	2067	Where is my order	normal	closed	Priya Nair	2026-06-10 20:47:31.000+00	2026-06-12 03:47:31.000+00
-298	1185	2091	Package arrived damaged	normal	closed	Luis Ortega	2026-06-07 21:18:44.000+00	2026-06-10 21:18:44.000+00
-299	1186	2092	Where is my order	low	resolved	Sarah Okafor	2026-06-08 05:03:43.000+00	2026-06-08 12:03:43.000+00
-300	1188	2094	Refund status	normal	resolved	Maya Chen	2026-06-16 21:13:33.000+00	2026-06-17 04:13:33.000+00
-301	1195	2102	Wrong item received	normal	resolved	Maya Chen	2026-06-08 00:26:02.000+00	2026-06-08 17:26:02.000+00
-302	1197	2104	Wrong item received	urgent	closed	Sarah Okafor	2026-06-14 02:47:01.000+00	2026-06-16 16:47:01.000+00
-303	1199	2111	Where is my order	high	resolved	Sarah Okafor	2026-06-19 05:53:05.000+00	2026-06-21 11:53:05.000+00
-304	1096	2112	Coupon code not working	normal	resolved	Priya Nair	2026-06-15 12:16:02.000+00	2026-06-16 03:16:02.000+00
-305	1203	2122	Where is my order	normal	closed	Maya Chen	2026-06-10 10:31:40.000+00	2026-06-12 06:31:40.000+00
-306	1204	2123	Where is my order	normal	closed	Maya Chen	2026-06-17 01:42:08.000+00	2026-06-19 06:42:08.000+00
-307	1207	2129	Where is my order	urgent	closed	Luis Ortega	2026-06-18 13:39:12.000+00	2026-06-20 16:39:12.000+00
-308	1217	2143	Where is my order	low	closed	Sarah Okafor	2026-06-20 19:59:52.000+00	2026-06-23 01:59:52.000+00
-309	337	2153	Refund status	low	resolved	Tom Becker	2026-06-15 23:42:08.000+00	2026-06-18 07:42:08.000+00
-310	708	2156	Refund status	high	resolved	Sarah Okafor	2026-06-19 01:23:15.000+00	2026-06-20 23:23:15.000+00
-311	1227	2158	Refund status	normal	pending	Luis Ortega	2026-06-21 14:26:53.000+00	\N
-312	1228	2161	Coupon code not working	high	closed	Tom Becker	2026-06-17 23:04:28.000+00	2026-06-18 07:04:28.000+00
-313	1233	2174	Coupon code not working	low	closed	Sarah Okafor	2026-06-28 05:10:15.000+00	2026-06-28 16:10:15.000+00
-314	1241	2183	Change my subscription	normal	closed	Sarah Okafor	2026-06-23 02:42:54.000+00	2026-06-24 08:42:54.000+00
-315	505	2187	Coupon code not working	normal	closed	Jonas Weber	2026-06-30 22:35:36.000+00	2026-07-02 08:35:36.000+00
-316	1202	2192	Change my subscription	normal	closed	Luis Ortega	2026-06-26 01:57:19.000+00	2026-06-28 08:57:19.000+00
-317	1247	2198	Update my shipping address	normal	closed	Luis Ortega	2026-06-24 02:38:04.000+00	2026-06-25 00:38:04.000+00
-318	1259	2215	Where is my order	high	closed	Tom Becker	2026-06-27 10:55:29.000+00	2026-06-28 13:55:29.000+00
-319	829	2221	Package arrived damaged	normal	resolved	Jonas Weber	2026-07-03 12:22:46.000+00	2026-07-04 15:22:46.000+00
-320	1269	2227	Package arrived damaged	normal	pending	Luis Ortega	2026-07-08 17:12:31.000+00	\N
-321	1275	2244	Update my shipping address	normal	closed	Luis Ortega	2026-07-04 04:47:15.000+00	2026-07-07 02:47:15.000+00
-322	1279	2250	Package arrived damaged	low	closed	Tom Becker	2026-07-06 06:20:18.000+00	2026-07-08 15:20:18.000+00
-323	883	2254	Machine will not heat water	low	resolved	Luis Ortega	2026-07-06 07:19:23.000+00	2026-07-08 18:19:23.000+00
-324	420	2255	Change my subscription	normal	closed	Priya Nair	2026-07-09 03:43:53.000+00	2026-07-12 02:43:53.000+00
-325	1287	2267	Machine will not heat water	low	closed	Priya Nair	2026-07-12 05:22:39.000+00	2026-07-13 18:22:39.000+00
-326	1293	2279	Where is my order	normal	closed	Sarah Okafor	2026-07-06 00:18:27.000+00	2026-07-08 21:18:27.000+00
-327	1299	2289	Machine will not heat water	low	closed	Jonas Weber	2026-07-16 07:36:46.000+00	2026-07-18 08:36:46.000+00
-328	983	2299	Where is my order	normal	resolved	Maya Chen	2026-07-15 14:00:48.000+00	2026-07-17 21:00:48.000+00
-329	960	2302	Package arrived damaged	normal	resolved	Luis Ortega	2026-07-11 20:23:18.000+00	2026-07-13 06:23:18.000+00
-330	1303	2304	Where is my order	normal	closed	Jonas Weber	2026-07-16 10:07:08.000+00	2026-07-18 06:07:08.000+00
-331	463	2307	Update my shipping address	urgent	closed	Luis Ortega	2026-07-18 09:58:50.000+00	2026-07-19 10:58:50.000+00
-332	1310	2313	Change my subscription	normal	resolved	Maya Chen	2026-07-12 01:52:29.000+00	2026-07-14 14:52:29.000+00
-333	1312	2317	Where is my order	urgent	resolved	Tom Becker	2026-07-12 05:28:44.000+00	2026-07-14 04:28:44.000+00
-334	1314	2319	Where is my order	high	closed	Luis Ortega	2026-07-17 17:26:02.000+00	2026-07-19 17:26:02.000+00
-335	1317	2324	Package arrived damaged	low	closed	Priya Nair	2026-07-21 00:10:56.000+00	2026-07-21 10:10:56.000+00
-336	1008	2325	Package arrived damaged	low	closed	Priya Nair	2026-07-20 08:29:35.000+00	2026-07-23 00:29:35.000+00
-337	1159	2333	Coupon code not working	urgent	closed	Maya Chen	2026-07-26 02:20:12.000+00	2026-07-28 14:20:12.000+00
-338	1322	2341	Update my shipping address	low	closed	Maya Chen	2026-07-23 05:15:34.000+00	2026-07-24 00:15:34.000+00
-339	1020	2348	Change my subscription	normal	resolved	Jonas Weber	2026-07-20 10:53:01.000+00	2026-07-21 07:53:01.000+00
-340	847	2353	Coupon code not working	high	resolved	Tom Becker	2026-07-23 05:37:50.000+00	2026-07-26 04:37:50.000+00
-341	1339	2382	Refund status	low	pending	Maya Chen	2026-07-24 10:26:11.000+00	\N
-342	726	2387	Where is my order	normal	resolved	Jonas Weber	2026-08-01 16:25:26.000+00	2026-08-02 15:25:26.000+00
-343	480	2390	Where is my order	high	closed	Luis Ortega	2026-07-26 08:28:12.000+00	2026-07-28 19:28:12.000+00
-344	109	2392	Where is my order	normal	open	Tom Becker	2026-07-25 23:12:06.000+00	\N
-345	904	2393	Update my shipping address	low	closed	Sarah Okafor	2026-07-25 14:31:15.000+00	2026-07-28 12:31:15.000+00
-346	1062	2394	Wrong item received	urgent	closed	Priya Nair	2026-08-04 06:57:50.000+00	2026-08-05 01:57:50.000+00
-347	809	2395	Where is my order	normal	closed	Sarah Okafor	2026-08-06 05:09:02.000+00	2026-08-06 20:09:02.000+00
-348	1345	2396	Where is my order	normal	resolved	Tom Becker	2026-08-02 12:07:57.000+00	2026-08-04 23:07:57.000+00
-349	185	2412	Grinder is noisy	low	pending	Maya Chen	2026-08-05 15:28:34.000+00	\N
-350	1359	2422	Wrong item received	low	resolved	Sarah Okafor	2026-08-04 00:10:09.000+00	2026-08-06 03:10:09.000+00
-351	1361	2427	Coupon code not working	low	closed	Jonas Weber	2026-08-07 13:02:22.000+00	2026-08-10 09:02:22.000+00
-352	1137	2438	Where is my order	normal	pending	Maya Chen	2026-08-09 03:04:06.000+00	\N
-353	1369	2442	Grinder is noisy	normal	closed	Sarah Okafor	2026-08-08 02:46:53.000+00	2026-08-09 07:46:53.000+00
-354	1370	2443	Question about roast date	high	closed	Maya Chen	2026-08-13 10:04:34.000+00	2026-08-14 05:04:34.000+00
-355	315	2445	Update my shipping address	normal	resolved	Priya Nair	2026-08-06 14:07:50.000+00	2026-08-08 03:07:50.000+00
-356	1372	2446	Where is my order	low	closed	Jonas Weber	2026-08-12 20:15:51.000+00	2026-08-14 20:15:51.000+00
-357	1376	2450	Wrong item received	normal	closed	Priya Nair	2026-08-07 08:01:42.000+00	2026-08-09 16:01:42.000+00
-358	258	2452	Question about roast date	high	resolved	Jonas Weber	2026-08-04 10:03:39.000+00	2026-08-05 12:03:39.000+00
-359	1383	2463	Refund status	high	closed	Priya Nair	2026-08-08 11:32:12.000+00	2026-08-09 00:32:12.000+00
-360	1385	2466	Wrong item received	high	pending	Priya Nair	2026-08-06 13:16:36.000+00	\N
-361	1323	2509	Machine will not heat water	normal	pending	Sarah Okafor	2026-08-17 10:50:08.000+00	\N
-362	1421	2526	Machine will not heat water	low	closed	Priya Nair	2026-08-25 14:11:20.000+00	2026-08-26 23:11:20.000+00
-363	1424	2529	Where is my order	normal	closed	Tom Becker	2026-08-20 20:51:06.000+00	2026-08-22 08:51:06.000+00
-364	148	2530	Package arrived damaged	high	closed	Tom Becker	2026-08-21 02:12:27.000+00	2026-08-22 01:12:27.000+00
-365	1429	2539	Where is my order	high	closed	Luis Ortega	2026-08-28 20:51:26.000+00	2026-08-29 23:51:26.000+00
-366	198	2552	Change my subscription	high	resolved	Jonas Weber	2026-08-30 06:28:13.000+00	2026-08-31 10:28:13.000+00
-367	1437	2555	Change my subscription	normal	closed	Priya Nair	2026-08-29 14:52:37.000+00	2026-09-01 08:52:37.000+00
-368	907	2561	Coupon code not working	high	resolved	Tom Becker	2026-09-01 05:54:29.000+00	2026-09-03 01:54:29.000+00
-369	512	2563	Grinder is noisy	low	closed	Tom Becker	2026-08-31 19:47:14.000+00	2026-09-03 03:47:14.000+00
-370	1444	2566	Package arrived damaged	high	closed	Maya Chen	2026-08-30 04:28:42.000+00	2026-09-01 13:28:42.000+00
-371	1446	2572	Update my shipping address	normal	resolved	Maya Chen	2026-08-31 00:14:18.000+00	2026-08-31 20:14:18.000+00
-372	819	2593	Where is my order	high	pending	Sarah Okafor	2026-09-07 04:01:29.000+00	\N
-373	15	2610	Grinder is noisy	high	resolved	Priya Nair	2026-09-11 02:19:47.000+00	2026-09-13 06:19:47.000+00
-374	1471	2620	Wrong item received	high	closed	Sarah Okafor	2026-09-06 06:13:14.000+00	2026-09-09 03:13:14.000+00
-375	89	2626	Grinder is noisy	normal	open	Priya Nair	2026-09-08 11:21:08.000+00	\N
-376	1476	2627	Refund status	normal	open	Tom Becker	2026-09-07 09:08:28.000+00	\N
-377	1478	2629	Package arrived damaged	normal	closed	Maya Chen	2026-09-12 19:15:58.000+00	2026-09-13 21:15:58.000+00
-378	60	2630	Where is my order	low	closed	Sarah Okafor	2026-09-14 06:31:45.000+00	2026-09-16 23:31:45.000+00
-379	838	2631	Package arrived damaged	normal	closed	Luis Ortega	2026-09-15 06:44:10.000+00	2026-09-16 01:44:10.000+00
-380	1486	2646	Where is my order	high	closed	Maya Chen	2026-09-07 18:37:34.000+00	2026-09-09 21:37:34.000+00
-381	1493	2660	Package arrived damaged	low	closed	Sarah Okafor	2026-09-12 09:02:24.000+00	2026-09-13 17:02:24.000+00
-382	632	2664	Change my subscription	normal	closed	Priya Nair	2026-09-15 06:52:53.000+00	2026-09-18 05:52:53.000+00
-383	1355	2675	Refund status	low	resolved	Luis Ortega	2026-09-13 08:38:47.000+00	2026-09-15 23:38:47.000+00
-384	1510	2685	Change my subscription	low	closed	Priya Nair	2026-09-22 12:46:40.000+00	2026-09-23 02:46:40.000+00
-385	1521	2708	Wrong item received	high	closed	Maya Chen	2026-09-22 12:49:03.000+00	2026-09-24 22:49:03.000+00
-386	461	2713	Machine will not heat water	high	open	Priya Nair	2026-09-21 14:39:40.000+00	\N
-387	1447	2717	Where is my order	low	closed	Priya Nair	2026-09-24 04:58:42.000+00	2026-09-24 16:58:42.000+00
-388	1399	2718	Change my subscription	low	closed	Tom Becker	2026-09-20 15:22:12.000+00	2026-09-22 01:22:12.000+00
-389	633	2722	Grinder is noisy	normal	closed	Priya Nair	2026-09-25 22:02:17.000+00	2026-09-26 13:02:17.000+00
-390	203	2726	Where is my order	normal	closed	Luis Ortega	2026-09-23 04:10:55.000+00	2026-09-24 07:10:55.000+00
-391	1365	2727	Package arrived damaged	urgent	closed	Sarah Okafor	2026-09-23 20:31:41.000+00	2026-09-24 03:31:41.000+00
-392	1532	2733	Refund status	normal	resolved	Jonas Weber	2026-09-29 13:09:11.000+00	2026-09-30 10:09:11.000+00
-393	761	2747	Where is my order	normal	closed	Luis Ortega	2026-09-24 22:26:14.000+00	2026-09-25 00:26:14.000+00
-394	1561	2778	Where is my order	normal	closed	Tom Becker	2026-09-29 13:13:43.000+00	2026-09-30 07:13:43.000+00
-395	482	2785	Wrong item received	high	closed	Sarah Okafor	2026-10-04 17:05:44.000+00	2026-10-06 20:05:44.000+00
-396	1579	2804	Question about roast date	normal	closed	Luis Ortega	2026-10-12 00:20:11.000+00	2026-10-13 21:20:11.000+00
-397	1583	2810	Change my subscription	normal	closed	Tom Becker	2026-10-08 05:28:33.000+00	2026-10-08 19:28:33.000+00
-398	1402	2820	Refund status	low	resolved	Tom Becker	2026-10-06 11:23:56.000+00	2026-10-08 07:23:56.000+00
-399	1255	2821	Where is my order	normal	resolved	Tom Becker	2026-10-12 17:54:55.000+00	2026-10-14 19:54:55.000+00
-400	1145	2827	Machine will not heat water	low	closed	Tom Becker	2026-10-07 19:27:01.000+00	2026-10-09 23:27:01.000+00
-401	1592	2830	Coupon code not working	normal	closed	Priya Nair	2026-10-15 14:42:51.000+00	2026-10-18 09:42:51.000+00
-402	1596	2840	Refund status	high	closed	Tom Becker	2026-10-11 08:08:42.000+00	2026-10-12 22:08:42.000+00
-403	583	2843	Package arrived damaged	low	resolved	Jonas Weber	2026-10-15 13:50:27.000+00	2026-10-15 16:50:27.000+00
-404	324	2854	Package arrived damaged	low	closed	Luis Ortega	2026-10-19 14:08:33.000+00	2026-10-19 20:08:33.000+00
-405	1368	2864	Machine will not heat water	low	closed	Maya Chen	2026-10-20 21:53:14.000+00	2026-10-23 00:53:14.000+00
-406	1618	2883	Update my shipping address	high	pending	Maya Chen	2026-10-22 03:12:06.000+00	\N
-407	173	2893	Refund status	normal	closed	Tom Becker	2026-10-26 19:48:38.000+00	2026-10-27 00:48:38.000+00
-408	1630	2905	Wrong item received	low	resolved	Priya Nair	2026-10-21 11:58:33.000+00	2026-10-22 15:58:33.000+00
-409	143	2906	Grinder is noisy	high	closed	Tom Becker	2026-10-25 00:14:33.000+00	2026-10-27 12:14:33.000+00
-410	95	2907	Wrong item received	low	open	Jonas Weber	2026-10-25 15:02:37.000+00	\N
-411	1641	2920	Question about roast date	normal	closed	Tom Becker	2026-10-27 23:56:33.000+00	2026-10-28 07:56:33.000+00
-412	1645	2930	Wrong item received	normal	resolved	Jonas Weber	2026-10-25 13:35:21.000+00	2026-10-27 19:35:21.000+00
+1	41	1	Refund status	high	closed	Jonas Weber	2025-05-03 10:26:12.000+00	2025-05-06 07:26:12.000+00
+2	49	9	Change my subscription	normal	closed	Sarah Okafor	2025-05-12 06:05:54.000+00	2025-05-15 05:05:54.000+00
+3	53	13	Where is my order	urgent	closed	Jonas Weber	2025-05-08 10:55:41.000+00	2025-05-09 05:55:41.000+00
+4	54	14	Package arrived damaged	low	closed	Maya Chen	2025-05-13 01:39:28.000+00	2025-05-15 07:39:28.000+00
+5	61	26	Refund status	low	closed	Sarah Okafor	2025-05-13 06:17:23.000+00	2025-05-15 03:17:23.000+00
+6	66	31	Where is my order	normal	closed	Luis Ortega	2025-05-11 15:56:15.000+00	2025-05-12 19:56:15.000+00
+7	67	32	Wrong item received	low	resolved	Maya Chen	2025-05-16 21:43:50.000+00	2025-05-19 06:43:50.000+00
+8	41	34	Where is my order	normal	closed	Sarah Okafor	2025-05-20 02:42:31.000+00	2025-05-20 18:42:31.000+00
+9	66	39	Coupon code not working	urgent	pending	Priya Nair	2025-05-17 00:30:34.000+00	\N
+10	68	49	Question about roast date	high	closed	Tom Becker	2025-05-22 01:46:26.000+00	2025-05-24 11:46:26.000+00
+11	78	50	Where is my order	normal	resolved	Luis Ortega	2025-05-25 12:11:48.000+00	2025-05-27 22:11:48.000+00
+12	61	59	Where is my order	normal	resolved	Luis Ortega	2025-05-28 18:00:30.000+00	2025-05-30 18:00:30.000+00
+13	93	73	Update my shipping address	high	closed	Maya Chen	2025-05-24 03:45:21.000+00	2025-05-24 05:45:21.000+00
+14	96	80	Coupon code not working	high	resolved	Jonas Weber	2025-05-30 05:34:07.000+00	2025-05-31 11:34:07.000+00
+15	98	82	Wrong item received	low	resolved	Maya Chen	2025-05-27 04:15:55.000+00	2025-05-29 00:15:55.000+00
+16	103	88	Where is my order	low	closed	Jonas Weber	2025-05-31 08:52:22.000+00	2025-05-31 12:52:22.000+00
+17	88	95	Where is my order	urgent	resolved	Luis Ortega	2025-06-01 11:18:14.000+00	2025-06-03 14:18:14.000+00
+18	110	100	Refund status	low	closed	Jonas Weber	2025-05-28 20:10:47.000+00	2025-05-31 18:10:47.000+00
+19	112	105	Change my subscription	high	resolved	Tom Becker	2025-06-02 12:43:27.000+00	2025-06-03 19:43:27.000+00
+20	117	112	Where is my order	normal	closed	Priya Nair	2025-06-05 11:12:04.000+00	2025-06-06 07:12:04.000+00
+21	121	120	Refund status	high	closed	Maya Chen	2025-06-04 00:30:39.000+00	2025-06-05 14:30:39.000+00
+22	49	138	Update my shipping address	normal	closed	Jonas Weber	2025-06-14 06:02:19.000+00	2025-06-15 11:02:19.000+00
+23	134	144	Change my subscription	normal	open	Tom Becker	2025-06-10 10:20:12.000+00	\N
+24	141	156	Question about roast date	normal	resolved	Jonas Weber	2025-06-15 02:04:31.000+00	2025-06-15 17:04:31.000+00
+25	138	177	Wrong item received	normal	closed	Luis Ortega	2025-06-20 16:12:02.000+00	2025-06-23 08:12:02.000+00
+26	184	218	Package arrived damaged	low	closed	Sarah Okafor	2025-07-03 08:06:27.000+00	2025-07-04 17:06:27.000+00
+27	68	224	Change my subscription	high	closed	Sarah Okafor	2025-07-08 14:03:58.000+00	2025-07-11 03:03:58.000+00
+28	78	233	Grinder is noisy	high	closed	Maya Chen	2025-07-06 23:11:47.000+00	2025-07-08 16:11:47.000+00
+29	169	238	Change my subscription	normal	closed	Maya Chen	2025-07-09 07:43:45.000+00	2025-07-09 14:43:45.000+00
+30	66	239	Where is my order	low	resolved	Jonas Weber	2025-07-13 04:07:20.000+00	2025-07-13 23:07:20.000+00
+31	191	242	Change my subscription	normal	closed	Tom Becker	2025-07-09 13:02:21.000+00	2025-07-09 15:02:21.000+00
+32	193	246	Question about roast date	normal	resolved	Maya Chen	2025-07-08 23:24:00.000+00	2025-07-09 06:24:00.000+00
+33	194	247	Wrong item received	low	closed	Luis Ortega	2025-07-06 05:57:51.000+00	2025-07-08 01:57:51.000+00
+34	196	251	Grinder is noisy	normal	closed	Sarah Okafor	2025-07-05 19:06:50.000+00	2025-07-06 14:06:50.000+00
+35	197	252	Wrong item received	normal	closed	Priya Nair	2025-07-14 03:45:27.000+00	2025-07-15 17:45:27.000+00
+36	198	254	Where is my order	low	closed	Luis Ortega	2025-07-09 08:51:22.000+00	2025-07-09 14:51:22.000+00
+37	190	260	Where is my order	normal	closed	Luis Ortega	2025-07-15 01:57:56.000+00	2025-07-16 07:57:56.000+00
+38	205	269	Coupon code not working	low	resolved	Tom Becker	2025-07-14 12:55:26.000+00	2025-07-15 01:55:26.000+00
+39	120	278	Coupon code not working	low	closed	Luis Ortega	2025-07-14 16:50:59.000+00	2025-07-15 03:50:59.000+00
+40	208	281	Question about roast date	low	resolved	Sarah Okafor	2025-07-20 01:16:51.000+00	2025-07-22 22:16:51.000+00
+41	93	286	Where is my order	low	closed	Tom Becker	2025-07-14 21:34:42.000+00	2025-07-17 02:34:42.000+00
+42	212	287	Where is my order	normal	open	Sarah Okafor	2025-07-17 07:57:43.000+00	\N
+43	69	290	Coupon code not working	low	closed	Jonas Weber	2025-07-18 00:28:21.000+00	2025-07-19 20:28:21.000+00
+44	213	291	Update my shipping address	normal	resolved	Jonas Weber	2025-07-22 01:39:17.000+00	2025-07-23 07:39:17.000+00
+45	214	293	Update my shipping address	low	closed	Maya Chen	2025-07-21 06:54:42.000+00	2025-07-21 16:54:42.000+00
+46	216	298	Wrong item received	low	resolved	Sarah Okafor	2025-07-16 00:09:56.000+00	2025-07-16 17:09:56.000+00
+47	218	302	Wrong item received	low	resolved	Luis Ortega	2025-07-23 02:58:19.000+00	2025-07-24 02:58:19.000+00
+48	145	303	Where is my order	normal	closed	Jonas Weber	2025-07-19 02:34:47.000+00	2025-07-19 07:34:47.000+00
+49	221	307	Where is my order	normal	closed	Tom Becker	2025-07-25 15:32:18.000+00	2025-07-28 10:32:18.000+00
+50	225	313	Package arrived damaged	high	closed	Priya Nair	2025-07-26 09:40:31.000+00	2025-07-27 18:40:31.000+00
+51	228	322	Where is my order	high	closed	Priya Nair	2025-07-31 21:28:39.000+00	2025-08-02 17:28:39.000+00
+52	145	326	Refund status	normal	closed	Luis Ortega	2025-07-26 17:14:11.000+00	2025-07-29 16:14:11.000+00
+53	167	327	Question about roast date	normal	resolved	Priya Nair	2025-07-24 04:43:24.000+00	2025-07-24 12:43:24.000+00
+54	236	342	Refund status	normal	resolved	Tom Becker	2025-08-07 06:59:56.000+00	2025-08-08 02:59:56.000+00
+55	238	346	Machine will not heat water	normal	closed	Sarah Okafor	2025-07-29 08:05:25.000+00	2025-08-01 05:05:25.000+00
+56	240	350	Package arrived damaged	low	closed	Sarah Okafor	2025-08-06 10:18:36.000+00	2025-08-08 18:18:36.000+00
+57	65	359	Machine will not heat water	normal	open	Tom Becker	2025-08-08 14:43:09.000+00	\N
+58	251	368	Update my shipping address	normal	closed	Tom Becker	2025-08-15 18:27:44.000+00	2025-08-18 10:27:44.000+00
+59	263	389	Where is my order	high	closed	Luis Ortega	2025-08-15 10:37:38.000+00	2025-08-18 06:37:38.000+00
+60	134	393	Refund status	low	closed	Sarah Okafor	2025-08-16 23:36:44.000+00	2025-08-17 10:36:44.000+00
+61	270	397	Package arrived damaged	normal	resolved	Sarah Okafor	2025-08-19 14:59:06.000+00	2025-08-21 00:59:06.000+00
+62	152	404	Coupon code not working	normal	resolved	Priya Nair	2025-08-16 02:49:38.000+00	2025-08-16 17:49:38.000+00
+63	274	407	Where is my order	normal	resolved	Maya Chen	2025-08-14 08:40:01.000+00	2025-08-16 17:40:01.000+00
+64	49	443	Refund status	high	resolved	Luis Ortega	2025-09-04 07:15:12.000+00	2025-09-05 07:15:12.000+00
+65	304	451	Grinder is noisy	low	closed	Tom Becker	2025-09-01 09:10:26.000+00	2025-09-03 00:10:26.000+00
+66	257	452	Refund status	high	resolved	Tom Becker	2025-08-26 09:22:04.000+00	2025-08-28 22:22:04.000+00
+67	305	453	Refund status	low	closed	Maya Chen	2025-09-02 02:51:21.000+00	2025-09-03 05:51:21.000+00
+68	114	462	Refund status	normal	resolved	Jonas Weber	2025-09-05 01:19:42.000+00	2025-09-07 16:19:42.000+00
+69	312	463	Package arrived damaged	normal	resolved	Sarah Okafor	2025-08-29 01:48:22.000+00	2025-08-30 03:48:22.000+00
+70	75	471	Where is my order	normal	closed	Jonas Weber	2025-09-09 11:23:56.000+00	2025-09-10 01:23:56.000+00
+71	43	474	Change my subscription	low	closed	Priya Nair	2025-08-31 21:33:19.000+00	2025-09-01 07:33:19.000+00
+72	112	490	Change my subscription	low	pending	Jonas Weber	2025-09-09 12:18:16.000+00	\N
+73	327	491	Change my subscription	urgent	resolved	Luis Ortega	2025-09-09 05:00:41.000+00	2025-09-11 06:00:41.000+00
+74	98	493	Wrong item received	low	closed	Tom Becker	2025-09-11 20:03:25.000+00	2025-09-13 03:03:25.000+00
+75	113	506	Question about roast date	low	closed	Luis Ortega	2025-09-15 23:14:42.000+00	2025-09-16 02:14:42.000+00
+76	335	507	Update my shipping address	normal	closed	Tom Becker	2025-09-14 08:09:32.000+00	2025-09-15 23:09:32.000+00
+77	338	510	Question about roast date	normal	closed	Maya Chen	2025-09-20 20:06:19.000+00	2025-09-22 19:06:19.000+00
+78	348	525	Grinder is noisy	low	closed	Luis Ortega	2025-09-21 04:24:09.000+00	2025-09-21 22:24:09.000+00
+79	351	532	Question about roast date	low	resolved	Luis Ortega	2025-09-16 18:17:16.000+00	2025-09-17 04:17:16.000+00
+80	271	569	Change my subscription	urgent	closed	Tom Becker	2025-09-26 11:22:52.000+00	2025-09-27 20:22:52.000+00
+81	367	574	Change my subscription	normal	resolved	Priya Nair	2025-09-24 08:27:58.000+00	2025-09-27 04:27:58.000+00
+82	140	577	Grinder is noisy	normal	closed	Maya Chen	2025-09-29 23:20:54.000+00	2025-10-01 02:20:54.000+00
+83	247	581	Refund status	high	closed	Maya Chen	2025-10-03 04:19:58.000+00	2025-10-03 23:19:58.000+00
+84	371	590	Grinder is noisy	normal	closed	Jonas Weber	2025-10-05 10:50:33.000+00	2025-10-07 01:50:33.000+00
+85	353	593	Coupon code not working	low	resolved	Luis Ortega	2025-10-03 10:26:01.000+00	2025-10-03 21:26:01.000+00
+86	373	594	Grinder is noisy	normal	closed	Jonas Weber	2025-10-07 22:45:52.000+00	2025-10-08 06:45:52.000+00
+87	283	599	Package arrived damaged	normal	closed	Jonas Weber	2025-10-09 18:51:30.000+00	2025-10-10 01:51:30.000+00
+88	385	618	Package arrived damaged	low	resolved	Priya Nair	2025-10-07 20:57:49.000+00	2025-10-09 03:57:49.000+00
+89	386	619	Where is my order	low	closed	Priya Nair	2025-10-08 15:35:39.000+00	2025-10-10 02:35:39.000+00
+90	148	630	Refund status	normal	closed	Tom Becker	2025-10-13 15:04:52.000+00	2025-10-14 05:04:52.000+00
+91	339	632	Where is my order	high	closed	Maya Chen	2025-10-19 05:45:59.000+00	2025-10-21 11:45:59.000+00
+92	395	633	Question about roast date	high	closed	Priya Nair	2025-10-11 04:38:11.000+00	2025-10-13 21:38:11.000+00
+93	397	640	Refund status	low	closed	Maya Chen	2025-10-21 02:39:08.000+00	2025-10-23 13:39:08.000+00
+94	376	651	Package arrived damaged	urgent	resolved	Luis Ortega	2025-10-15 18:40:25.000+00	2025-10-16 18:40:25.000+00
+95	412	667	Change my subscription	low	closed	Sarah Okafor	2025-10-28 09:42:38.000+00	2025-10-30 02:42:38.000+00
+96	414	669	Coupon code not working	high	closed	Tom Becker	2025-10-30 14:48:38.000+00	2025-10-30 20:48:38.000+00
+97	134	670	Change my subscription	high	closed	Tom Becker	2025-10-25 13:46:02.000+00	2025-10-27 01:46:02.000+00
+98	415	671	Package arrived damaged	urgent	resolved	Jonas Weber	2025-10-25 04:06:06.000+00	2025-10-27 15:06:06.000+00
+99	418	674	Update my shipping address	normal	closed	Tom Becker	2025-10-31 13:35:43.000+00	2025-11-01 19:35:43.000+00
+100	420	676	Package arrived damaged	low	resolved	Luis Ortega	2025-10-22 10:58:41.000+00	2025-10-25 10:58:41.000+00
+101	22	684	Wrong item received	high	closed	Sarah Okafor	2025-10-23 23:10:27.000+00	2025-10-26 10:10:27.000+00
+102	68	694	Package arrived damaged	normal	resolved	Jonas Weber	2025-11-04 01:42:10.000+00	2025-11-06 07:42:10.000+00
+103	344	701	Refund status	normal	pending	Maya Chen	2025-11-05 11:05:13.000+00	\N
+104	60	716	Machine will not heat water	high	closed	Tom Becker	2025-11-04 16:20:32.000+00	2025-11-05 10:20:32.000+00
+105	391	718	Where is my order	low	resolved	Sarah Okafor	2025-10-30 19:10:21.000+00	2025-11-01 03:10:21.000+00
+106	289	725	Where is my order	high	closed	Luis Ortega	2025-10-30 02:38:50.000+00	2025-11-02 01:38:50.000+00
+107	445	732	Change my subscription	high	pending	Jonas Weber	2025-11-09 13:11:53.000+00	\N
+108	57	740	Where is my order	high	closed	Jonas Weber	2025-11-08 16:46:56.000+00	2025-11-09 02:46:56.000+00
+109	453	742	Refund status	normal	pending	Maya Chen	2025-11-12 14:18:16.000+00	\N
+110	458	751	Question about roast date	normal	closed	Priya Nair	2025-11-04 02:43:56.000+00	2025-11-05 20:43:56.000+00
+111	354	795	Update my shipping address	low	closed	Luis Ortega	2025-11-09 23:16:09.000+00	2025-11-12 16:16:09.000+00
+112	485	796	Coupon code not working	high	closed	Priya Nair	2025-11-08 19:25:26.000+00	2025-11-10 12:25:26.000+00
+113	452	818	Machine will not heat water	low	closed	Luis Ortega	2025-11-11 19:31:18.000+00	2025-11-12 09:31:18.000+00
+114	171	829	Coupon code not working	low	closed	Tom Becker	2025-11-13 06:23:53.000+00	2025-11-15 04:23:53.000+00
+115	504	833	Coupon code not working	normal	closed	Tom Becker	2025-11-12 12:32:59.000+00	2025-11-14 23:32:59.000+00
+116	279	840	Where is my order	high	closed	Priya Nair	2025-11-15 04:22:56.000+00	2025-11-18 03:22:56.000+00
+117	509	846	Update my shipping address	normal	resolved	Sarah Okafor	2025-11-21 01:37:02.000+00	2025-11-23 06:37:02.000+00
+118	513	856	Where is my order	low	resolved	Jonas Weber	2025-11-23 04:41:39.000+00	2025-11-24 22:41:39.000+00
+119	515	858	Change my subscription	low	closed	Tom Becker	2025-11-17 12:18:39.000+00	2025-11-18 17:18:39.000+00
+120	91	861	Wrong item received	normal	closed	Sarah Okafor	2025-11-17 05:28:30.000+00	2025-11-19 07:28:30.000+00
+121	518	863	Where is my order	normal	closed	Luis Ortega	2025-11-16 05:06:19.000+00	2025-11-17 20:06:19.000+00
+122	219	887	Where is my order	normal	resolved	Sarah Okafor	2025-11-27 00:00:38.000+00	2025-11-28 13:00:38.000+00
+123	203	890	Change my subscription	high	resolved	Sarah Okafor	2025-11-19 02:47:15.000+00	2025-11-21 10:47:15.000+00
+124	536	897	Machine will not heat water	low	closed	Maya Chen	2025-11-30 06:45:14.000+00	2025-12-01 21:45:14.000+00
+125	294	905	Where is my order	high	closed	Priya Nair	2025-11-30 16:12:22.000+00	2025-12-03 10:12:22.000+00
+126	70	915	Where is my order	low	resolved	Maya Chen	2025-11-21 12:30:07.000+00	2025-11-22 03:30:07.000+00
+127	552	922	Wrong item received	low	resolved	Tom Becker	2025-12-02 23:31:17.000+00	2025-12-03 19:31:17.000+00
+128	352	927	Package arrived damaged	normal	closed	Tom Becker	2025-11-24 19:07:17.000+00	2025-11-27 05:07:17.000+00
+129	558	933	Grinder is noisy	high	resolved	Jonas Weber	2025-11-24 03:57:41.000+00	2025-11-25 10:57:41.000+00
+130	239	938	Package arrived damaged	low	resolved	Tom Becker	2025-11-27 12:38:52.000+00	2025-11-28 10:38:52.000+00
+131	561	942	Refund status	low	closed	Jonas Weber	2025-12-02 15:25:49.000+00	2025-12-03 23:25:49.000+00
+132	71	945	Grinder is noisy	normal	resolved	Sarah Okafor	2025-12-02 13:58:23.000+00	2025-12-04 20:58:23.000+00
+133	566	953	Coupon code not working	low	resolved	Jonas Weber	2025-12-02 03:30:32.000+00	2025-12-03 21:30:32.000+00
+134	364	954	Refund status	normal	resolved	Jonas Weber	2025-12-01 10:01:42.000+00	2025-12-03 15:01:42.000+00
+135	568	956	Where is my order	high	resolved	Maya Chen	2025-12-03 13:21:36.000+00	2025-12-04 06:21:36.000+00
+136	573	963	Where is my order	normal	closed	Sarah Okafor	2025-11-26 21:01:25.000+00	2025-11-28 08:01:25.000+00
+137	297	968	Machine will not heat water	high	resolved	Priya Nair	2025-11-29 00:00:38.000+00	2025-12-01 18:00:38.000+00
+138	581	982	Where is my order	normal	closed	Jonas Weber	2025-12-07 15:12:33.000+00	2025-12-08 21:12:33.000+00
+139	585	993	Where is my order	low	closed	Luis Ortega	2025-12-02 01:06:25.000+00	2025-12-02 16:06:25.000+00
+140	225	994	Where is my order	low	closed	Jonas Weber	2025-12-09 02:37:07.000+00	2025-12-09 11:37:07.000+00
+141	586	996	Where is my order	urgent	pending	Jonas Weber	2025-12-09 14:11:48.000+00	\N
+142	556	1005	Where is my order	high	pending	Sarah Okafor	2025-12-08 02:52:15.000+00	\N
+143	603	1022	Where is my order	normal	resolved	Priya Nair	2025-12-04 02:48:01.000+00	2025-12-05 11:48:01.000+00
+144	605	1024	Package arrived damaged	high	resolved	Maya Chen	2025-12-06 23:57:37.000+00	2025-12-07 02:57:37.000+00
+145	608	1028	Refund status	normal	resolved	Jonas Weber	2025-12-04 13:55:37.000+00	2025-12-06 07:55:37.000+00
+146	609	1029	Update my shipping address	high	closed	Sarah Okafor	2025-12-05 21:05:26.000+00	2025-12-08 17:05:26.000+00
+147	620	1048	Coupon code not working	normal	resolved	Priya Nair	2025-11-30 19:05:14.000+00	2025-12-01 21:05:14.000+00
+148	621	1049	Where is my order	normal	closed	Priya Nair	2025-12-12 03:51:14.000+00	2025-12-14 22:51:14.000+00
+149	624	1053	Where is my order	high	open	Sarah Okafor	2025-12-02 22:24:30.000+00	\N
+150	628	1058	Where is my order	low	closed	Sarah Okafor	2025-12-07 09:12:13.000+00	2025-12-08 06:12:13.000+00
+151	629	1059	Machine will not heat water	low	closed	Priya Nair	2025-12-05 04:20:30.000+00	2025-12-06 00:20:30.000+00
+152	597	1062	Coupon code not working	low	closed	Jonas Weber	2025-12-10 01:42:38.000+00	2025-12-12 16:42:38.000+00
+153	146	1068	Change my subscription	low	closed	Jonas Weber	2025-12-13 00:26:25.000+00	2025-12-13 04:26:25.000+00
+154	636	1072	Machine will not heat water	low	closed	Sarah Okafor	2025-12-12 19:44:21.000+00	2025-12-15 00:44:21.000+00
+155	640	1078	Package arrived damaged	normal	closed	Luis Ortega	2025-12-08 19:48:52.000+00	2025-12-09 11:48:52.000+00
+156	500	1080	Coupon code not working	normal	closed	Priya Nair	2025-12-03 08:13:04.000+00	2025-12-05 02:13:04.000+00
+157	653	1095	Where is my order	high	open	Maya Chen	2025-12-05 18:15:37.000+00	\N
+158	153	1127	Refund status	normal	closed	Tom Becker	2025-12-16 05:07:14.000+00	2025-12-17 04:07:14.000+00
+159	570	1133	Grinder is noisy	normal	pending	Sarah Okafor	2025-12-14 20:29:23.000+00	\N
+160	681	1135	Coupon code not working	high	resolved	Maya Chen	2025-12-16 23:14:11.000+00	2025-12-18 20:14:11.000+00
+161	376	1149	Package arrived damaged	high	resolved	Sarah Okafor	2025-12-15 03:38:34.000+00	2025-12-17 06:38:34.000+00
+162	164	1163	Change my subscription	low	closed	Sarah Okafor	2025-12-23 22:45:07.000+00	2025-12-25 20:45:07.000+00
+163	510	1167	Where is my order	high	closed	Sarah Okafor	2025-12-25 22:54:24.000+00	2025-12-27 23:54:24.000+00
+164	704	1178	Refund status	normal	resolved	Jonas Weber	2025-12-20 05:37:14.000+00	2025-12-22 15:37:14.000+00
+165	706	1183	Refund status	normal	resolved	Jonas Weber	2025-12-17 02:55:53.000+00	2025-12-17 07:55:53.000+00
+166	712	1193	Update my shipping address	normal	closed	Jonas Weber	2025-12-19 09:15:49.000+00	2025-12-22 00:15:49.000+00
+167	713	1195	Where is my order	high	resolved	Sarah Okafor	2025-12-18 22:40:19.000+00	2025-12-19 12:40:19.000+00
+168	715	1197	Change my subscription	normal	closed	Priya Nair	2025-12-21 23:56:59.000+00	2025-12-22 17:56:59.000+00
+169	717	1200	Refund status	normal	closed	Sarah Okafor	2025-12-29 10:35:47.000+00	2025-12-31 02:35:47.000+00
+170	718	1201	Wrong item received	low	closed	Maya Chen	2025-12-25 01:51:40.000+00	2025-12-27 10:51:40.000+00
+171	721	1207	Coupon code not working	normal	resolved	Luis Ortega	2025-12-24 23:01:04.000+00	2025-12-26 13:01:04.000+00
+172	722	1209	Update my shipping address	low	closed	Jonas Weber	2026-01-01 22:16:21.000+00	2026-01-04 00:16:21.000+00
+173	723	1211	Machine will not heat water	normal	closed	Tom Becker	2025-12-28 20:36:25.000+00	2025-12-29 12:36:25.000+00
+174	725	1213	Where is my order	normal	closed	Sarah Okafor	2025-12-29 16:29:45.000+00	2026-01-01 06:29:45.000+00
+175	732	1226	Refund status	normal	closed	Tom Becker	2025-12-30 21:36:58.000+00	2026-01-01 21:36:58.000+00
+176	733	1228	Package arrived damaged	normal	resolved	Jonas Weber	2025-12-26 00:37:46.000+00	2025-12-27 15:37:46.000+00
+177	154	1231	Update my shipping address	high	closed	Maya Chen	2025-12-26 08:51:20.000+00	2025-12-28 10:51:20.000+00
+178	584	1235	Question about roast date	low	closed	Jonas Weber	2025-12-27 17:07:17.000+00	2025-12-30 17:07:17.000+00
+179	746	1254	Where is my order	low	resolved	Tom Becker	2025-12-29 17:02:10.000+00	2025-12-30 00:02:10.000+00
+180	749	1259	Where is my order	normal	resolved	Maya Chen	2026-01-02 15:42:28.000+00	2026-01-03 16:42:28.000+00
+181	429	1268	Refund status	high	resolved	Sarah Okafor	2026-01-10 22:12:45.000+00	2026-01-11 09:12:45.000+00
+182	760	1275	Refund status	urgent	resolved	Sarah Okafor	2026-01-12 10:19:18.000+00	2026-01-13 03:19:18.000+00
+183	761	1279	Where is my order	normal	closed	Priya Nair	2026-01-04 02:45:49.000+00	2026-01-06 06:45:49.000+00
+184	762	1280	Wrong item received	low	closed	Tom Becker	2026-01-11 21:55:50.000+00	2026-01-13 02:55:50.000+00
+185	205	1293	Package arrived damaged	low	closed	Priya Nair	2026-01-05 05:07:28.000+00	2026-01-07 16:07:28.000+00
+186	772	1294	Where is my order	low	closed	Maya Chen	2026-01-14 05:13:59.000+00	2026-01-16 22:13:59.000+00
+187	774	1296	Change my subscription	low	resolved	Sarah Okafor	2026-01-11 10:03:42.000+00	2026-01-12 12:03:42.000+00
+188	369	1302	Where is my order	high	closed	Tom Becker	2026-01-14 09:17:42.000+00	2026-01-17 08:17:42.000+00
+189	778	1307	Where is my order	low	resolved	Luis Ortega	2026-01-04 21:08:43.000+00	2026-01-05 17:08:43.000+00
+190	780	1311	Package arrived damaged	normal	closed	Priya Nair	2026-01-15 04:46:57.000+00	2026-01-15 10:46:57.000+00
+191	529	1320	Where is my order	low	resolved	Sarah Okafor	2026-01-11 15:47:45.000+00	2026-01-14 06:47:45.000+00
+192	478	1325	Where is my order	normal	closed	Priya Nair	2026-01-11 09:08:08.000+00	2026-01-12 02:08:08.000+00
+193	790	1338	Package arrived damaged	normal	closed	Luis Ortega	2026-01-16 09:23:59.000+00	2026-01-17 20:23:59.000+00
+194	75	1345	Refund status	urgent	closed	Priya Nair	2026-01-18 16:31:33.000+00	2026-01-21 09:31:33.000+00
+195	795	1350	Refund status	normal	closed	Jonas Weber	2026-01-14 23:55:45.000+00	2026-01-16 08:55:45.000+00
+196	796	1351	Refund status	normal	closed	Sarah Okafor	2026-01-24 21:13:31.000+00	2026-01-25 17:13:31.000+00
+197	798	1353	Where is my order	urgent	closed	Maya Chen	2026-01-17 12:00:18.000+00	2026-01-19 23:00:18.000+00
+198	802	1364	Where is my order	high	resolved	Priya Nair	2026-01-21 00:59:44.000+00	2026-01-21 08:59:44.000+00
+199	372	1367	Change my subscription	normal	closed	Tom Becker	2026-01-26 09:16:26.000+00	2026-01-28 13:16:26.000+00
+200	339	1373	Where is my order	normal	closed	Jonas Weber	2026-01-23 18:36:44.000+00	2026-01-24 22:36:44.000+00
+201	812	1380	Grinder is noisy	low	resolved	Luis Ortega	2026-01-23 02:08:46.000+00	2026-01-25 12:08:46.000+00
+202	432	1381	Change my subscription	normal	closed	Maya Chen	2026-01-26 14:06:44.000+00	2026-01-26 17:06:44.000+00
+203	815	1386	Where is my order	normal	pending	Luis Ortega	2026-01-29 08:18:56.000+00	\N
+204	816	1387	Where is my order	low	resolved	Tom Becker	2026-02-02 01:43:53.000+00	2026-02-03 02:43:53.000+00
+205	827	1409	Where is my order	normal	resolved	Jonas Weber	2026-02-05 00:09:02.000+00	2026-02-05 03:09:02.000+00
+206	830	1416	Where is my order	low	closed	Priya Nair	2026-02-02 23:30:40.000+00	2026-02-05 00:30:40.000+00
+207	416	1417	Change my subscription	normal	resolved	Sarah Okafor	2026-02-06 07:52:58.000+00	2026-02-09 05:52:58.000+00
+208	251	1427	Package arrived damaged	normal	resolved	Jonas Weber	2026-02-09 14:03:57.000+00	2026-02-10 01:03:57.000+00
+209	842	1438	Question about roast date	normal	closed	Maya Chen	2026-02-11 05:09:55.000+00	2026-02-12 13:09:55.000+00
+210	284	1440	Change my subscription	normal	closed	Maya Chen	2026-02-06 14:47:50.000+00	2026-02-09 10:47:50.000+00
+211	847	1445	Update my shipping address	high	closed	Luis Ortega	2026-02-13 15:42:08.000+00	2026-02-15 11:42:08.000+00
+212	843	1448	Coupon code not working	normal	closed	Tom Becker	2026-02-11 13:49:01.000+00	2026-02-11 17:49:01.000+00
+213	856	1469	Package arrived damaged	urgent	closed	Jonas Weber	2026-02-11 00:41:16.000+00	2026-02-13 10:41:16.000+00
+214	452	1471	Machine will not heat water	normal	resolved	Maya Chen	2026-02-13 04:28:59.000+00	2026-02-13 17:28:59.000+00
+215	863	1480	Wrong item received	normal	closed	Jonas Weber	2026-02-13 23:01:19.000+00	2026-02-14 04:01:19.000+00
+216	872	1505	Grinder is noisy	normal	resolved	Priya Nair	2026-02-24 01:20:36.000+00	2026-02-26 22:20:36.000+00
+217	430	1507	Update my shipping address	high	closed	Jonas Weber	2026-02-24 21:12:29.000+00	2026-02-26 06:12:29.000+00
+218	877	1512	Change my subscription	high	resolved	Luis Ortega	2026-02-19 16:29:54.000+00	2026-02-20 02:29:54.000+00
+219	878	1513	Package arrived damaged	normal	closed	Maya Chen	2026-02-21 18:45:59.000+00	2026-02-22 08:45:59.000+00
+220	652	1520	Where is my order	urgent	resolved	Maya Chen	2026-02-27 10:39:45.000+00	2026-03-01 14:39:45.000+00
+221	728	1523	Wrong item received	low	closed	Priya Nair	2026-03-01 21:30:06.000+00	2026-03-02 19:30:06.000+00
+222	307	1528	Where is my order	low	closed	Tom Becker	2026-02-26 03:01:49.000+00	2026-02-27 02:01:49.000+00
+223	887	1533	Where is my order	normal	resolved	Sarah Okafor	2026-03-01 14:16:39.000+00	2026-03-03 14:16:39.000+00
+224	733	1537	Machine will not heat water	low	closed	Luis Ortega	2026-03-04 20:12:36.000+00	2026-03-06 10:12:36.000+00
+225	623	1558	Change my subscription	normal	closed	Tom Becker	2026-03-10 03:47:34.000+00	2026-03-12 16:47:34.000+00
+226	137	1564	Package arrived damaged	low	closed	Jonas Weber	2026-03-05 22:10:01.000+00	2026-03-06 12:10:01.000+00
+227	137	1566	Change my subscription	high	closed	Sarah Okafor	2026-03-10 20:28:53.000+00	2026-03-13 12:28:53.000+00
+228	904	1572	Where is my order	low	resolved	Sarah Okafor	2026-03-11 20:40:54.000+00	2026-03-12 04:40:54.000+00
+229	466	1575	Coupon code not working	normal	pending	Jonas Weber	2026-03-03 00:55:24.000+00	\N
+230	502	1579	Package arrived damaged	high	resolved	Tom Becker	2026-03-05 03:14:32.000+00	2026-03-07 22:14:32.000+00
+231	916	1592	Where is my order	low	resolved	Jonas Weber	2026-03-09 13:57:30.000+00	2026-03-09 16:57:30.000+00
+232	638	1604	Coupon code not working	normal	pending	Jonas Weber	2026-03-14 23:01:00.000+00	\N
+233	356	1605	Refund status	low	closed	Tom Becker	2026-03-18 01:49:20.000+00	2026-03-18 18:49:20.000+00
+234	921	1606	Where is my order	normal	resolved	Luis Ortega	2026-03-10 00:44:42.000+00	2026-03-12 01:44:42.000+00
+235	928	1617	Wrong item received	high	closed	Luis Ortega	2026-03-20 10:47:31.000+00	2026-03-20 15:47:31.000+00
+236	145	1621	Where is my order	low	closed	Sarah Okafor	2026-03-18 08:55:31.000+00	2026-03-18 17:55:31.000+00
+237	76	1624	Refund status	normal	closed	Sarah Okafor	2026-03-22 14:38:50.000+00	2026-03-24 19:38:50.000+00
+238	836	1626	Machine will not heat water	high	closed	Priya Nair	2026-03-11 16:01:43.000+00	2026-03-14 07:01:43.000+00
+239	932	1627	Where is my order	urgent	resolved	Priya Nair	2026-03-22 02:42:34.000+00	2026-03-24 14:42:34.000+00
+240	936	1632	Change my subscription	high	resolved	Priya Nair	2026-03-23 06:16:49.000+00	2026-03-24 17:16:49.000+00
+241	939	1636	Update my shipping address	normal	closed	Tom Becker	2026-03-22 19:51:49.000+00	2026-03-24 15:51:49.000+00
+242	947	1651	Update my shipping address	normal	closed	Maya Chen	2026-03-19 09:34:01.000+00	2026-03-20 10:34:01.000+00
+243	950	1655	Wrong item received	low	resolved	Luis Ortega	2026-03-24 10:49:52.000+00	2026-03-26 17:49:52.000+00
+244	952	1659	Where is my order	high	closed	Priya Nair	2026-03-28 07:17:52.000+00	2026-03-29 17:17:52.000+00
+245	657	1660	Machine will not heat water	normal	closed	Priya Nair	2026-03-22 05:25:15.000+00	2026-03-22 11:25:15.000+00
+246	973	1696	Package arrived damaged	urgent	closed	Luis Ortega	2026-04-01 22:11:52.000+00	2026-04-03 18:11:52.000+00
+247	209	1704	Where is my order	normal	resolved	Luis Ortega	2026-03-31 23:52:27.000+00	2026-04-01 18:52:27.000+00
+248	881	1706	Where is my order	low	closed	Maya Chen	2026-04-01 00:50:18.000+00	2026-04-03 16:50:18.000+00
+249	941	1714	Grinder is noisy	high	resolved	Luis Ortega	2026-03-29 06:24:17.000+00	2026-03-30 01:24:17.000+00
+250	994	1734	Where is my order	normal	closed	Sarah Okafor	2026-04-08 20:43:59.000+00	2026-04-10 14:43:59.000+00
+251	687	1736	Package arrived damaged	low	resolved	Priya Nair	2026-04-13 01:06:37.000+00	2026-04-13 08:06:37.000+00
+252	996	1737	Package arrived damaged	high	resolved	Priya Nair	2026-04-10 20:39:26.000+00	2026-04-13 20:39:26.000+00
+253	953	1739	Where is my order	high	resolved	Sarah Okafor	2026-04-05 05:53:50.000+00	2026-04-06 20:53:50.000+00
+254	999	1742	Where is my order	normal	closed	Maya Chen	2026-04-14 12:26:29.000+00	2026-04-17 04:26:29.000+00
+255	1005	1761	Change my subscription	high	closed	Jonas Weber	2026-04-13 20:51:00.000+00	2026-04-14 17:51:00.000+00
+256	641	1762	Where is my order	high	resolved	Priya Nair	2026-04-18 10:36:54.000+00	2026-04-18 22:36:54.000+00
+257	235	1772	Coupon code not working	normal	closed	Tom Becker	2026-04-15 23:20:05.000+00	2026-04-17 15:20:05.000+00
+258	1011	1774	Where is my order	normal	closed	Luis Ortega	2026-04-10 18:54:33.000+00	2026-04-13 06:54:33.000+00
+259	413	1777	Machine will not heat water	low	closed	Sarah Okafor	2026-04-16 10:15:46.000+00	2026-04-17 18:15:46.000+00
+260	563	1786	Coupon code not working	low	resolved	Luis Ortega	2026-04-21 07:18:46.000+00	2026-04-23 00:18:46.000+00
+261	1023	1796	Package arrived damaged	normal	open	Sarah Okafor	2026-04-16 12:33:30.000+00	\N
+262	181	1805	Change my subscription	high	closed	Jonas Weber	2026-04-21 02:02:32.000+00	2026-04-21 21:02:32.000+00
+263	812	1816	Coupon code not working	high	resolved	Tom Becker	2026-04-25 04:18:14.000+00	2026-04-27 17:18:14.000+00
+264	471	1818	Where is my order	high	closed	Jonas Weber	2026-04-25 09:58:25.000+00	2026-04-26 16:58:25.000+00
+265	1037	1823	Question about roast date	normal	pending	Jonas Weber	2026-04-20 16:07:58.000+00	\N
+266	1039	1826	Coupon code not working	high	closed	Sarah Okafor	2026-04-20 04:12:32.000+00	2026-04-22 19:12:32.000+00
+267	987	1830	Where is my order	high	closed	Luis Ortega	2026-04-20 08:17:56.000+00	2026-04-21 19:17:56.000+00
+268	1046	1838	Where is my order	high	closed	Maya Chen	2026-04-23 01:35:51.000+00	2026-04-24 23:35:51.000+00
+269	1047	1839	Refund status	low	closed	Jonas Weber	2026-04-24 05:02:07.000+00	2026-04-25 12:02:07.000+00
+270	804	1862	Question about roast date	low	closed	Luis Ortega	2026-04-28 12:01:57.000+00	2026-04-29 04:01:57.000+00
+271	1063	1866	Coupon code not working	low	closed	Maya Chen	2026-04-28 19:29:05.000+00	2026-04-29 03:29:05.000+00
+272	1066	1877	Where is my order	low	closed	Priya Nair	2026-05-02 14:56:44.000+00	2026-05-05 03:56:44.000+00
+273	1070	1882	Refund status	low	resolved	Tom Becker	2026-05-06 03:38:22.000+00	2026-05-08 08:38:22.000+00
+274	1072	1886	Update my shipping address	urgent	resolved	Maya Chen	2026-05-04 10:42:43.000+00	2026-05-05 01:42:43.000+00
+275	1081	1900	Machine will not heat water	low	closed	Priya Nair	2026-05-06 14:02:07.000+00	2026-05-08 00:02:07.000+00
+276	1088	1911	Update my shipping address	normal	closed	Maya Chen	2026-05-09 02:29:04.000+00	2026-05-12 00:29:04.000+00
+277	1096	1925	Change my subscription	normal	closed	Luis Ortega	2026-05-12 16:38:19.000+00	2026-05-14 04:38:19.000+00
+278	1100	1933	Change my subscription	normal	closed	Tom Becker	2026-05-20 05:58:56.000+00	2026-05-22 10:58:56.000+00
+279	1104	1940	Coupon code not working	normal	closed	Tom Becker	2026-05-14 23:25:15.000+00	2026-05-17 11:25:15.000+00
+280	806	1941	Question about roast date	high	open	Maya Chen	2026-05-14 19:41:33.000+00	\N
+281	1108	1954	Update my shipping address	normal	closed	Tom Becker	2026-05-20 10:06:10.000+00	2026-05-23 07:06:10.000+00
+282	1115	1963	Package arrived damaged	high	resolved	Priya Nair	2026-05-13 19:14:33.000+00	2026-05-15 08:14:33.000+00
+283	1118	1970	Coupon code not working	normal	closed	Tom Becker	2026-05-24 20:42:19.000+00	2026-05-27 02:42:19.000+00
+284	1036	1974	Refund status	normal	resolved	Jonas Weber	2026-05-24 08:38:42.000+00	2026-05-26 09:38:42.000+00
+285	1121	1976	Where is my order	urgent	closed	Jonas Weber	2026-05-15 17:36:23.000+00	2026-05-18 11:36:23.000+00
+286	183	1982	Change my subscription	normal	resolved	Priya Nair	2026-05-17 18:13:01.000+00	2026-05-19 20:13:01.000+00
+287	1126	1985	Where is my order	high	resolved	Priya Nair	2026-05-18 19:31:32.000+00	2026-05-19 03:31:32.000+00
+288	1131	1994	Where is my order	normal	closed	Tom Becker	2026-05-25 16:17:13.000+00	2026-05-26 15:17:13.000+00
+289	1138	2010	Grinder is noisy	high	resolved	Maya Chen	2026-05-22 15:37:30.000+00	2026-05-23 10:37:30.000+00
+290	1143	2021	Where is my order	low	closed	Luis Ortega	2026-05-31 21:04:58.000+00	2026-06-01 15:04:58.000+00
+291	50	2024	Package arrived damaged	high	closed	Tom Becker	2026-05-27 06:11:10.000+00	2026-05-28 04:11:10.000+00
+292	257	2056	Update my shipping address	low	closed	Sarah Okafor	2026-06-08 16:05:31.000+00	2026-06-10 19:05:31.000+00
+293	140	2067	Refund status	normal	closed	Sarah Okafor	2026-06-03 13:47:31.000+00	2026-06-06 03:47:31.000+00
+294	976	2069	Package arrived damaged	normal	closed	Priya Nair	2026-06-07 23:02:15.000+00	2026-06-09 11:02:15.000+00
+295	675	2078	Machine will not heat water	low	closed	Luis Ortega	2026-06-09 00:03:44.000+00	2026-06-10 09:03:44.000+00
+296	1185	2091	Question about roast date	low	resolved	Luis Ortega	2026-06-10 01:18:44.000+00	2026-06-12 00:18:44.000+00
+297	1189	2096	Where is my order	low	resolved	Sarah Okafor	2026-06-08 05:26:40.000+00	2026-06-08 12:26:40.000+00
+298	1191	2098	Refund status	normal	resolved	Maya Chen	2026-06-17 01:33:20.000+00	2026-06-17 08:33:20.000+00
+299	445	2106	Wrong item received	normal	resolved	Maya Chen	2026-06-09 06:31:06.000+00	2026-06-09 23:31:06.000+00
+300	808	2108	Wrong item received	urgent	closed	Sarah Okafor	2026-06-15 14:22:24.000+00	2026-06-18 04:22:24.000+00
+301	1201	2115	Where is my order	high	resolved	Sarah Okafor	2026-06-20 07:35:06.000+00	2026-06-22 13:35:06.000+00
+302	224	2116	Coupon code not working	normal	resolved	Priya Nair	2026-06-16 10:22:37.000+00	2026-06-17 01:22:37.000+00
+303	308	2126	Where is my order	normal	closed	Maya Chen	2026-06-10 16:28:53.000+00	2026-06-12 12:28:53.000+00
+304	1205	2127	Where is my order	normal	closed	Maya Chen	2026-06-17 09:53:02.000+00	2026-06-19 14:53:02.000+00
+305	481	2133	Where is my order	urgent	closed	Luis Ortega	2026-06-19 11:06:29.000+00	2026-06-21 14:06:29.000+00
+306	254	2136	Change my subscription	high	closed	Maya Chen	2026-06-22 20:44:40.000+00	2026-06-23 18:44:40.000+00
+307	1215	2140	Where is my order	low	closed	Sarah Okafor	2026-06-20 05:56:43.000+00	2026-06-22 11:56:43.000+00
+308	978	2151	Refund status	normal	open	Sarah Okafor	2026-06-21 21:40:27.000+00	\N
+309	1224	2154	Refund status	high	resolved	Sarah Okafor	2026-06-18 23:37:21.000+00	2026-06-20 21:37:21.000+00
+310	708	2156	Refund status	normal	pending	Luis Ortega	2026-06-20 16:23:15.000+00	\N
+311	914	2159	Coupon code not working	high	closed	Tom Becker	2026-06-17 19:33:11.000+00	2026-06-18 03:33:11.000+00
+312	1232	2172	Coupon code not working	low	closed	Sarah Okafor	2026-06-28 03:33:18.000+00	2026-06-28 14:33:18.000+00
+313	1239	2181	Change my subscription	normal	closed	Sarah Okafor	2026-06-22 12:34:08.000+00	2026-06-23 18:34:08.000+00
+314	1243	2185	Coupon code not working	normal	closed	Jonas Weber	2026-06-30 18:09:16.000+00	2026-07-02 04:09:16.000+00
+315	567	2190	Change my subscription	normal	closed	Luis Ortega	2026-06-25 17:21:19.000+00	2026-06-28 00:21:19.000+00
+316	613	2196	Update my shipping address	normal	closed	Luis Ortega	2026-06-24 00:58:17.000+00	2026-06-24 22:58:17.000+00
+317	1258	2213	Where is my order	high	closed	Tom Becker	2026-06-27 08:29:42.000+00	2026-06-28 11:29:42.000+00
+318	1263	2219	Package arrived damaged	normal	resolved	Jonas Weber	2026-07-02 22:57:08.000+00	2026-07-04 01:57:08.000+00
+319	1269	2227	Where is my order	normal	resolved	Jonas Weber	2026-06-27 19:12:31.000+00	2026-06-28 06:12:31.000+00
+320	1273	2241	Update my shipping address	normal	closed	Luis Ortega	2026-07-04 02:13:22.000+00	2026-07-07 00:13:22.000+00
+321	1277	2247	Package arrived damaged	low	closed	Tom Becker	2026-07-06 00:08:50.000+00	2026-07-08 09:08:50.000+00
+322	883	2254	Change my subscription	normal	closed	Maya Chen	2026-07-02 18:19:23.000+00	2026-07-04 16:19:23.000+00
+323	1278	2261	Wrong item received	high	closed	Luis Ortega	2026-07-12 21:49:03.000+00	2026-07-13 12:49:03.000+00
+324	1021	2264	Machine will not heat water	low	closed	Priya Nair	2026-07-11 23:19:46.000+00	2026-07-13 12:19:46.000+00
+325	1291	2276	Where is my order	normal	closed	Sarah Okafor	2026-07-05 00:51:13.000+00	2026-07-07 21:51:13.000+00
+326	1297	2286	Machine will not heat water	low	closed	Jonas Weber	2026-07-15 13:35:30.000+00	2026-07-17 14:35:30.000+00
+327	1301	2296	Where is my order	normal	resolved	Maya Chen	2026-07-14 18:32:17.000+00	2026-07-17 01:32:17.000+00
+328	983	2299	Package arrived damaged	normal	resolved	Luis Ortega	2026-07-11 18:00:48.000+00	2026-07-13 04:00:48.000+00
+329	1029	2301	Where is my order	normal	closed	Jonas Weber	2026-07-16 06:37:44.000+00	2026-07-18 02:37:44.000+00
+330	1303	2304	Update my shipping address	urgent	closed	Luis Ortega	2026-07-18 07:07:08.000+00	2026-07-19 08:07:08.000+00
+331	602	2311	Grinder is noisy	low	closed	Jonas Weber	2026-07-18 12:48:18.000+00	2026-07-20 20:48:18.000+00
+332	1310	2313	Machine will not heat water	low	closed	Jonas Weber	2026-07-11 13:52:29.000+00	2026-07-13 06:52:29.000+00
+333	787	2314	Where is my order	low	closed	Sarah Okafor	2026-07-18 14:30:03.000+00	2026-07-21 10:30:03.000+00
+334	1311	2316	Package arrived damaged	normal	closed	Maya Chen	2026-07-21 00:29:25.000+00	2026-07-22 23:29:25.000+00
+335	1313	2318	Grinder is noisy	low	resolved	Tom Becker	2026-07-17 00:02:33.000+00	2026-07-19 02:02:33.000+00
+336	1314	2319	Change my subscription	normal	resolved	Priya Nair	2026-07-18 06:26:02.000+00	2026-07-18 18:26:02.000+00
+337	1316	2323	Coupon code not working	urgent	closed	Maya Chen	2026-07-24 22:11:02.000+00	2026-07-27 10:11:02.000+00
+338	352	2331	Update my shipping address	low	closed	Maya Chen	2026-07-21 21:50:45.000+00	2026-07-22 16:50:45.000+00
+339	1073	2338	Change my subscription	normal	resolved	Jonas Weber	2026-07-18 10:56:09.000+00	2026-07-19 07:56:09.000+00
+340	1323	2343	Coupon code not working	high	resolved	Tom Becker	2026-07-21 17:33:07.000+00	2026-07-24 16:33:07.000+00
+341	1333	2372	Refund status	low	pending	Maya Chen	2026-07-22 20:43:33.000+00	\N
+342	1335	2377	Where is my order	normal	resolved	Jonas Weber	2026-07-31 00:35:39.000+00	2026-07-31 23:35:39.000+00
+343	1337	2380	Where is my order	high	closed	Luis Ortega	2026-07-25 00:29:54.000+00	2026-07-27 11:29:54.000+00
+344	1342	2385	Machine will not heat water	low	resolved	Maya Chen	2026-07-27 05:30:51.000+00	2026-07-29 19:30:51.000+00
+345	480	2390	Wrong item received	urgent	closed	Priya Nair	2026-08-04 02:28:12.000+00	2026-08-04 21:28:12.000+00
+346	887	2391	Where is my order	normal	closed	Sarah Okafor	2026-08-05 13:39:21.000+00	2026-08-06 04:39:21.000+00
+347	109	2392	Where is my order	normal	resolved	Tom Becker	2026-08-01 20:12:06.000+00	2026-08-04 07:12:06.000+00
+348	1352	2408	Grinder is noisy	low	pending	Maya Chen	2026-08-04 21:27:46.000+00	\N
+349	1355	2418	Wrong item received	low	resolved	Sarah Okafor	2026-08-03 08:02:23.000+00	2026-08-05 11:02:23.000+00
+350	292	2423	Coupon code not working	low	closed	Jonas Weber	2026-08-07 05:21:38.000+00	2026-08-10 01:21:38.000+00
+351	535	2434	Where is my order	normal	pending	Maya Chen	2026-08-08 05:45:57.000+00	\N
+352	1372	2446	Question about roast date	high	closed	Maya Chen	2026-08-14 04:15:51.000+00	2026-08-14 23:15:51.000+00
+353	1376	2450	Change my subscription	normal	resolved	Jonas Weber	2026-08-04 05:01:42.000+00	2026-08-04 11:01:42.000+00
+354	1378	2456	Refund status	low	closed	Luis Ortega	2026-08-11 22:24:57.000+00	2026-08-13 17:24:57.000+00
+355	1382	2462	Question about roast date	high	resolved	Jonas Weber	2026-08-05 14:53:26.000+00	2026-08-06 16:53:26.000+00
+356	486	2473	Refund status	high	closed	Priya Nair	2026-08-09 13:28:58.000+00	2026-08-10 02:28:58.000+00
+357	1391	2476	Wrong item received	high	pending	Priya Nair	2026-08-08 01:33:05.000+00	\N
+358	838	2505	Machine will not heat water	normal	resolved	Priya Nair	2026-08-16 18:40:20.000+00	2026-08-19 15:40:20.000+00
+359	1411	2512	Machine will not heat water	normal	pending	Sarah Okafor	2026-08-18 08:05:32.000+00	\N
+360	1424	2529	Machine will not heat water	low	closed	Priya Nair	2026-08-26 06:51:06.000+00	2026-08-27 15:51:06.000+00
+361	1426	2532	Where is my order	normal	closed	Tom Becker	2026-08-21 00:11:07.000+00	2026-08-22 12:11:07.000+00
+362	500	2533	Package arrived damaged	high	closed	Tom Becker	2026-08-21 08:42:12.000+00	2026-08-22 07:42:12.000+00
+363	532	2542	Where is my order	high	closed	Luis Ortega	2026-08-29 16:09:32.000+00	2026-08-30 19:09:32.000+00
+364	1437	2555	Change my subscription	high	resolved	Jonas Weber	2026-08-30 10:52:37.000+00	2026-08-31 14:52:37.000+00
+365	1440	2558	Change my subscription	normal	closed	Priya Nair	2026-08-30 04:53:11.000+00	2026-09-01 22:53:11.000+00
+366	1443	2564	Coupon code not working	high	resolved	Tom Becker	2026-09-02 05:33:40.000+00	2026-09-04 01:33:40.000+00
+367	1444	2566	Grinder is noisy	low	closed	Tom Becker	2026-09-01 11:28:42.000+00	2026-09-03 19:28:42.000+00
+368	1042	2569	Package arrived damaged	high	closed	Maya Chen	2026-08-30 16:17:19.000+00	2026-09-02 01:17:19.000+00
+369	669	2575	Update my shipping address	normal	resolved	Maya Chen	2026-08-31 18:49:17.000+00	2026-09-01 14:49:17.000+00
+370	1459	2596	Where is my order	high	pending	Sarah Okafor	2026-09-08 00:10:56.000+00	\N
+371	1251	2613	Grinder is noisy	high	resolved	Priya Nair	2026-09-11 16:39:56.000+00	2026-09-13 20:39:56.000+00
+372	1474	2623	Wrong item received	high	closed	Sarah Okafor	2026-09-07 00:36:33.000+00	2026-09-09 21:36:33.000+00
+373	1478	2629	Grinder is noisy	normal	open	Priya Nair	2026-09-09 03:15:58.000+00	\N
+374	1479	2632	Change my subscription	normal	closed	Priya Nair	2026-09-04 00:47:45.000+00	2026-09-04 09:47:45.000+00
+375	1482	2639	Where is my order	low	closed	Sarah Okafor	2026-09-15 12:37:31.000+00	2026-09-18 05:37:31.000+00
+376	1483	2640	Package arrived damaged	normal	closed	Luis Ortega	2026-09-16 10:42:22.000+00	2026-09-17 05:42:22.000+00
+377	1208	2655	Where is my order	high	closed	Maya Chen	2026-09-09 02:05:22.000+00	2026-09-11 05:05:22.000+00
+378	223	2669	Package arrived damaged	low	closed	Sarah Okafor	2026-09-13 11:17:07.000+00	2026-09-14 19:17:07.000+00
+379	1418	2673	Change my subscription	normal	closed	Priya Nair	2026-09-17 00:20:38.000+00	2026-09-19 23:20:38.000+00
+380	1355	2675	Wrong item received	normal	resolved	Priya Nair	2026-09-18 19:38:47.000+00	2026-09-21 04:38:47.000+00
+381	1514	2694	Change my subscription	low	closed	Priya Nair	2026-09-22 22:43:31.000+00	2026-09-23 12:43:31.000+00
+382	820	2707	Package arrived damaged	high	resolved	Luis Ortega	2026-09-21 17:44:51.000+00	2026-09-23 22:44:51.000+00
+383	1521	2708	Where is my order	urgent	closed	Priya Nair	2026-09-23 21:49:03.000+00	2026-09-26 15:49:03.000+00
+384	1524	2715	Machine will not heat water	high	open	Priya Nair	2026-09-21 18:07:59.000+00	\N
+385	1285	2719	Where is my order	low	closed	Priya Nair	2026-09-24 06:58:53.000+00	2026-09-24 18:58:53.000+00
+386	1526	2720	Change my subscription	low	closed	Tom Becker	2026-09-20 19:39:47.000+00	2026-09-22 05:39:47.000+00
+387	1527	2724	Grinder is noisy	normal	closed	Priya Nair	2026-09-26 12:40:26.000+00	2026-09-27 03:40:26.000+00
+388	1529	2728	Where is my order	normal	closed	Luis Ortega	2026-09-23 04:57:49.000+00	2026-09-24 07:57:49.000+00
+389	1530	2729	Package arrived damaged	urgent	closed	Sarah Okafor	2026-09-23 22:10:30.000+00	2026-09-24 05:10:30.000+00
+390	1534	2735	Refund status	normal	resolved	Jonas Weber	2026-09-29 15:54:12.000+00	2026-09-30 12:54:12.000+00
+391	1540	2749	Where is my order	normal	closed	Luis Ortega	2026-09-25 18:28:18.000+00	2026-09-25 20:28:18.000+00
+392	1563	2780	Where is my order	normal	closed	Tom Becker	2026-09-29 15:31:18.000+00	2026-09-30 09:31:18.000+00
+393	482	2785	Change my subscription	low	closed	Jonas Weber	2026-10-04 19:05:44.000+00	2026-10-07 04:05:44.000+00
+394	1579	2804	Where is my order	normal	closed	Sarah Okafor	2026-10-10 17:20:11.000+00	2026-10-12 16:20:11.000+00
+395	1584	2812	Change my subscription	normal	closed	Tom Becker	2026-10-08 19:27:18.000+00	2026-10-09 09:27:18.000+00
+396	202	2822	Refund status	low	resolved	Tom Becker	2026-10-06 19:02:10.000+00	2026-10-08 15:02:10.000+00
+397	1589	2823	Where is my order	normal	resolved	Tom Becker	2026-10-12 19:15:53.000+00	2026-10-14 21:15:53.000+00
+398	1428	2829	Machine will not heat water	low	closed	Tom Becker	2026-10-07 21:35:49.000+00	2026-10-10 01:35:49.000+00
+399	1593	2832	Coupon code not working	normal	closed	Priya Nair	2026-10-16 08:50:21.000+00	2026-10-19 03:50:21.000+00
+400	1598	2842	Refund status	high	closed	Tom Becker	2026-10-12 06:40:46.000+00	2026-10-13 20:40:46.000+00
+401	998	2845	Package arrived damaged	low	resolved	Jonas Weber	2026-10-15 17:06:24.000+00	2026-10-15 20:06:24.000+00
+402	1606	2856	Package arrived damaged	low	closed	Luis Ortega	2026-10-19 18:26:25.000+00	2026-10-20 00:26:25.000+00
+403	1249	2866	Machine will not heat water	low	closed	Maya Chen	2026-10-20 23:26:49.000+00	2026-10-23 02:26:49.000+00
+404	1620	2885	Update my shipping address	high	pending	Maya Chen	2026-10-22 05:02:35.000+00	\N
+405	405	2895	Refund status	normal	closed	Tom Becker	2026-10-26 21:13:23.000+00	2026-10-27 02:13:23.000+00
+406	95	2907	Wrong item received	low	resolved	Priya Nair	2026-10-21 21:02:37.000+00	2026-10-23 01:02:37.000+00
+407	1631	2908	Grinder is noisy	high	closed	Tom Becker	2026-10-25 02:31:18.000+00	2026-10-27 14:31:18.000+00
+408	1632	2909	Wrong item received	low	open	Jonas Weber	2026-10-26 03:24:31.000+00	\N
+409	1037	2922	Question about roast date	normal	closed	Tom Becker	2026-10-28 13:45:19.000+00	2026-10-28 21:45:19.000+00
+410	1486	2932	Wrong item received	normal	resolved	Jonas Weber	2026-10-25 17:16:47.000+00	2026-10-27 23:16:47.000+00
 \.
 
 COPY subscriptions (subscription_id, customer_id, product_id, plan, status, price_per_delivery, started_at, next_delivery_at, cancelled_at) FROM stdin;
-1	15	16	monthly	cancelled	1260	2026-05-21 20:14:17.000+00	\N	2026-06-20 20:14:17.000+00
-2	24	7	monthly	active	1215	2026-02-06 12:39:52.000+00	2026-11-12 23:59:00.000+00	\N
-3	43	8	monthly	active	1305	2025-05-28 14:11:59.000+00	2026-11-24 23:59:00.000+00	\N
-4	45	17	quarterly	active	1350	2025-05-14 18:27:22.000+00	2027-01-26 23:59:00.000+00	\N
-5	54	8	bimonthly	active	1305	2025-05-21 10:39:28.000+00	2026-11-13 23:59:00.000+00	\N
-6	59	10	monthly	cancelled	1575	2025-05-29 10:21:52.000+00	\N	2025-06-28 10:21:52.000+00
-7	64	14	monthly	cancelled	1305	2025-05-12 16:00:27.000+00	\N	2025-10-09 16:00:27.000+00
-8	85	15	monthly	active	1440	2025-05-28 18:10:43.000+00	2026-11-24 23:59:00.000+00	\N
-9	88	10	quarterly	active	1575	2025-05-19 20:27:55.000+00	2026-12-20 23:59:00.000+00	\N
-10	95	12	monthly	active	1620	2025-06-13 14:57:31.000+00	2026-11-01 23:59:00.000+00	\N
-11	97	15	monthly	active	1440	2025-06-02 12:09:51.000+00	2026-11-17 23:59:00.000+00	\N
-12	99	17	monthly	cancelled	1350	2025-06-21 12:38:05.000+00	\N	2025-07-21 12:38:05.000+00
-13	104	12	bimonthly	active	1620	2025-06-03 18:28:27.000+00	2026-12-07 23:59:00.000+00	\N
-14	107	7	quarterly	cancelled	1215	2025-06-18 16:57:31.000+00	\N	2025-09-16 16:57:31.000+00
-15	114	9	monthly	active	1485	2025-06-09 08:55:13.000+00	2026-11-02 23:59:00.000+00	\N
-16	117	6	monthly	active	1440	2025-06-23 22:12:04.000+00	2026-11-25 23:59:00.000+00	\N
-17	121	8	bimonthly	cancelled	1305	2025-06-27 18:30:39.000+00	\N	2026-04-23 18:30:39.000+00
-18	122	9	quarterly	active	1485	2025-06-04 18:35:15.000+00	2027-01-20 23:59:00.000+00	\N
-19	125	7	bimonthly	cancelled	1215	2025-06-11 14:12:08.000+00	\N	2025-10-09 14:12:08.000+00
-20	133	1	quarterly	active	1665	2025-07-01 12:56:52.000+00	2026-12-02 23:59:00.000+00	\N
-21	146	9	monthly	active	1485	2025-06-16 22:56:19.000+00	2026-11-13 23:59:00.000+00	\N
-22	167	12	bimonthly	active	1620	2025-07-04 14:49:12.000+00	2026-12-21 23:59:00.000+00	\N
-23	168	15	bimonthly	active	1440	2025-07-01 12:46:42.000+00	2026-12-06 23:59:00.000+00	\N
-24	169	15	quarterly	active	1440	2025-07-10 14:12:11.000+00	2026-11-24 23:59:00.000+00	\N
-25	171	8	bimonthly	paused	1305	2025-07-19 16:01:01.000+00	\N	\N
-26	176	13	bimonthly	active	1215	2025-06-26 18:13:01.000+00	2026-11-18 23:59:00.000+00	\N
-27	188	5	bimonthly	active	1260	2025-07-02 20:13:18.000+00	2026-12-29 23:59:00.000+00	\N
-28	189	4	bimonthly	active	1755	2025-07-11 12:52:26.000+00	2026-12-12 23:59:00.000+00	\N
-29	194	4	monthly	paused	1755	2025-07-15 22:57:51.000+00	\N	\N
-30	199	6	monthly	active	1440	2025-07-04 14:10:31.000+00	2026-11-01 23:59:00.000+00	\N
-31	210	7	quarterly	active	1215	2025-07-15 16:48:57.000+00	2026-11-05 23:59:00.000+00	\N
-32	213	10	quarterly	active	1575	2025-08-04 14:39:17.000+00	2026-12-18 23:59:00.000+00	\N
-33	226	4	monthly	cancelled	1755	2025-07-21 12:24:58.000+00	\N	2026-01-17 12:24:58.000+00
-34	232	17	monthly	active	1350	2025-07-27 18:58:01.000+00	2026-11-14 23:59:00.000+00	\N
-35	234	7	bimonthly	active	1215	2025-08-09 16:21:05.000+00	2026-11-26 23:59:00.000+00	\N
-36	237	4	monthly	active	1755	2025-08-14 18:28:57.000+00	2026-11-22 23:59:00.000+00	\N
-37	238	12	monthly	active	1620	2025-07-28 20:05:25.000+00	2026-11-07 23:59:00.000+00	\N
-38	240	13	monthly	active	1215	2025-08-12 18:18:36.000+00	2026-11-11 23:59:00.000+00	\N
-39	241	6	monthly	paused	1440	2025-08-10 14:16:02.000+00	\N	\N
-40	247	5	monthly	cancelled	1260	2025-08-28 22:18:53.000+00	\N	2026-02-24 22:18:53.000+00
-41	253	2	monthly	active	1530	2025-09-02 20:13:59.000+00	2026-11-22 23:59:00.000+00	\N
-42	260	5	bimonthly	paused	1260	2025-08-27 12:53:40.000+00	\N	\N
-43	262	5	quarterly	active	1260	2025-08-28 12:40:37.000+00	2026-11-30 23:59:00.000+00	\N
-44	265	10	quarterly	active	1575	2025-08-25 20:16:59.000+00	2026-11-16 23:59:00.000+00	\N
-45	266	6	bimonthly	active	1440	2025-08-24 20:19:02.000+00	2026-11-02 23:59:00.000+00	\N
-46	269	1	bimonthly	active	1665	2025-09-04 10:34:49.000+00	2026-12-10 23:59:00.000+00	\N
-47	281	9	bimonthly	active	1485	2025-08-20 14:19:27.000+00	2026-11-26 23:59:00.000+00	\N
-48	284	16	monthly	cancelled	1260	2025-08-26 14:12:47.000+00	\N	2025-09-25 14:12:47.000+00
-49	296	8	quarterly	cancelled	1305	2025-08-26 20:20:42.000+00	\N	2026-10-31 23:59:00.000+00
-50	300	9	bimonthly	active	1485	2025-09-18 12:38:43.000+00	2026-11-17 23:59:00.000+00	\N
-51	303	13	monthly	active	1215	2025-09-07 08:16:40.000+00	2026-11-22 23:59:00.000+00	\N
-52	309	2	monthly	cancelled	1530	2025-09-03 16:05:44.000+00	\N	2025-11-02 16:05:44.000+00
-53	310	3	quarterly	active	1485	2025-09-17 20:14:11.000+00	2027-01-04 23:59:00.000+00	\N
-54	322	3	bimonthly	cancelled	1485	2025-09-10 08:58:15.000+00	\N	2026-05-08 08:58:15.000+00
-55	323	13	monthly	active	1215	2025-10-01 12:30:37.000+00	2026-11-14 23:59:00.000+00	\N
-56	326	1	quarterly	active	1665	2025-09-21 12:52:21.000+00	2026-12-21 23:59:00.000+00	\N
-57	327	16	monthly	active	1260	2025-09-30 10:00:41.000+00	2026-11-07 23:59:00.000+00	\N
-58	331	8	quarterly	active	1305	2025-09-07 14:53:32.000+00	2026-12-21 23:59:00.000+00	\N
-59	333	9	monthly	paused	1485	2025-09-12 18:43:22.000+00	\N	\N
-60	354	12	monthly	active	1620	2025-09-27 16:49:09.000+00	2026-11-15 23:59:00.000+00	\N
-61	358	7	monthly	active	1215	2025-10-16 12:34:28.000+00	2026-11-06 23:59:00.000+00	\N
-62	372	16	bimonthly	cancelled	1260	2025-10-05 14:55:43.000+00	\N	2026-02-02 14:55:43.000+00
-63	375	13	monthly	active	1215	2025-10-07 12:44:33.000+00	2026-11-08 23:59:00.000+00	\N
-64	382	13	bimonthly	active	1215	2025-10-31 12:03:39.000+00	2026-12-10 23:59:00.000+00	\N
-65	391	15	quarterly	active	1440	2025-10-08 20:11:49.000+00	2026-12-16 23:59:00.000+00	\N
-66	394	13	monthly	cancelled	1215	2025-10-19 12:19:16.000+00	\N	2025-11-18 12:19:16.000+00
-67	397	8	quarterly	paused	1305	2025-11-06 14:39:08.000+00	\N	\N
-68	398	7	bimonthly	active	1215	2025-11-08 10:29:28.000+00	2026-12-24 23:59:00.000+00	\N
-69	402	17	monthly	active	1350	2025-11-01 08:34:20.000+00	2026-11-23 23:59:00.000+00	\N
-70	405	15	quarterly	cancelled	1440	2025-10-15 12:53:34.000+00	\N	2026-10-31 23:59:00.000+00
-71	412	14	bimonthly	active	1305	2025-11-05 14:42:38.000+00	2026-12-12 23:59:00.000+00	\N
-72	419	16	bimonthly	paused	1260	2025-11-08 10:14:54.000+00	\N	\N
-73	424	8	quarterly	active	1305	2025-10-29 12:36:10.000+00	2026-12-30 23:59:00.000+00	\N
-74	436	7	bimonthly	active	1215	2025-11-10 12:13:03.000+00	2026-12-11 23:59:00.000+00	\N
-75	453	16	monthly	cancelled	1260	2025-11-19 18:18:16.000+00	\N	2026-05-18 18:18:16.000+00
-76	456	4	quarterly	cancelled	1755	2025-11-04 12:28:50.000+00	\N	2026-02-02 12:28:50.000+00
-77	459	10	bimonthly	cancelled	1575	2025-11-04 20:04:03.000+00	\N	2026-03-04 20:04:03.000+00
-78	466	6	quarterly	active	1440	2025-11-30 10:34:40.000+00	2026-11-21 23:59:00.000+00	\N
-79	471	1	quarterly	cancelled	1665	2025-11-28 22:33:53.000+00	\N	2026-10-31 23:59:00.000+00
-80	480	4	bimonthly	cancelled	1755	2025-11-17 10:22:36.000+00	\N	2026-05-16 10:22:36.000+00
-81	486	17	monthly	cancelled	1350	2025-12-03 16:35:10.000+00	\N	2026-01-02 16:35:10.000+00
-82	488	3	monthly	active	1485	2025-11-25 18:49:15.000+00	2026-11-18 23:59:00.000+00	\N
-83	500	16	bimonthly	active	1260	2025-11-12 20:01:54.000+00	2026-12-21 23:59:00.000+00	\N
-84	505	8	monthly	cancelled	1305	2025-11-11 10:05:18.000+00	\N	2025-12-11 10:05:18.000+00
-85	515	2	monthly	cancelled	1530	2025-11-18 08:18:39.000+00	\N	2026-04-17 08:18:39.000+00
-86	529	2	monthly	active	1530	2025-11-24 08:04:10.000+00	2026-11-10 23:59:00.000+00	\N
-87	532	9	monthly	cancelled	1485	2025-11-23 16:00:10.000+00	\N	2026-02-21 16:00:10.000+00
-88	547	17	monthly	active	1350	2025-12-06 18:56:05.000+00	2026-11-19 23:59:00.000+00	\N
-89	548	3	quarterly	active	1485	2025-12-02 20:41:13.000+00	2027-01-03 23:59:00.000+00	\N
-90	554	2	monthly	active	1530	2025-12-13 20:15:20.000+00	2026-11-08 23:59:00.000+00	\N
-91	566	4	bimonthly	active	1755	2025-12-09 08:30:32.000+00	2026-12-24 23:59:00.000+00	\N
-92	569	13	monthly	paused	1215	2025-12-19 12:58:06.000+00	\N	\N
-93	574	6	quarterly	cancelled	1440	2025-12-20 20:54:48.000+00	\N	2026-10-31 23:59:00.000+00
-94	579	1	monthly	cancelled	1665	2025-12-06 14:01:16.000+00	\N	2026-04-05 14:01:16.000+00
-95	581	5	monthly	cancelled	1260	2025-12-22 20:12:33.000+00	\N	2026-02-20 20:12:33.000+00
-96	589	2	bimonthly	cancelled	1530	2025-12-20 10:39:14.000+00	\N	2026-10-31 23:59:00.000+00
-97	591	15	monthly	paused	1440	2025-12-09 10:41:40.000+00	\N	\N
-98	603	1	monthly	cancelled	1665	2025-12-07 16:48:01.000+00	\N	2026-02-05 16:48:01.000+00
-99	613	1	quarterly	paused	1665	2025-12-14 20:34:33.000+00	\N	\N
-100	616	10	monthly	active	1575	2025-12-10 08:52:40.000+00	2026-11-04 23:59:00.000+00	\N
-101	622	8	monthly	cancelled	1305	2025-12-24 08:16:08.000+00	\N	2026-06-22 08:16:08.000+00
-102	626	8	monthly	active	1305	2025-12-17 18:15:49.000+00	2026-11-19 23:59:00.000+00	\N
-103	628	12	quarterly	active	1620	2025-12-08 20:12:13.000+00	2026-12-27 23:59:00.000+00	\N
-104	630	15	bimonthly	cancelled	1440	2025-12-21 20:59:55.000+00	\N	2026-02-19 20:59:55.000+00
-105	631	17	monthly	cancelled	1350	2025-12-28 08:50:26.000+00	\N	2026-01-27 08:50:26.000+00
-106	633	3	monthly	cancelled	1485	2025-12-13 10:12:33.000+00	\N	2026-05-12 10:12:33.000+00
-107	640	15	quarterly	active	1440	2025-12-23 14:48:52.000+00	2027-01-10 23:59:00.000+00	\N
-108	641	4	monthly	active	1755	2025-12-22 16:03:17.000+00	2026-11-10 23:59:00.000+00	\N
-109	654	13	monthly	active	1215	2025-12-24 14:02:29.000+00	2026-11-15 23:59:00.000+00	\N
-110	675	2	monthly	active	1530	2026-01-02 20:27:02.000+00	2026-11-13 23:59:00.000+00	\N
-111	679	4	quarterly	paused	1755	2025-12-19 12:10:50.000+00	\N	\N
-112	682	5	monthly	active	1260	2026-01-08 16:49:05.000+00	2026-11-15 23:59:00.000+00	\N
-113	684	17	quarterly	active	1350	2025-12-16 18:45:59.000+00	2027-01-14 23:59:00.000+00	\N
-114	697	9	quarterly	paused	1485	2025-12-20 22:27:19.000+00	\N	\N
-115	701	5	bimonthly	cancelled	1260	2025-12-31 20:28:55.000+00	\N	2026-10-31 23:59:00.000+00
-116	702	8	quarterly	active	1305	2025-12-28 20:50:55.000+00	2027-01-23 23:59:00.000+00	\N
-117	727	1	bimonthly	cancelled	1665	2026-01-07 10:44:40.000+00	\N	2026-05-07 10:44:40.000+00
-118	729	4	bimonthly	paused	1755	2026-01-10 18:44:21.000+00	\N	\N
-119	733	17	monthly	cancelled	1350	2026-01-07 20:37:46.000+00	\N	2026-03-08 20:37:46.000+00
-120	738	8	quarterly	active	1305	2026-01-24 08:08:28.000+00	2026-12-27 23:59:00.000+00	\N
-121	745	17	quarterly	active	1350	2026-01-21 12:15:57.000+00	2026-11-02 23:59:00.000+00	\N
-122	754	5	monthly	active	1260	2026-01-15 12:56:46.000+00	2026-11-17 23:59:00.000+00	\N
-123	760	15	bimonthly	cancelled	1440	2026-01-14 14:19:18.000+00	\N	2026-10-31 23:59:00.000+00
-124	765	4	monthly	active	1755	2026-01-20 10:44:31.000+00	2026-11-21 23:59:00.000+00	\N
-125	775	10	monthly	paused	1575	2026-01-22 10:47:35.000+00	\N	\N
-126	783	3	monthly	active	1485	2026-01-15 14:40:58.000+00	2026-11-28 23:59:00.000+00	\N
-127	785	12	monthly	active	1620	2026-02-07 22:06:37.000+00	2026-11-12 23:59:00.000+00	\N
-128	796	4	monthly	active	1755	2026-02-01 18:13:31.000+00	2026-11-22 23:59:00.000+00	\N
-129	806	4	monthly	active	1755	2026-01-27 12:54:47.000+00	2026-11-29 23:59:00.000+00	\N
-130	809	5	bimonthly	cancelled	1260	2026-02-05 14:53:26.000+00	\N	2026-04-06 14:53:26.000+00
-131	813	17	monthly	active	1350	2026-02-03 10:06:32.000+00	2026-11-05 23:59:00.000+00	\N
-132	816	12	monthly	active	1620	2026-01-29 16:43:53.000+00	2026-11-05 23:59:00.000+00	\N
-133	821	2	monthly	active	1530	2026-02-08 08:12:17.000+00	2026-11-06 23:59:00.000+00	\N
-134	830	17	monthly	active	1350	2026-02-08 16:30:40.000+00	2026-11-04 23:59:00.000+00	\N
-135	832	12	quarterly	active	1620	2026-01-28 12:32:56.000+00	2026-11-03 23:59:00.000+00	\N
-136	847	1	bimonthly	active	1665	2026-03-03 08:42:08.000+00	2026-11-01 23:59:00.000+00	\N
-137	872	1	monthly	active	1665	2026-03-02 16:20:36.000+00	2026-11-03 23:59:00.000+00	\N
-138	913	2	monthly	cancelled	1530	2026-03-25 12:21:41.000+00	\N	2026-07-23 12:21:41.000+00
-139	927	8	quarterly	active	1305	2026-04-05 18:27:39.000+00	2026-11-19 23:59:00.000+00	\N
-140	929	1	monthly	active	1665	2026-03-20 10:56:36.000+00	2026-11-16 23:59:00.000+00	\N
-141	930	10	monthly	active	1575	2026-03-20 18:30:18.000+00	2026-11-09 23:59:00.000+00	\N
-142	949	5	quarterly	active	1260	2026-03-23 14:55:57.000+00	2027-01-01 23:59:00.000+00	\N
-143	958	9	monthly	cancelled	1485	2026-03-31 16:07:53.000+00	\N	2026-08-28 16:07:53.000+00
-144	962	2	bimonthly	active	1530	2026-04-12 20:10:24.000+00	2026-12-03 23:59:00.000+00	\N
-145	963	12	monthly	active	1620	2026-04-12 12:41:01.000+00	2026-11-22 23:59:00.000+00	\N
-146	974	7	monthly	cancelled	1215	2026-03-31 16:58:16.000+00	\N	2026-08-28 16:58:16.000+00
-147	977	8	monthly	cancelled	1305	2026-04-04 08:41:18.000+00	\N	2026-05-04 08:41:18.000+00
-148	978	3	monthly	active	1485	2026-04-14 18:30:24.000+00	2026-11-06 23:59:00.000+00	\N
-149	995	16	monthly	active	1260	2026-04-12 14:32:10.000+00	2026-11-14 23:59:00.000+00	\N
-150	1003	9	monthly	active	1485	2026-05-02 16:17:02.000+00	2026-11-10 23:59:00.000+00	\N
-151	1004	2	monthly	cancelled	1530	2026-04-25 12:15:57.000+00	\N	2026-10-22 12:15:57.000+00
-152	1011	16	bimonthly	paused	1260	2026-04-28 12:54:33.000+00	\N	\N
-153	1015	12	monthly	paused	1620	2026-04-26 10:27:50.000+00	\N	\N
-154	1017	5	bimonthly	cancelled	1260	2026-05-07 16:47:45.000+00	\N	2026-07-06 16:47:45.000+00
-155	1043	12	monthly	active	1620	2026-04-25 12:28:56.000+00	2026-11-27 23:59:00.000+00	\N
-156	1045	5	monthly	active	1260	2026-04-25 14:46:08.000+00	2026-11-04 23:59:00.000+00	\N
-157	1050	17	monthly	active	1350	2026-05-05 16:09:11.000+00	2026-11-07 23:59:00.000+00	\N
-158	1061	10	monthly	active	1575	2026-05-13 20:11:23.000+00	2026-11-14 23:59:00.000+00	\N
-159	1064	13	quarterly	cancelled	1215	2026-04-27 20:09:31.000+00	\N	2026-10-31 23:59:00.000+00
-160	1068	17	monthly	cancelled	1350	2026-05-24 10:51:34.000+00	\N	2026-06-23 10:51:34.000+00
-161	1092	5	monthly	active	1260	2026-05-12 12:19:43.000+00	2026-11-09 23:59:00.000+00	\N
-162	1097	17	bimonthly	active	1350	2026-06-02 14:24:00.000+00	2026-11-04 23:59:00.000+00	\N
-163	1109	14	bimonthly	cancelled	1305	2026-05-14 20:21:05.000+00	\N	2026-09-11 20:21:05.000+00
-164	1143	4	monthly	active	1755	2026-05-29 12:04:58.000+00	2026-11-19 23:59:00.000+00	\N
-165	1169	9	monthly	active	1485	2026-06-18 18:25:34.000+00	2026-11-13 23:59:00.000+00	\N
-166	1180	1	quarterly	active	1665	2026-06-20 12:51:04.000+00	2027-01-22 23:59:00.000+00	\N
-167	1190	5	monthly	active	1260	2026-06-05 14:22:06.000+00	2026-11-09 23:59:00.000+00	\N
-168	1219	7	quarterly	active	1215	2026-06-20 18:05:15.000+00	2026-11-14 23:59:00.000+00	\N
-169	1226	2	bimonthly	active	1530	2026-07-09 22:23:47.000+00	2026-11-06 23:59:00.000+00	\N
-170	1229	7	quarterly	cancelled	1215	2026-06-23 16:14:01.000+00	\N	2026-10-31 23:59:00.000+00
-171	1259	12	quarterly	active	1620	2026-07-10 10:55:29.000+00	2026-11-01 23:59:00.000+00	\N
-172	1262	17	bimonthly	cancelled	1350	2026-06-27 20:16:40.000+00	\N	2026-10-31 23:59:00.000+00
-173	1272	6	bimonthly	paused	1440	2026-07-19 18:02:39.000+00	\N	\N
-174	1278	17	monthly	active	1350	2026-07-29 14:18:28.000+00	2026-11-16 23:59:00.000+00	\N
-175	1285	5	bimonthly	active	1260	2026-07-01 18:31:29.000+00	2026-11-29 23:59:00.000+00	\N
-176	1297	13	bimonthly	cancelled	1215	2026-07-26 20:35:30.000+00	\N	2026-10-31 23:59:00.000+00
-177	1306	8	quarterly	active	1305	2026-07-26 20:16:00.000+00	2026-12-20 23:59:00.000+00	\N
-178	1307	12	quarterly	paused	1620	2026-07-12 22:03:02.000+00	\N	\N
-179	1311	5	monthly	active	1260	2026-08-09 18:29:25.000+00	2026-11-18 23:59:00.000+00	\N
-180	1334	14	bimonthly	active	1305	2026-08-17 12:28:04.000+00	2026-11-29 23:59:00.000+00	\N
-181	1337	10	monthly	cancelled	1575	2026-08-17 08:29:54.000+00	\N	2026-10-31 23:59:00.000+00
-182	1340	8	monthly	active	1305	2026-08-12 12:57:07.000+00	2026-11-16 23:59:00.000+00	\N
-183	1395	10	monthly	paused	1575	2026-09-04 22:07:12.000+00	\N	\N
-184	1402	5	monthly	cancelled	1260	2026-09-08 16:29:17.000+00	\N	2026-10-31 23:59:00.000+00
-185	1404	10	monthly	cancelled	1575	2026-09-09 12:18:55.000+00	\N	2026-10-31 23:59:00.000+00
-186	1429	1	bimonthly	active	1665	2026-08-23 14:51:26.000+00	2026-12-10 23:59:00.000+00	\N
-187	1434	6	quarterly	active	1440	2026-09-06 14:52:22.000+00	2026-11-12 23:59:00.000+00	\N
-188	1452	17	bimonthly	cancelled	1350	2026-09-08 14:56:19.000+00	\N	2026-10-31 23:59:00.000+00
-189	1493	3	bimonthly	paused	1485	2026-09-21 14:02:24.000+00	\N	\N
-190	1524	5	bimonthly	cancelled	1260	2026-09-28 18:07:59.000+00	\N	2026-10-31 23:59:00.000+00
-191	1527	1	monthly	paused	1665	2026-09-23 10:40:26.000+00	\N	\N
-192	1542	16	monthly	cancelled	1260	2026-10-16 16:51:55.000+00	\N	2026-10-31 23:59:00.000+00
-193	1552	4	monthly	active	1755	2026-10-18 10:35:17.000+00	2026-11-08 23:59:00.000+00	\N
-194	1568	3	monthly	active	1485	2026-10-03 20:47:18.000+00	2026-11-13 23:59:00.000+00	\N
-195	1569	13	bimonthly	active	1215	2026-10-24 08:33:14.000+00	2026-11-22 23:59:00.000+00	\N
-196	1590	15	monthly	cancelled	1440	2026-10-29 20:07:23.000+00	\N	2026-10-31 23:59:00.000+00
-197	1642	4	monthly	active	1755	2026-10-24 22:47:06.000+00	2026-11-12 23:59:00.000+00	\N
+1	24	16	monthly	cancelled	1260	2026-01-14 12:39:52.000+00	\N	2026-02-13 12:39:52.000+00
+2	37	7	monthly	active	1215	2025-12-28 20:58:23.000+00	2026-11-12 23:59:00.000+00	\N
+3	41	15	monthly	active	1440	2025-05-10 08:26:12.000+00	2026-11-23 23:59:00.000+00	\N
+4	42	8	monthly	active	1305	2025-05-28 10:20:11.000+00	2026-11-24 23:59:00.000+00	\N
+5	44	17	quarterly	active	1350	2025-05-14 16:29:33.000+00	2027-01-26 23:59:00.000+00	\N
+6	53	8	bimonthly	active	1305	2025-05-20 20:55:41.000+00	2026-11-13 23:59:00.000+00	\N
+7	58	10	monthly	cancelled	1575	2025-05-28 16:43:42.000+00	\N	2025-06-27 16:43:42.000+00
+8	63	14	monthly	cancelled	1305	2025-05-12 14:50:33.000+00	\N	2025-10-09 14:50:33.000+00
+9	84	15	monthly	active	1440	2025-05-28 14:25:07.000+00	2026-11-24 23:59:00.000+00	\N
+10	87	10	quarterly	active	1575	2025-05-19 14:50:26.000+00	2026-12-20 23:59:00.000+00	\N
+11	97	6	quarterly	active	1440	2025-05-24 12:09:51.000+00	2027-01-13 23:59:00.000+00	\N
+12	100	9	monthly	cancelled	1485	2025-06-05 12:41:35.000+00	\N	2025-12-02 12:41:35.000+00
+13	101	16	monthly	active	1260	2025-05-27 14:00:15.000+00	2026-11-08 23:59:00.000+00	\N
+14	103	12	bimonthly	active	1620	2025-06-03 16:52:22.000+00	2026-12-07 23:59:00.000+00	\N
+15	106	7	quarterly	cancelled	1215	2025-06-16 18:10:42.000+00	\N	2025-09-14 18:10:42.000+00
+16	113	9	monthly	active	1485	2025-06-08 10:59:58.000+00	2026-11-02 23:59:00.000+00	\N
+17	116	6	monthly	active	1440	2025-06-23 16:00:19.000+00	2026-11-25 23:59:00.000+00	\N
+18	118	8	monthly	cancelled	1305	2025-06-01 10:28:43.000+00	\N	2025-09-29 10:28:43.000+00
+19	121	9	quarterly	active	1485	2025-06-04 18:30:39.000+00	2027-01-20 23:59:00.000+00	\N
+20	124	7	bimonthly	cancelled	1215	2025-06-11 14:03:35.000+00	\N	2025-10-09 14:03:35.000+00
+21	132	1	quarterly	active	1665	2025-07-01 12:11:55.000+00	2026-12-02 23:59:00.000+00	\N
+22	145	9	monthly	active	1485	2025-06-16 16:25:58.000+00	2026-11-13 23:59:00.000+00	\N
+23	166	12	bimonthly	active	1620	2025-07-03 14:39:41.000+00	2026-12-21 23:59:00.000+00	\N
+24	167	15	bimonthly	active	1440	2025-06-30 14:49:12.000+00	2026-12-06 23:59:00.000+00	\N
+25	168	15	quarterly	active	1440	2025-07-10 12:46:42.000+00	2026-11-24 23:59:00.000+00	\N
+26	170	8	bimonthly	paused	1305	2025-07-19 14:17:50.000+00	\N	\N
+27	177	14	monthly	cancelled	1305	2025-06-30 20:43:50.000+00	\N	2025-12-27 20:43:50.000+00
+28	187	5	bimonthly	active	1260	2025-07-02 10:39:12.000+00	2026-12-29 23:59:00.000+00	\N
+29	188	4	bimonthly	active	1755	2025-07-10 20:13:18.000+00	2026-12-12 23:59:00.000+00	\N
+30	193	4	monthly	paused	1755	2025-07-15 22:24:00.000+00	\N	\N
+31	198	6	monthly	active	1440	2025-07-04 12:51:22.000+00	2026-11-01 23:59:00.000+00	\N
+32	209	7	quarterly	active	1215	2025-07-15 14:24:27.000+00	2026-11-05 23:59:00.000+00	\N
+33	212	10	quarterly	active	1575	2025-08-03 20:57:43.000+00	2026-12-18 23:59:00.000+00	\N
+34	225	4	monthly	cancelled	1755	2025-07-19 20:40:31.000+00	\N	2026-01-15 20:40:31.000+00
+35	231	17	monthly	active	1350	2025-07-27 18:37:50.000+00	2026-11-14 23:59:00.000+00	\N
+36	237	7	bimonthly	active	1215	2025-08-26 18:28:57.000+00	2026-11-15 23:59:00.000+00	\N
+37	240	13	bimonthly	active	1215	2025-08-01 18:18:36.000+00	2026-11-26 23:59:00.000+00	\N
+38	244	13	monthly	active	1215	2025-08-15 08:06:56.000+00	2026-11-11 23:59:00.000+00	\N
+39	245	6	monthly	paused	1440	2025-08-13 12:06:44.000+00	\N	\N
+40	251	5	monthly	cancelled	1260	2025-08-30 16:27:44.000+00	\N	2026-02-26 16:27:44.000+00
+41	257	2	monthly	active	1530	2025-09-04 10:37:14.000+00	2026-11-22 23:59:00.000+00	\N
+42	264	5	bimonthly	paused	1260	2025-08-29 10:46:58.000+00	\N	\N
+43	266	5	quarterly	active	1260	2025-08-29 20:19:02.000+00	2026-11-30 23:59:00.000+00	\N
+44	269	10	quarterly	active	1575	2025-08-27 10:34:49.000+00	2026-11-16 23:59:00.000+00	\N
+45	270	6	bimonthly	active	1440	2025-08-26 12:59:06.000+00	2026-11-02 23:59:00.000+00	\N
+46	271	4	monthly	cancelled	1755	2025-08-16 14:01:29.000+00	\N	2026-01-13 14:01:29.000+00
+47	279	4	monthly	active	1755	2025-09-13 14:45:22.000+00	2026-11-30 23:59:00.000+00	\N
+48	282	13	monthly	cancelled	1215	2025-09-01 20:25:40.000+00	\N	2026-02-28 20:25:40.000+00
+49	283	16	monthly	cancelled	1260	2025-08-26 10:42:41.000+00	\N	2025-09-25 10:42:41.000+00
+50	287	15	quarterly	active	1440	2025-09-04 08:04:08.000+00	2026-12-25 23:59:00.000+00	\N
+51	290	8	quarterly	cancelled	1305	2025-08-24 20:57:03.000+00	\N	2026-10-31 23:59:00.000+00
+52	292	9	monthly	cancelled	1485	2025-08-23 22:44:39.000+00	\N	2026-01-20 22:44:39.000+00
+53	297	13	monthly	active	1215	2025-09-05 10:07:28.000+00	2026-11-22 23:59:00.000+00	\N
+54	303	2	monthly	cancelled	1530	2025-09-02 08:16:40.000+00	\N	2025-11-01 08:16:40.000+00
+55	304	3	quarterly	active	1485	2025-09-16 18:10:26.000+00	2027-01-04 23:59:00.000+00	\N
+56	316	3	bimonthly	cancelled	1485	2025-09-06 12:32:29.000+00	\N	2026-05-04 12:32:29.000+00
+57	317	13	monthly	active	1215	2025-09-27 12:48:36.000+00	2026-11-14 23:59:00.000+00	\N
+58	320	1	quarterly	active	1665	2025-09-19 08:01:59.000+00	2026-12-21 23:59:00.000+00	\N
+59	321	16	monthly	active	1260	2025-09-26 12:28:03.000+00	2026-11-07 23:59:00.000+00	\N
+60	325	8	quarterly	active	1305	2025-09-04 20:22:27.000+00	2026-12-21 23:59:00.000+00	\N
+61	327	9	monthly	paused	1485	2025-09-11 10:00:41.000+00	\N	\N
+62	345	5	monthly	paused	1260	2025-10-09 14:46:20.000+00	\N	\N
+63	347	9	monthly	active	1485	2025-09-26 20:39:09.000+00	2026-11-11 23:59:00.000+00	\N
+64	348	7	monthly	active	1215	2025-10-12 08:24:09.000+00	2026-11-06 23:59:00.000+00	\N
+65	362	16	bimonthly	cancelled	1260	2025-09-24 14:14:04.000+00	\N	2026-01-22 14:14:04.000+00
+66	365	13	monthly	active	1215	2025-09-29 12:49:21.000+00	2026-11-08 23:59:00.000+00	\N
+67	372	13	bimonthly	active	1215	2025-10-27 14:55:43.000+00	2026-12-10 23:59:00.000+00	\N
+68	383	16	monthly	active	1260	2025-10-04 20:10:09.000+00	2026-11-15 23:59:00.000+00	\N
+69	389	7	monthly	active	1215	2025-11-01 14:18:04.000+00	2026-11-29 23:59:00.000+00	\N
+70	392	7	bimonthly	active	1215	2025-11-04 20:17:26.000+00	2026-12-24 23:59:00.000+00	\N
+71	393	17	monthly	cancelled	1350	2025-10-18 10:00:23.000+00	\N	2026-02-15 10:00:23.000+00
+72	394	3	quarterly	cancelled	1485	2025-10-30 12:19:16.000+00	\N	2026-01-28 12:19:16.000+00
+73	396	15	bimonthly	paused	1440	2025-11-01 20:33:02.000+00	\N	\N
+74	402	14	bimonthly	active	1305	2025-11-01 08:34:20.000+00	2026-12-12 23:59:00.000+00	\N
+75	409	16	bimonthly	paused	1260	2025-11-04 20:48:53.000+00	\N	\N
+76	414	8	quarterly	active	1305	2025-10-27 08:48:38.000+00	2026-12-30 23:59:00.000+00	\N
+77	425	2	monthly	active	1530	2025-11-03 18:00:20.000+00	2026-11-06 23:59:00.000+00	\N
+78	443	16	monthly	cancelled	1260	2025-11-15 18:18:30.000+00	\N	2026-05-14 18:18:30.000+00
+79	446	4	quarterly	cancelled	1755	2025-11-01 12:44:04.000+00	\N	2026-01-30 12:44:04.000+00
+80	449	10	bimonthly	cancelled	1575	2025-11-01 20:17:27.000+00	\N	2026-03-01 20:17:27.000+00
+81	466	1	quarterly	cancelled	1665	2025-11-28 10:34:40.000+00	\N	2026-10-31 23:59:00.000+00
+82	467	9	monthly	paused	1485	2025-11-13 12:06:47.000+00	\N	\N
+83	471	4	bimonthly	cancelled	1755	2025-11-15 22:33:53.000+00	\N	2026-05-14 22:33:53.000+00
+84	476	1	quarterly	active	1665	2025-12-03 20:38:42.000+00	2027-01-27 23:59:00.000+00	\N
+85	479	3	monthly	active	1485	2025-11-25 10:05:55.000+00	2026-11-18 23:59:00.000+00	\N
+86	491	16	bimonthly	active	1260	2025-11-11 12:58:35.000+00	2026-12-21 23:59:00.000+00	\N
+87	496	8	monthly	cancelled	1305	2025-11-09 08:54:44.000+00	\N	2025-12-09 08:54:44.000+00
+88	506	2	monthly	cancelled	1530	2025-11-15 20:13:13.000+00	\N	2026-04-14 20:13:13.000+00
+89	521	5	monthly	active	1260	2025-11-19 10:58:02.000+00	2026-11-17 23:59:00.000+00	\N
+90	523	9	monthly	cancelled	1485	2025-11-21 18:25:12.000+00	\N	2026-02-19 18:25:12.000+00
+91	532	6	bimonthly	active	1440	2025-12-02 16:00:10.000+00	2026-12-02 23:59:00.000+00	\N
+92	539	3	quarterly	active	1485	2025-11-30 20:16:38.000+00	2027-01-03 23:59:00.000+00	\N
+93	545	2	monthly	active	1530	2025-12-11 20:44:47.000+00	2026-11-08 23:59:00.000+00	\N
+94	551	9	bimonthly	cancelled	1485	2025-12-20 12:40:38.000+00	\N	2026-08-17 12:40:38.000+00
+95	552	4	bimonthly	active	1755	2025-12-05 16:31:17.000+00	2026-12-24 23:59:00.000+00	\N
+96	555	13	monthly	paused	1215	2025-12-16 08:44:11.000+00	\N	\N
+97	567	12	monthly	active	1620	2025-12-22 12:03:17.000+00	2026-11-10 23:59:00.000+00	\N
+98	568	16	monthly	active	1260	2025-12-14 12:21:36.000+00	2026-11-10 23:59:00.000+00	\N
+99	580	2	bimonthly	cancelled	1530	2025-12-18 18:32:45.000+00	\N	2026-10-31 23:59:00.000+00
+100	582	15	monthly	paused	1440	2025-12-08 12:27:08.000+00	\N	\N
+101	594	1	monthly	cancelled	1665	2025-12-07 12:28:01.000+00	\N	2026-02-05 12:28:01.000+00
+102	604	1	quarterly	paused	1665	2025-12-14 16:51:16.000+00	\N	\N
+103	607	10	monthly	active	1575	2025-12-09 18:07:09.000+00	2026-11-04 23:59:00.000+00	\N
+104	613	8	monthly	cancelled	1305	2025-12-22 20:34:33.000+00	\N	2026-06-20 20:34:33.000+00
+105	624	12	quarterly	active	1620	2025-12-08 12:24:30.000+00	2026-12-27 23:59:00.000+00	\N
+106	626	15	bimonthly	cancelled	1440	2025-12-21 18:15:49.000+00	\N	2026-02-19 18:15:49.000+00
+107	632	15	monthly	active	1440	2025-12-04 08:56:52.000+00	2026-11-15 23:59:00.000+00	\N
+108	641	15	quarterly	active	1440	2025-12-23 16:03:17.000+00	2027-01-10 23:59:00.000+00	\N
+109	642	4	monthly	active	1755	2025-12-22 18:41:16.000+00	2026-11-10 23:59:00.000+00	\N
+110	681	2	monthly	active	1530	2026-01-04 16:14:11.000+00	2026-11-13 23:59:00.000+00	\N
+111	692	5	monthly	active	1260	2026-01-11 12:20:29.000+00	2026-11-15 23:59:00.000+00	\N
+112	701	5	quarterly	active	1260	2026-01-11 20:28:55.000+00	2026-12-24 23:59:00.000+00	\N
+113	705	6	monthly	active	1440	2025-12-17 14:17:51.000+00	2026-11-25 23:59:00.000+00	\N
+114	708	17	monthly	active	1350	2025-12-21 08:59:13.000+00	2026-11-22 23:59:00.000+00	\N
+115	711	8	quarterly	active	1305	2025-12-31 14:44:29.000+00	2027-01-23 23:59:00.000+00	\N
+116	736	1	bimonthly	cancelled	1665	2026-01-10 20:07:21.000+00	\N	2026-05-10 20:07:21.000+00
+117	738	4	bimonthly	paused	1755	2026-01-14 08:08:28.000+00	\N	\N
+118	764	17	quarterly	active	1350	2026-01-25 10:42:08.000+00	2026-11-02 23:59:00.000+00	\N
+119	784	15	bimonthly	cancelled	1440	2026-01-23 12:12:11.000+00	\N	2026-10-31 23:59:00.000+00
+120	787	9	monthly	paused	1485	2026-01-12 12:47:02.000+00	\N	\N
+121	791	4	monthly	cancelled	1755	2026-01-27 10:21:02.000+00	\N	2026-04-27 10:21:02.000+00
+122	795	10	monthly	paused	1575	2026-02-02 16:55:45.000+00	\N	\N
+123	803	3	monthly	active	1485	2026-01-24 10:30:32.000+00	2026-11-28 23:59:00.000+00	\N
+124	805	12	monthly	active	1620	2026-02-16 10:19:53.000+00	2026-11-12 23:59:00.000+00	\N
+125	819	7	monthly	active	1215	2026-02-11 18:49:31.000+00	2026-11-18 23:59:00.000+00	\N
+126	825	3	monthly	active	1485	2026-01-29 12:42:59.000+00	2026-11-08 23:59:00.000+00	\N
+127	829	5	bimonthly	cancelled	1260	2026-02-12 08:50:05.000+00	\N	2026-04-13 08:50:05.000+00
+128	833	17	monthly	active	1350	2026-02-09 12:47:00.000+00	2026-11-05 23:59:00.000+00	\N
+129	836	12	monthly	active	1620	2026-02-06 20:54:18.000+00	2026-11-05 23:59:00.000+00	\N
+130	841	2	monthly	active	1530	2026-02-18 12:26:50.000+00	2026-11-06 23:59:00.000+00	\N
+131	844	4	monthly	cancelled	1755	2026-02-23 20:55:05.000+00	\N	2026-06-23 20:55:05.000+00
+132	845	17	monthly	active	1350	2026-02-16 08:29:32.000+00	2026-11-04 23:59:00.000+00	\N
+133	847	12	quarterly	active	1620	2026-02-05 08:42:08.000+00	2026-11-03 23:59:00.000+00	\N
+134	862	1	bimonthly	active	1665	2026-03-10 14:55:06.000+00	2026-11-01 23:59:00.000+00	\N
+135	887	1	monthly	active	1665	2026-03-09 18:16:39.000+00	2026-11-03 23:59:00.000+00	\N
+136	892	9	monthly	paused	1485	2026-03-15 10:17:25.000+00	\N	\N
+137	919	5	bimonthly	cancelled	1260	2026-03-24 18:44:58.000+00	\N	2026-05-23 18:44:58.000+00
+138	938	8	quarterly	active	1305	2026-04-09 20:13:13.000+00	2026-11-19 23:59:00.000+00	\N
+139	940	1	monthly	active	1665	2026-03-24 14:33:15.000+00	2026-11-16 23:59:00.000+00	\N
+140	941	10	monthly	active	1575	2026-03-23 18:07:55.000+00	2026-11-09 23:59:00.000+00	\N
+141	946	5	quarterly	cancelled	1260	2026-03-28 12:07:59.000+00	\N	2026-10-31 23:59:00.000+00
+142	969	9	monthly	cancelled	1485	2026-04-05 14:56:57.000+00	\N	2026-09-02 14:56:57.000+00
+143	973	2	bimonthly	active	1530	2026-04-18 10:11:52.000+00	2026-12-03 23:59:00.000+00	\N
+144	974	12	monthly	active	1620	2026-04-17 16:58:16.000+00	2026-11-22 23:59:00.000+00	\N
+145	987	4	bimonthly	active	1755	2026-04-26 14:36:58.000+00	2026-11-19 23:59:00.000+00	\N
+146	993	3	bimonthly	active	1485	2026-04-05 20:39:13.000+00	2026-11-03 23:59:00.000+00	\N
+147	1011	16	monthly	active	1260	2026-04-20 12:54:33.000+00	2026-11-14 23:59:00.000+00	\N
+148	1023	6	monthly	active	1440	2026-04-17 12:33:30.000+00	2026-11-14 23:59:00.000+00	\N
+149	1032	16	bimonthly	paused	1260	2026-05-04 22:10:50.000+00	\N	\N
+150	1036	12	monthly	paused	1620	2026-05-03 10:36:58.000+00	\N	\N
+151	1037	1	quarterly	active	1665	2026-04-26 12:07:58.000+00	2027-01-25 23:59:00.000+00	\N
+152	1064	12	monthly	active	1620	2026-05-02 20:09:31.000+00	2026-11-27 23:59:00.000+00	\N
+153	1066	5	monthly	active	1260	2026-05-02 20:56:44.000+00	2026-11-04 23:59:00.000+00	\N
+154	1071	17	monthly	active	1350	2026-05-13 10:21:37.000+00	2026-11-07 23:59:00.000+00	\N
+155	1082	10	monthly	active	1575	2026-05-21 16:47:28.000+00	2026-11-14 23:59:00.000+00	\N
+156	1085	13	quarterly	cancelled	1215	2026-05-04 10:33:55.000+00	\N	2026-10-31 23:59:00.000+00
+157	1118	5	monthly	active	1260	2026-05-20 10:42:19.000+00	2026-11-09 23:59:00.000+00	\N
+158	1123	17	bimonthly	active	1350	2026-06-10 18:19:44.000+00	2026-11-04 23:59:00.000+00	\N
+159	1135	14	bimonthly	cancelled	1305	2026-05-23 20:44:31.000+00	\N	2026-09-20 20:44:31.000+00
+160	1145	8	bimonthly	cancelled	1305	2026-06-19 12:25:10.000+00	\N	2026-10-31 23:59:00.000+00
+161	1159	6	quarterly	cancelled	1440	2026-06-19 12:18:46.000+00	\N	2026-09-17 12:18:46.000+00
+162	1190	9	monthly	active	1485	2026-06-24 14:22:06.000+00	2026-11-13 23:59:00.000+00	\N
+163	1201	1	quarterly	active	1665	2026-06-26 16:35:06.000+00	2027-01-22 23:59:00.000+00	\N
+164	1204	3	quarterly	active	1485	2026-06-29 08:42:08.000+00	2027-01-14 23:59:00.000+00	\N
+165	1208	1	monthly	paused	1665	2026-06-13 08:06:35.000+00	\N	\N
+166	1236	7	quarterly	active	1215	2026-06-26 14:05:47.000+00	2026-11-14 23:59:00.000+00	\N
+167	1244	15	monthly	active	1440	2026-07-10 22:40:34.000+00	2026-11-23 23:59:00.000+00	\N
+168	1246	7	quarterly	cancelled	1215	2026-06-29 12:49:55.000+00	\N	2026-10-31 23:59:00.000+00
+169	1276	12	quarterly	active	1620	2026-07-15 10:26:00.000+00	2026-11-01 23:59:00.000+00	\N
+170	1294	6	bimonthly	paused	1440	2026-07-25 18:35:44.000+00	\N	\N
+171	1300	17	monthly	active	1350	2026-08-05 20:23:03.000+00	2026-11-16 23:59:00.000+00	\N
+172	1307	5	bimonthly	active	1260	2026-07-10 22:03:02.000+00	2026-11-29 23:59:00.000+00	\N
+173	1319	13	bimonthly	cancelled	1215	2026-08-03 12:26:14.000+00	\N	2026-10-31 23:59:00.000+00
+174	1320	16	bimonthly	paused	1260	2026-08-05 16:35:35.000+00	\N	\N
+175	1324	8	quarterly	active	1305	2026-08-01 18:22:24.000+00	2026-12-20 23:59:00.000+00	\N
+176	1333	5	monthly	active	1260	2026-08-19 20:43:33.000+00	2026-11-18 23:59:00.000+00	\N
+177	1334	10	bimonthly	active	1575	2026-08-08 12:28:04.000+00	2026-12-25 23:59:00.000+00	\N
+178	1355	8	bimonthly	active	1305	2026-08-15 18:02:23.000+00	2026-12-06 23:59:00.000+00	\N
+179	1357	15	bimonthly	paused	1440	2026-08-11 20:11:56.000+00	\N	\N
+180	1379	15	monthly	cancelled	1440	2026-08-08 18:36:53.000+00	\N	2026-10-31 23:59:00.000+00
+181	1399	8	monthly	active	1305	2026-08-28 10:43:16.000+00	2026-11-04 23:59:00.000+00	\N
+182	1408	10	monthly	paused	1575	2026-09-08 10:11:07.000+00	\N	\N
+183	1415	5	monthly	cancelled	1260	2026-09-12 12:44:15.000+00	\N	2026-10-31 23:59:00.000+00
+184	1417	10	monthly	cancelled	1575	2026-09-13 08:35:11.000+00	\N	2026-10-31 23:59:00.000+00
+185	1442	1	bimonthly	active	1665	2026-08-27 10:28:40.000+00	2026-12-10 23:59:00.000+00	\N
+186	1447	6	quarterly	active	1440	2026-09-12 12:33:29.000+00	2026-11-12 23:59:00.000+00	\N
+187	1465	17	bimonthly	cancelled	1350	2026-09-13 12:01:05.000+00	\N	2026-10-31 23:59:00.000+00
+188	1506	3	bimonthly	paused	1485	2026-09-24 10:35:31.000+00	\N	\N
+189	1537	5	bimonthly	cancelled	1260	2026-10-02 08:01:18.000+00	\N	2026-10-31 23:59:00.000+00
+190	1540	1	monthly	paused	1665	2026-09-27 12:28:18.000+00	\N	\N
+191	1555	16	monthly	cancelled	1260	2026-10-19 12:10:55.000+00	\N	2026-10-31 23:59:00.000+00
+192	1565	4	monthly	active	1755	2026-10-21 20:31:43.000+00	2026-11-08 23:59:00.000+00	\N
+193	1581	3	monthly	active	1485	2026-10-07 16:35:16.000+00	2026-11-13 23:59:00.000+00	\N
+194	1582	13	bimonthly	active	1215	2026-10-27 20:10:04.000+00	2026-11-22 23:59:00.000+00	\N
+195	1587	13	monthly	active	1215	2026-10-21 18:57:22.000+00	2026-11-13 23:59:00.000+00	\N
+196	1653	4	monthly	active	1755	2026-10-28 14:01:21.000+00	2026-11-12 23:59:00.000+00	\N
 \.
