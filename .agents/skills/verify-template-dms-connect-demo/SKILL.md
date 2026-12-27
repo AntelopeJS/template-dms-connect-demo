@@ -9,7 +9,7 @@ CI and the merge queue run everything. You run the scoped command for each kind 
 
 ## Setup
 
-Once per checkout: Node from `.nvmrc` (24), pnpm from `packageManager` (10.33.0) through corepack, then:
+Once per checkout: Node from `.nvmrc` (24), pnpm from `packageManager` through corepack, then:
 
 ```sh
 pnpm install --frozen-lockfile
@@ -22,7 +22,7 @@ The Docker rows also need a running Docker daemon with Compose v2 (`docker compo
 | Change | Command |
 | --- | --- |
 | Backend source in `src/` | `pnpm run typecheck`, then `pnpm exec oxlint <files>` and `pnpm exec oxfmt --check <files>` |
-| A test in `src/` (`*.test.ts`) | `pnpm run build && node --test --test-concurrency=4 dist/<path>.test.js`, the compiled test next to the file you changed. The repo has no test yet |
+| A test in `src/` (`*.test.ts`) | `pnpm run build && node --test --test-concurrency=4 dist/<path>.test.js`, the compiled test next to the file you changed. `docker-start.test.ts` covers `docker/start.sh` and `sample-db.test.ts` covers `sample-db/01-shop.generated.sql` |
 | `antelope.config.ts`, `scripts/`, `sample-seed/*.mjs`, `sample-mongo/*.js` | `pnpm exec tsc -p tsconfig.config.json --noEmit`, then `pnpm exec oxlint <files>` and `pnpm exec oxfmt --check <files>` |
 | The sample data generator (`scripts/generate-sample-db.mjs`, `scripts/sample-db-*.mjs`) | `node scripts/generate-sample-db.mjs`, then `git diff --stat sample-db/`. The output is seeded, so an unchanged generator leaves `sample-db/01-shop.generated.sql` unchanged; commit the new file when you meant to change the data |
 | `compose.yaml`, `compose.host.yaml`, `Dockerfile`, `docker/`, `sample-db/`, `sample-mongo/`, `sample-seed/` | `docker compose config --quiet`, then `docker compose build <service>` for each service whose build context you changed (`dms`, `sample-db`, `sample-mongo`, `seed-*`). CI builds none of these images |
@@ -45,7 +45,7 @@ Read these jobs' results on the pull request. Rerun only the scoped command of a
 - `ci / checks` (`.github/workflows/ci.yml`, shared `ci-node.yml@v2`): `pnpm run checks` (typecheck, lint, format, knip, tests, size, suppressions, sync) on every tier.
 - `ci / Test .nvmrc` (same workflow, `test-job: true`): `pnpm test`, which builds and runs every `dist/**/*.test.js`, on every tier.
 - Windows legs: the nightly run of `ci.yml`, or a manual run with `nightly` set.
-- `verdict`: fails when `ci` or `renovate-sync` failed.
+- `verdict`: fails when `ci`, `renovate-sync` or `module-locks` failed or was cancelled, or when `ci` was skipped.
 
 ## Done
 
