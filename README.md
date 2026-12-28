@@ -123,6 +123,8 @@ docker compose exec -u node dms pnpm add <package>
 
 Without `-u node`, `docker compose exec` runs as root, and with Docker Engine the files it writes belong to root, which the DMS cannot then rewrite.
 
+The image holds its own copy of the scripts under `docker/`. After you edit them or the `Dockerfile`, run `docker compose up --build` to use the new version.
+
 `docker compose down -v` deletes every volume of the stack, not only `antelope`:
 
 - `antelope`: the build state and the uploaded files.
