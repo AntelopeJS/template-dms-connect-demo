@@ -1,3 +1,4 @@
+import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 
@@ -8,6 +9,16 @@ const SQL = resolve(
   "sample-db",
   "01-shop.generated.sql",
 );
+
+/** What the generator's `money` makes of a number of dollars, as it prints it. */
+export function generatedMoney(dollars: number): string {
+  const program = `import { money } from "./scripts/sample-db-catalog.mjs"; console.log(money(${String(dollars)}));`;
+  return execFileSync(
+    process.execPath,
+    ["--input-type=module", "--eval", program],
+    { cwd: resolve(__dirname, "..", ".."), encoding: "utf8" },
+  ).trim();
+}
 
 /** The rows of `table` in the generated sample database, each value as its COPY text. */
 export function sampleRows(table: string): Record<string, string>[] {
