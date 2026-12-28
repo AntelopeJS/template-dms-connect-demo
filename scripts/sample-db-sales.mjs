@@ -223,18 +223,20 @@ function drawBasket(products, customer, time) {
 }
 
 /**
- * Picks a coupon valid at `time`, or null.
+ * Picks a coupon valid at `time` for one of the products bought, or null.
  * @param {Coupon[]} coupons The catalog coupons, the welcome offer first.
+ * @param {OrderItem[]} items The lines of the order.
  * @param {number} time The time of the order.
  * @param {boolean} isNewCustomer Whether this is the buyer's first order.
  * @returns {Coupon | null} The coupon applied to the order.
  */
-function couponFor(coupons, time, isNewCustomer) {
+function couponFor(coupons, items, time, isNewCustomer) {
   const valid = coupons.filter(
     (coupon) =>
       coupon.starts_at <= time &&
       coupon.expires_at >= time &&
-      coupon.code !== "WELCOME10",
+      coupon.code !== "WELCOME10" &&
+      items.some((item) => coupon.covers(item.product)),
   );
   if (isNewCustomer && chance(0.3)) return coupons[0];
   if (valid.length > 0 && chance(0.38)) return pick(valid);
@@ -242,7 +244,7 @@ function couponFor(coupons, time, isNewCustomer) {
 }
 
 /**
- * Draws how far an order placed at `time` has come by the fixed clock.
+ * Draws how far an order placed at `time` has come by the fixed clock. A shipped order becomes delivered once its shipment arrives.
  * @param {number} time The time of the order.
  * @returns {OrderStatus} The order status.
  */
@@ -250,10 +252,9 @@ function orderStatus(time) {
   const age = (NOW - time) / DAY;
   if (chance(0.04)) return "cancelled";
   if (age > 20 && chance(0.037)) return "refunded";
-  if (age < 1.5) return chance(0.55) ? "pending" : "paid";
+  if (age < 2) return chance(0.55) ? "pending" : "paid";
   if (age < 4) return chance(0.3) ? "paid" : "shipped";
-  if (age < 8) return chance(0.45) ? "shipped" : "delivered";
-  return "delivered";
+  return "shipped";
 }
 
 /**
@@ -290,7 +291,7 @@ function buildPayment(order, paymentId) {
 }
 
 /**
- * Draws the shipment of an order that left the warehouse.
+ * Draws the shipment of an order that left the warehouse, at most 40 hours after it was placed.
  * @param {Order} order The order.
  * @param {number} shipmentId The id of the new shipment.
  * @returns {Shipment} The shipment.
@@ -313,17 +314,13 @@ function buildShipment(order, shipmentId) {
     status =
       late && shippedAt + transitDays * DAY < NOW ? "delayed" : "in_transit";
   }
-  if (order.status === "delivered" && deliveredAt === null) {
-    status = "delivered";
-    deliveredAt = Math.min(arrival, NOW);
-  }
   return {
     shipment_id: shipmentId,
     order_id: order.order_id,
     carrier,
     tracking_number: `${carrier.toUpperCase()}${String(int(10 ** 9, 10 ** 10 - 1))}`,
     status,
-    shipped_at: Math.min(shippedAt, NOW),
+    shipped_at: shippedAt,
     delivered_at: deliveredAt,
     delay_days: status === "in_transit" ? 0 : delayDays,
   };
@@ -358,9 +355,14 @@ function placeOrder(sales, catalog, time) {
   sales.orderItems.push(...items);
   const subtotal = money(items.reduce((sum, item) => sum + item.line_total, 0));
   const coupon =
-    channel === "retail" ? null : couponFor(catalog.coupons, time, isNew);
+    channel === "retail"
+      ? null
+      : couponFor(catalog.coupons, items, time, isNew);
+  const discounted = items
+    .filter((item) => coupon?.covers(item.product))
+    .reduce((sum, item) => sum + item.line_total, 0);
   const discount = coupon
-    ? money((subtotal * coupon.discount_percent) / 100)
+    ? money((discounted * coupon.discount_percent) / 100)
     : 0;
   if (coupon) coupon.times_redeemed += 1;
   const shipping = channel === "retail" || subtotal - discount >= 50 ? 0 : 5.95;
@@ -383,7 +385,7 @@ function placeOrder(sales, catalog, time) {
   sales.orders.push(order);
   customer.orders.push(order);
   sales.payments.push(buildPayment(order, sales.payments.length + 1));
-  if (status === "shipped" || status === "delivered" || status === "refunded") {
+  if (status === "shipped" || status === "refunded") {
     const shipment = buildShipment(order, sales.shipments.length + 1);
     sales.shipments.push(shipment);
     order.deliveredAt = shipment.delivered_at;

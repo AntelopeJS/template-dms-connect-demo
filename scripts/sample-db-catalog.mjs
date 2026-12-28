@@ -40,6 +40,7 @@ import { DAY } from "./sample-db-calendar.mjs";
  * @property {number} expires_at
  * @property {boolean} is_active
  * @property {number} times_redeemed Counted while the orders are placed.
+ * @property {(product: Product) => boolean} covers Whether the coupon discounts a product.
  */
 
 /**
@@ -51,11 +52,12 @@ import { DAY } from "./sample-db-calendar.mjs";
  */
 
 /**
- * Rounds an amount to whole cents.
+ * Rounds an amount to whole cents, half cents up. The 12 digits drop the binary error that puts 34.425 below its half cent.
  * @param {number} value The amount, in USD.
  * @returns {number} The rounded amount.
  */
-export const money = (value) => Math.round(value * 100) / 100;
+export const money = (value) =>
+  Math.round(Number((value * 100).toPrecision(12))) / 100;
 
 /** @type {Array<[name: string, description: string]>} */
 const categoryRows = [
@@ -240,6 +242,20 @@ const couponRows = [
   ],
 ];
 
+/** @type {Coupon["covers"]} */
+const isColdBrew = (product) => product.name.startsWith("Cold brew");
+
+/**
+ * The products that a coupon is limited to, by code. Any other coupon covers the whole basket.
+ * @type {Map<string, Coupon["covers"]>}
+ */
+const couponLimits = new Map([
+  ["SUMMER15", isColdBrew],
+  ["BEANS5", (product) => product.category_id === 1],
+  ["HOLIDAY25", (product) => product.isGift],
+  ["SUMMER26", isColdBrew],
+]);
+
 /**
  * Builds the categories, products and coupons, with no coupon redeemed and no product rated yet.
  * @returns {Catalog} The catalog.
@@ -293,6 +309,7 @@ export function buildCatalog() {
       expires_at: expires,
       is_active: active,
       times_redeemed: 0,
+      covers: couponLimits.get(code) ?? (() => true),
     }),
   );
   return { categories, products, coupons };
