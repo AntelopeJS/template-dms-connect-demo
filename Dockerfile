@@ -30,5 +30,6 @@ USER node
 RUN corepack install
 USER root
 ENV HOME=/home/node
-ENTRYPOINT ["sh", "docker/entrypoint.sh"]
-CMD ["sh", "docker/start.sh"]
+COPY --chmod=755 docker/ /opt/dms/
+ENTRYPOINT ["sh", "/opt/dms/entrypoint.sh"]
+CMD ["sh", "/opt/dms/start.sh"]
