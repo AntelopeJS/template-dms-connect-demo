@@ -17,6 +17,8 @@ services:
       - antelope:/app/.antelope
       - home:/home/node
     depends_on:
+      folders:
+        condition: service_completed_successfully
       mongo:
         condition: service_healthy
       sample-db:
@@ -33,6 +35,16 @@ services:
       seed-mariadb:
         condition: service_completed_successfully
         required: false
+
+  folders:
+    build: .
+    attach: false
+    restart: "no"
+    entrypoint: ["sh", "-c"]
+    command:
+      - mkdir -p .antelope node_modules && chown "$$(stat -c %u:%g .)" .antelope node_modules
+    volumes:
+      - .:/app
 
   mongo:
     image: mongo:9
