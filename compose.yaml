@@ -1,5 +1,3 @@
-name: dms-connect-demo
-
 services:
   dms:
     build: .
