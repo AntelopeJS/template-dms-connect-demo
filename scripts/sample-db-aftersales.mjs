@@ -3,7 +3,7 @@ import { money } from "./sample-db-catalog.mjs";
 import { agents } from "./sample-db-names.mjs";
 import { chance, int, pick, weighted } from "./sample-db-random.mjs";
 /** @import { Product } from "./sample-db-catalog.mjs" */
-/** @import { Customer, Order } from "./sample-db-sales.mjs" */
+/** @import { Customer, Order, Payment } from "./sample-db-sales.mjs" */
 
 /**
  * A `returns` row.
@@ -53,18 +53,48 @@ const reasons = [
   ["defective", 22],
 ];
 
-/** @type {Array<[string, number]>} */
+/**
+ * What a customer can write about when a ticket is opened.
+ * @typedef {object} Situation
+ * @property {Order} order
+ * @property {boolean} hasArrived Whether the order was delivered by then.
+ * @property {boolean} hasReturn Whether a return was requested by then.
+ * @property {boolean} hasSubscription Whether the customer had a subscription then.
+ */
+
+/**
+ * Tells whether an order that arrived holds a product.
+ * @param {Situation} situation The situation of the customer.
+ * @param {RegExp} name The names of the product.
+ * @returns {boolean} Whether the customer has the product.
+ */
+const owns = ({ order, hasArrived }, name) =>
+  hasArrived && order.items.some((item) => name.test(item.product.name));
+
+/** @type {Array<[subject: string, weight: number, fits: (situation: Situation) => boolean]>} */
 const subjects = [
-  ["Where is my order", 30],
-  ["Package arrived damaged", 10],
-  ["Wrong item received", 7],
-  ["Refund status", 12],
-  ["Machine will not heat water", 6],
-  ["Grinder is noisy", 4],
-  ["Change my subscription", 10],
-  ["Coupon code not working", 9],
-  ["Update my shipping address", 8],
-  ["Question about roast date", 4],
+  [
+    "Where is my order",
+    60,
+    ({ order, hasArrived }) => !hasArrived && order.status !== "cancelled",
+  ],
+  ["Package arrived damaged", 14, ({ hasArrived }) => hasArrived],
+  ["Wrong item received", 10, ({ hasArrived }) => hasArrived],
+  ["Refund status", 60, ({ hasReturn }) => hasReturn],
+  [
+    "Machine will not heat water",
+    40,
+    (situation) => owns(situation, /espresso machine|kettle/),
+  ],
+  ["Grinder is noisy", 30, (situation) => owns(situation, /grinder/)],
+  ["Change my subscription", 60, ({ hasSubscription }) => hasSubscription],
+  ["Coupon code not working", 9, ({ order }) => order.coupon_id === null],
+  ["Update my shipping address", 8, () => true],
+  [
+    "Question about roast date",
+    6,
+    ({ order }) => order.items.some((item) => item.product.isBeans),
+  ],
 ];
 
 /**
@@ -91,11 +121,12 @@ function returnStatus(isRefunded, age) {
 }
 
 /**
- * Draws the returns: every refunded order and a few delivered ones.
+ * Draws the returns: every refunded order and a few delivered ones. A refunded return refunds its order and its payment.
  * @param {Order[]} orders The orders, oldest first.
+ * @param {Payment[]} payments The payments of the orders.
  * @returns {OrderReturn[]} The returns.
  */
-export function buildReturns(orders) {
+export function buildReturns(orders, payments) {
   /** @type {OrderReturn[]} */
   const returns = [];
   for (const order of orders) {
@@ -107,11 +138,8 @@ export function buildReturns(orders) {
     if (created > NOW) continue;
     const status = returnStatus(isRefunded, (NOW - created) / DAY);
     const refund =
-      status === "rejected" || status === "requested"
-        ? 0
-        : isRefunded
-          ? order.total_amount
-          : money(order.total_amount * (chance(0.6) ? 1 : 0.5));
+      status === "rejected" || status === "requested" ? 0 : order.total_amount;
+    if (status === "refunded") order.status = "refunded";
     returns.push({
       return_id: returns.length + 1,
       order_id: order.order_id,
@@ -121,6 +149,13 @@ export function buildReturns(orders) {
       created_at: created,
     });
   }
+  const refunded = new Set(
+    returns
+      .filter((orderReturn) => orderReturn.status === "refunded")
+      .map((orderReturn) => orderReturn.order_id),
+  );
+  for (const payment of payments)
+    if (refunded.has(payment.order_id)) payment.status = "refunded";
   return returns;
 }
 
@@ -151,11 +186,13 @@ function ticketStatus(age) {
 }
 
 /**
- * Draws the support tickets, most often about refunded orders.
+ * Draws the support tickets, each about something its customer has. A refunded order gets one most often.
  * @param {Order[]} orders The orders, oldest first.
+ * @param {OrderReturn[]} returns The returns.
+ * @param {Subscription[]} subscriptions The subscriptions.
  * @returns {Ticket[]} The tickets.
  */
-export function buildTickets(orders) {
+export function buildTickets(orders, returns, subscriptions) {
   /** @type {Ticket[]} */
   const tickets = [];
   for (const order of orders) {
@@ -184,13 +221,33 @@ export function buildTickets(orders) {
       status === "open" && age < 2 && chance(0.5) ? null : pick(agents);
     const resolvedAt =
       status === "resolved" || status === "closed"
-        ? Math.min(created + int(2, 72) * 3_600_000, NOW)
+        ? created + int(2, Math.min(72, Math.floor(age * 24))) * 3_600_000
         : null;
+    const situation = {
+      order,
+      hasArrived: order.deliveredAt !== null && order.deliveredAt <= created,
+      hasReturn: returns.some(
+        (orderReturn) =>
+          orderReturn.order_id === order.order_id &&
+          orderReturn.created_at <= created,
+      ),
+      hasSubscription: subscriptions.some(
+        (subscription) =>
+          subscription.customer_id === order.customer_id &&
+          subscription.started_at <= created &&
+          (subscription.cancelled_at ?? NOW) > created,
+      ),
+    };
+    const subject = weighted(
+      subjects
+        .filter(([, , fits]) => fits(situation))
+        .map(([name, weight]) => [name, weight]),
+    );
     tickets.push({
       ticket_id: tickets.length + 1,
       customer_id: order.customer_id,
       order_id: order.order_id,
-      subject: weighted(subjects),
+      subject,
       priority,
       status,
       assignee,
@@ -224,16 +281,15 @@ export function buildSubscriptions(customers, products) {
       ["bimonthly", 25],
       ["quarterly", 20],
     ]);
-    const status = weighted([
+    const outcome = weighted([
       ["active", 62],
       ["paused", 14],
       ["cancelled", 24],
     ]);
     const period = plan === "monthly" ? 30 : plan === "bimonthly" ? 60 : 90;
-    const cancelledAt =
-      status === "cancelled"
-        ? Math.min(startedAt + int(1, 6) * period * DAY, NOW)
-        : null;
+    const end = startedAt + int(1, 6) * period * DAY;
+    const status = outcome === "cancelled" && end > NOW ? "active" : outcome;
+    const cancelledAt = status === "cancelled" ? end : null;
     subscriptions.push({
       subscription_id: subscriptions.length + 1,
       customer_id: customer.customer_id,

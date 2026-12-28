@@ -22,11 +22,11 @@ const target = fileURLToPath(
 
 const catalog = buildCatalog();
 const sales = buildSales(catalog);
-const returns = buildReturns(sales.orders);
+const returns = buildReturns(sales.orders, sales.payments);
 const reviews = buildReviews(sales.orders);
 rateProducts(catalog.products, reviews);
-const tickets = buildTickets(sales.orders);
 const subscriptions = buildSubscriptions(sales.customers, catalog.products);
+const tickets = buildTickets(sales.orders, returns, subscriptions);
 
 writeFileSync(
   target,
