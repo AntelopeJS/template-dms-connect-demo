@@ -28,8 +28,11 @@ process.on("SIGTERM", () =>
   }, 500),
 );
 if (name === "backend") {
-  require("node:http").createServer((_, response) => response.end()).listen(5010, "127.0.0.1");
-  fs.writeFileSync(".antelope/dev.json", "{}");
+  const server = require("node:http").createServer((_, response) => response.end());
+  server.listen(0, "127.0.0.1", () => {
+    const endpoints = [{ port: server.address().port }];
+    fs.writeFileSync(".antelope/dev.json", JSON.stringify({ servers: { api: { endpoints } } }));
+  });
 }
 fs.writeFileSync(name + ".started", "");
 setInterval(() => {
@@ -64,9 +67,13 @@ export class StartScript {
     this.#exit = once(this.#process, "exit");
   }
 
-  /** Resolves once both the backend and the dashboard run. */
+  /** Resolves once both the backend and the dashboard run, and rejects when the script ends first. */
   async started(): Promise<void> {
-    while (!this.#has("dashboard.started")) await sleep(POLL_MS);
+    while (!this.#has("dashboard.started")) {
+      if (this.#process.exitCode !== null || this.#process.signalCode !== null)
+        throw new Error("start.sh ended before the dashboard started");
+      await sleep(POLL_MS);
+    }
   }
 
   /** Makes a running service exit with an error. */

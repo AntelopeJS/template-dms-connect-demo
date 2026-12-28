@@ -21,7 +21,7 @@ trap 'stop 0' INT TERM
 backend=$!
 
 backend_ready() {
-  node -e 'fetch("http://127.0.0.1:5010/").then((r) => process.exit(r.status === 503 ? 1 : 0), () => process.exit(1))'
+  node -e 'const [{ port }] = require("./.antelope/dev.json").servers.api.endpoints; fetch(`http://127.0.0.1:${port}/`).then((r) => process.exit(r.status === 503 ? 1 : 0), () => process.exit(1))'
 }
 
 until [ -f .antelope/dev.json ] && backend_ready; do
