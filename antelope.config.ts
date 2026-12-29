@@ -34,9 +34,6 @@ export default defineConfig({
         auth: {
           jwtSecret: "dev",
         },
-        frontend: {
-          bootstrapSecret: "",
-        },
       },
     },
     "dms-assistant": {
@@ -57,7 +54,6 @@ export default defineConfig({
         version: "1.11.0",
       },
       config: {
-        url: "mongodb://localhost:27017",
         database: "dms_connect_demo",
       },
     },
@@ -97,7 +93,6 @@ export default defineConfig({
       config: {
         storagePath: ".antelope/file-storage",
         baseUrl: "${@api.API_PUBLIC_BASE_URL}",
-        defaultVisibility: "private",
         stagingExpiration: 24 * 60 * 60,
       },
     },

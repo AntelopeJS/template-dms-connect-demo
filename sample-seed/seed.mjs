@@ -2,20 +2,17 @@ import { readFile } from "node:fs/promises";
 import pg from "pg";
 import { MongoClient } from "mongodb";
 import mysql from "mysql2/promise";
-import rethinkdb from "rethinkdb";
+import r from "rethinkdb";
 
 const target = process.argv[2];
 const database = "shop";
 const batchSize = 1000;
 
-const integerTypes = new Set([20, 21, 23]);
-
-pg.types.setTypeParser(20, Number);
 pg.types.setTypeParser(1700, Number);
 
 /**
- * @typedef {{ rows: Record<string, unknown>[], primaryKey: string[], integerKeys: string[] }} ShopTable
- * The rows of a table, its primary key columns, and its integer columns whose name ends in `_id`.
+ * @typedef {{ rows: Record<string, unknown>[], primaryKey: string }} ShopTable
+ * The rows of a table and its primary key column.
  */
 
 /**
@@ -32,25 +29,15 @@ async function readShop(client) {
     const { rows: keys } = await client.query(
       `SELECT a.attname AS column_name
        FROM pg_index i
-       JOIN pg_attribute a ON a.attrelid = i.indrelid AND a.attnum = ANY (i.indkey)
-       WHERE i.indrelid = $1::regclass AND i.indisprimary
-       ORDER BY array_position(i.indkey, a.attnum)`,
+       JOIN pg_attribute a ON a.attrelid = i.indrelid AND a.attnum = i.indkey[0]
+       WHERE i.indrelid = $1::regclass AND i.indisprimary`,
       [`public.${name}`],
     );
-    const primaryKey = keys.map((key) => String(key.column_name));
-    const { rows, fields } = await client.query(
-      `SELECT * FROM public.${name} ORDER BY ${primaryKey.join(", ")}`,
+    const primaryKey = String(keys[0].column_name);
+    const { rows } = await client.query(
+      `SELECT * FROM public.${name} ORDER BY ${primaryKey}`,
     );
-    result.set(name, {
-      rows,
-      primaryKey,
-      integerKeys: fields
-        .filter(
-          (field) =>
-            field.name.endsWith("_id") && integerTypes.has(field.dataTypeID),
-        )
-        .map((field) => field.name),
-    });
+    result.set(name, { rows, primaryKey });
   }
   return result;
 }
@@ -82,16 +69,15 @@ async function seedMongo(shop) {
 }
 
 /**
- * Rewrites the integer key columns of a row as strings, the way RethinkDB stores ids.
- * @param {object} row A row read from PostgreSQL.
- * @param {string[]} integerKeys The integer columns of the row's table whose name ends in `_id`.
- * @returns {object} The row with each of those columns as a string, and null kept as null.
+ * Rewrites the key columns of a row as strings, the way RethinkDB stores ids.
+ * @param {Record<string, unknown>} row A row read from PostgreSQL.
+ * @returns {object} The row with each `_id` column as a string, and null kept as null.
  */
-function withStringKeys(row, integerKeys) {
+function withStringKeys(row) {
   return Object.fromEntries(
     Object.entries(row).map(([column, value]) => [
       column,
-      integerKeys.includes(column) && value !== null ? String(value) : value,
+      column.endsWith("_id") && value !== null ? String(value) : value,
     ]),
   );
 }
@@ -102,7 +88,6 @@ function withStringKeys(row, integerKeys) {
  * @param {Map<string, ShopTable>} shop The tables read from PostgreSQL.
  */
 async function seedRethink(shop) {
-  const r = rethinkdb;
   const connection = await r.connect({
     host: process.env.TARGET_HOST,
     port: 28015,
@@ -120,21 +105,19 @@ async function seedRethink(shop) {
       await r.dbCreate(database).run(connection);
     const tables = await r.db(database).tableList().run(connection);
     await Promise.all(
-      [...shop].map(async ([name, { rows, primaryKey, integerKeys }]) => {
-        const options =
-          primaryKey.length === 1 ? { primaryKey: primaryKey[0] } : {};
+      [...shop].map(async ([name, { rows, primaryKey }]) => {
         if (!tables.includes(name))
-          await r.db(database).tableCreate(name, options).run(connection);
+          await r
+            .db(database)
+            .tableCreate(name, { primaryKey })
+            .run(connection);
         for (let i = 0; i < rows.length; i += batchSize)
           await r
             .db(database)
             .table(name)
-            .insert(
-              rows
-                .slice(i, i + batchSize)
-                .map((row) => withStringKeys(row, integerKeys)),
-              { conflict: "replace" },
-            )
+            .insert(rows.slice(i, i + batchSize).map(withStringKeys), {
+              conflict: "replace",
+            })
             .run(connection);
         console.log(`rethinkdb: ${name} ${rows.length}`);
       }),
@@ -204,7 +187,9 @@ if (!Object.hasOwn(seeders, target))
     `Unknown target "${target}". Use ${Object.keys(seeders).join(", ")}.`,
   );
 
-const source = new pg.Client({ connectionString: process.env.PG_URL });
+const source = new pg.Client({
+  connectionString: "postgres://shop:shop@sample-db:5432/shop",
+});
 await source.connect();
 const shop = await readShop(source);
 await source.end();

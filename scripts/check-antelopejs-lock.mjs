@@ -22,8 +22,6 @@ for (const entry of Array.from(entries).sort((a, b) => a.localeCompare(b))) {
   }).trim();
   if (latest !== version) {
     stale.push(`${name}: lockfile ${version}, npm latest ${latest}`);
-  } else if (process.argv.includes("--list")) {
-    console.log(entry);
   }
 }
 

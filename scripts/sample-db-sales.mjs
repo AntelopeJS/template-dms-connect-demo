@@ -1,5 +1,4 @@
 import { DAY, NOW, orderTimes } from "./sample-db-calendar.mjs";
-import { money } from "./sample-db-catalog.mjs";
 import { firstNames, lastNames } from "./sample-db-names.mjs";
 import { chance, int, pick, weighted } from "./sample-db-random.mjs";
 /** @import { Catalog, Coupon, Product } from "./sample-db-catalog.mjs" */
@@ -115,9 +114,9 @@ const paymentStatuses = {
 };
 
 /**
- * Creates a customer who signs up shortly before `time`.
+ * Creates a customer who signs up `signupLead` before `time`.
  * @param {Customer[]} customers The customers so far, which the new one joins.
- * @param {number} time The time of the customer's first order.
+ * @param {number} time The reference time (signup date when `signupLead` is 0, or the first order time).
  * @param {number} signupLead How long before `time` the customer signs up.
  * @returns {Customer} The new customer.
  */
@@ -145,7 +144,7 @@ function newCustomer(customers, time, signupLead) {
 }
 
 /**
- * Picks who places an order at `time`: mostly a repeat buyer once the shop has some, otherwise a new customer.
+ * Picks who places an order at `time`: a repeat buyer 46% of the time once the shop has some, otherwise a new customer.
  * @param {Customer[]} customers The customers so far.
  * @param {number} time The time of the order.
  * @returns {Customer} The buyer.
@@ -196,11 +195,10 @@ function drawBasket(products, customer, time) {
     [4, 8],
   ]);
   /** @type {Array<[Product, number]>} */
-  const entries = [];
-  for (const product of products) {
-    const weight = productWeight(product, time);
-    if (weight > 0) entries.push([product, weight]);
-  }
+  const entries = products.map((product) => [
+    product,
+    productWeight(product, time),
+  ]);
   /** @type {Set<Product>} */
   const chosen = new Set();
   /** @type {Array<[Product, number]>} */
@@ -348,12 +346,12 @@ function placeOrder(sales, catalog, time) {
       product_id: product.product_id,
       quantity,
       unit_price: product.unit_price,
-      line_total: money(quantity * product.unit_price),
+      line_total: quantity * product.unit_price,
       product,
     }),
   );
   sales.orderItems.push(...items);
-  const subtotal = money(items.reduce((sum, item) => sum + item.line_total, 0));
+  const subtotal = items.reduce((sum, item) => sum + item.line_total, 0);
   const coupon =
     channel === "retail"
       ? null
@@ -362,10 +360,11 @@ function placeOrder(sales, catalog, time) {
     .filter((item) => coupon?.covers(item.product))
     .reduce((sum, item) => sum + item.line_total, 0);
   const discount = coupon
-    ? money((discounted * coupon.discount_percent) / 100)
+    ? Math.round((discounted * coupon.discount_percent) / 100)
     : 0;
   if (coupon) coupon.times_redeemed += 1;
-  const shipping = channel === "retail" || subtotal - discount >= 50 ? 0 : 5.95;
+  const shipping =
+    channel === "retail" || subtotal - discount >= 5000 ? 0 : 595;
   const status = orderStatus(time);
   /** @type {Order} */
   const order = {
@@ -377,7 +376,7 @@ function placeOrder(sales, catalog, time) {
     subtotal_amount: subtotal,
     discount_amount: discount,
     shipping_amount: shipping,
-    total_amount: money(subtotal - discount + shipping),
+    total_amount: subtotal - discount + shipping,
     created_at: time,
     items,
     deliveredAt: null,

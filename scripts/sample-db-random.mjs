@@ -1,26 +1,17 @@
-const SEED = 20261031;
+let state = 20261031;
 
 /**
- * Builds a seeded pseudo-random generator (mulberry32).
- * @param {number} seed The seed.
- * @returns {() => number} A function returning numbers in [0, 1).
+ * Draws the next number in [0, 1) from the seeded stream (mulberry32).
+ * Each draw advances the stream, so the tables repeat only when they are drawn in the same order.
+ * @returns {number} A number in [0, 1).
  */
-function createRandom(seed) {
-  let state = seed >>> 0;
-  return () => {
-    state = (state + 0x6d2b79f5) >>> 0;
-    let t = state;
-    t = Math.imul(t ^ (t >>> 15), t | 1);
-    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
+function random() {
+  state = (state + 0x6d2b79f5) >>> 0;
+  let t = state;
+  t = Math.imul(t ^ (t >>> 15), t | 1);
+  t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+  return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
 }
-
-/**
- * The one seeded stream every sample table draws from, returning numbers in [0, 1).
- * Each draw advances it, so the tables repeat only when they are drawn in the same order.
- */
-export const random = createRandom(SEED);
 
 /**
  * Draws a whole number.

@@ -1,4 +1,3 @@
-/** First names that customer names are drawn from. */
 export const firstNames = [
   "Emma",
   "Liam",
@@ -42,7 +41,6 @@ export const firstNames = [
   "Victor",
 ];
 
-/** Last names that customer names are drawn from. */
 export const lastNames = [
   "Smith",
   "Johnson",

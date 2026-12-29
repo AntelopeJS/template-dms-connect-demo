@@ -21,9 +21,7 @@ RUN apt-get update \
     fonts-liberation \
   && rm -rf /var/lib/apt/lists/*
 ENV COREPACK_ENABLE_DOWNLOAD_PROMPT=0
-RUN corepack enable \
-  && mkdir -p /app/node_modules /app/.antelope \
-  && chown -R node:node /app /home/node
+RUN corepack enable
 WORKDIR /app
 COPY package.json ./
 USER node
