@@ -1,5 +1,5 @@
 import { DAY, NOW } from "./sample-db-calendar.mjs";
-import { chance, int, pick, random, weighted } from "./sample-db-random.mjs";
+import { chance, int, pick, weighted } from "./sample-db-random.mjs";
 /** @import { Product } from "./sample-db-catalog.mjs" */
 /** @import { Order } from "./sample-db-sales.mjs" */
 
@@ -124,13 +124,12 @@ export function buildReviews(orders) {
   /** @type {Set<string>} */
   const reviewed = new Set();
   for (const order of orders) {
-    if (order.status !== "delivered") continue;
+    if (order.status !== "delivered" || order.deliveredAt === null) continue;
     const customerId = order.customer_id;
     for (const item of order.items) {
       const key = `${customerId}:${item.product_id}`;
       if (reviewed.has(key) || !chance(0.26)) continue;
-      const created =
-        (order.deliveredAt ?? order.created_at + 5 * DAY) + int(2, 25) * DAY;
+      const created = order.deliveredAt + int(2, 25) * DAY;
       if (created > NOW) continue;
       reviewed.add(key);
       const { bias } = item.product;
@@ -142,7 +141,7 @@ export function buildReviews(orders) {
         [1, 4],
       ]);
       const rating = clampRating(
-        base + (random() < Math.abs(bias) ? Math.sign(bias) : 0),
+        base + (chance(Math.abs(bias)) ? Math.sign(bias) : 0),
       );
       reviews.push({
         review_id: reviews.length + 1,

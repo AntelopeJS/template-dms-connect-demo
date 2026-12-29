@@ -1,5 +1,5 @@
-/** @import { Catalog, Category, Coupon, Product } from "./sample-db-catalog.mjs" */
-/** @import { Customer, Order, OrderItem, Payment, Sales, Shipment } from "./sample-db-sales.mjs" */
+/** @import { Catalog } from "./sample-db-catalog.mjs" */
+/** @import { Sales } from "./sample-db-sales.mjs" */
 /** @import { OrderReturn, Subscription, Ticket } from "./sample-db-aftersales.mjs" */
 /** @import { Review } from "./sample-db-reviews.mjs" */
 
@@ -19,47 +19,47 @@
  * @typedef {(value: Value) => string} Format
  */
 
-/**
- * One COPY column: the row field it reads and the format of its SQL type.
- * @template Row
- * @typedef {{ [Name in keyof Row & string]: [Name, Format<Row[Name]>] }[keyof Row & string]} Column
- */
-
 const NULL = "\\N";
 
-/**
- * Renders a `timestamptz` value.
- * @type {Format<number | null>}
- */
-const asTimestamp = (time) =>
-  time === null
-    ? NULL
-    : new Date(time).toISOString().replace("T", " ").replace("Z", "+00");
+/** @param {unknown} value @returns {value is number} */
+const isNumber = (value) => typeof value === "number";
 
-/**
- * Renders a `boolean` value.
- * @type {Format<boolean>}
- */
-const asBoolean = (value) => (value ? "t" : "f");
+/** @param {unknown} value @returns {value is string} */
+const isString = (value) => typeof value === "string";
+
+/** @param {unknown} value @returns {value is boolean} */
+const isBoolean = (value) => typeof value === "boolean";
+
+/** @type {Format<unknown>} */
+const asTimestamp = (time) => {
+  if (time === null) return NULL;
+  if (!isNumber(time)) throw new Error("Expected timestamp number");
+  return new Date(time).toISOString().replace("T", " ").replace("Z", "+00");
+};
+
+/** @type {Format<unknown>} */
+const asBoolean = (value) => {
+  if (!isBoolean(value)) throw new Error("Expected boolean");
+  return value ? "t" : "f";
+};
 
 /**
  * Renders an `integer`, `smallint` or `numeric` value.
- * @type {Format<number | null>}
+ * @type {Format<unknown>}
  */
-const asNumber = (value) => (value === null ? NULL : String(value));
-
-/**
- * Renders a USD amount as an `integer` count of cents, its ISO 4217 minor unit.
- * @type {Format<number>}
- */
-const asCents = (dollars) => String(Math.round(dollars * 100));
+const asNumber = (value) => {
+  if (value === null) return NULL;
+  if (!isNumber(value)) throw new Error("Expected number");
+  return String(value);
+};
 
 /**
  * Renders a `text` value, refusing the characters COPY reads as delimiters or escapes.
- * @type {Format<string | null>}
+ * @type {Format<unknown>}
  */
 const asText = (value) => {
   if (value === null) return NULL;
+  if (!isString(value)) throw new Error("Expected string");
   if (/[\t\n\\]/.test(value)) throw new Error(`Unsafe COPY value: ${value}`);
   return value;
 };
@@ -231,155 +231,62 @@ COMMENT ON COLUMN subscriptions.price_per_delivery IS 'Price per delivery (USD)'
 COMMENT ON COLUMN coupons.discount_percent IS 'Discount (percent)';
 `;
 
-/** @type {Array<Column<Category>>} */
-const categoryColumns = [
-  ["category_id", asNumber],
-  ["name", asText],
-  ["description", asText],
-];
+/** @type {Record<string, Format<unknown>>} */
+const formats = {
+  boolean: asBoolean,
+  timestamptz: asTimestamp,
+  text: asText,
+  char: asText,
+  integer: asNumber,
+  smallint: asNumber,
+  numeric: asNumber,
+};
 
-/** @type {Array<Column<Customer>>} */
-const customerColumns = [
-  ["customer_id", asNumber],
-  ["email", asText],
-  ["full_name", asText],
-  ["country", asText],
-  ["segment", asText],
-  ["created_at", asTimestamp],
-];
+/**
+ * Extracts each table's `(columnName, formatter)` pairs from `ddl`.
+ * @returns {Map<string, Array<[string, Format<unknown>]>>} Columns by table name.
+ */
+function parseTableColumns() {
+  /** @type {Map<string, Array<[string, Format<unknown>]>>} */
+  const tables = new Map();
+  for (const [, table, body] of ddl.matchAll(
+    /^CREATE TABLE (\w+) \(\n([\s\S]*?)\n\);$/gm,
+  )) {
+    /** @type {Array<[string, Format<unknown>]>} */
+    const columns = [];
+    for (const line of body.split("\n")) {
+      const match = /^\s+(\w+)\s+(\w+)/.exec(line);
+      if (!match) throw new Error(`Cannot parse DDL line: ${line}`);
+      const [, name, type] = match;
+      const format = formats[type];
+      if (!format)
+        throw new Error(`Unsupported SQL type ${type} for ${table}.${name}`);
+      columns.push([name, format]);
+    }
+    tables.set(table, columns);
+  }
+  return tables;
+}
 
-/** @type {Array<Column<Product>>} */
-const productColumns = [
-  ["product_id", asNumber],
-  ["category_id", asNumber],
-  ["sku", asText],
-  ["name", asText],
-  ["unit_price", asCents],
-  ["unit_cost", asCents],
-  ["stock_quantity", asNumber],
-  ["reorder_level", asNumber],
-  ["rating_avg", asNumber],
-  ["is_active", asBoolean],
-  ["created_at", asTimestamp],
-];
-
-/** @type {Array<Column<Coupon>>} */
-const couponColumns = [
-  ["coupon_id", asNumber],
-  ["code", asText],
-  ["description", asText],
-  ["discount_percent", asNumber],
-  ["starts_at", asTimestamp],
-  ["expires_at", asTimestamp],
-  ["is_active", asBoolean],
-  ["times_redeemed", asNumber],
-];
-
-/** @type {Array<Column<Order>>} */
-const orderColumns = [
-  ["order_id", asNumber],
-  ["customer_id", asNumber],
-  ["coupon_id", asNumber],
-  ["status", asText],
-  ["channel", asText],
-  ["subtotal_amount", asCents],
-  ["discount_amount", asCents],
-  ["shipping_amount", asCents],
-  ["total_amount", asCents],
-  ["created_at", asTimestamp],
-];
-
-/** @type {Array<Column<OrderItem>>} */
-const orderItemColumns = [
-  ["order_item_id", asNumber],
-  ["order_id", asNumber],
-  ["product_id", asNumber],
-  ["quantity", asNumber],
-  ["unit_price", asCents],
-  ["line_total", asCents],
-];
-
-/** @type {Array<Column<Payment>>} */
-const paymentColumns = [
-  ["payment_id", asNumber],
-  ["order_id", asNumber],
-  ["method", asText],
-  ["status", asText],
-  ["amount", asCents],
-  ["paid_at", asTimestamp],
-  ["created_at", asTimestamp],
-];
-
-/** @type {Array<Column<Shipment>>} */
-const shipmentColumns = [
-  ["shipment_id", asNumber],
-  ["order_id", asNumber],
-  ["carrier", asText],
-  ["tracking_number", asText],
-  ["status", asText],
-  ["shipped_at", asTimestamp],
-  ["delivered_at", asTimestamp],
-  ["delay_days", asNumber],
-];
-
-/** @type {Array<Column<OrderReturn>>} */
-const returnColumns = [
-  ["return_id", asNumber],
-  ["order_id", asNumber],
-  ["reason", asText],
-  ["status", asText],
-  ["refund_amount", asCents],
-  ["created_at", asTimestamp],
-];
-
-/** @type {Array<Column<Review>>} */
-const reviewColumns = [
-  ["review_id", asNumber],
-  ["product_id", asNumber],
-  ["customer_id", asNumber],
-  ["rating", asNumber],
-  ["title", asText],
-  ["body", asText],
-  ["created_at", asTimestamp],
-];
-
-/** @type {Array<Column<Ticket>>} */
-const ticketColumns = [
-  ["ticket_id", asNumber],
-  ["customer_id", asNumber],
-  ["order_id", asNumber],
-  ["subject", asText],
-  ["priority", asText],
-  ["status", asText],
-  ["assignee", asText],
-  ["created_at", asTimestamp],
-  ["resolved_at", asTimestamp],
-];
-
-/** @type {Array<Column<Subscription>>} */
-const subscriptionColumns = [
-  ["subscription_id", asNumber],
-  ["customer_id", asNumber],
-  ["product_id", asNumber],
-  ["plan", asText],
-  ["status", asText],
-  ["price_per_delivery", asCents],
-  ["started_at", asTimestamp],
-  ["next_delivery_at", asTimestamp],
-  ["cancelled_at", asTimestamp],
-];
+const tableColumns = parseTableColumns();
 
 /**
  * Renders one table as a COPY block.
- * @template Row
  * @param {string} table The table name.
- * @param {Row[]} rows The rows.
- * @param {Array<Column<Row>>} columns The columns, in order.
+ * @param {Array<Record<string, unknown>>} rows The rows.
  * @returns {string} The COPY statement with its data.
  */
-function copyBlock(table, rows, columns) {
+function copyBlock(table, rows) {
+  const columns = tableColumns.get(table);
+  if (!columns) throw new Error(`Unknown table: ${table}`);
   const lines = rows.map((row) =>
-    columns.map(([name, format]) => format(row[name])).join("\t"),
+    columns
+      .map(([name, format]) => {
+        if (!Object.hasOwn(row, name))
+          throw new Error(`Missing column ${table}.${name}`);
+        return format(row[name]);
+      })
+      .join("\t"),
   );
   const names = columns.map(([name]) => name);
   return `COPY ${table} (${names.join(", ")}) FROM stdin;\n${lines.join("\n")}\n\\.\n`;
@@ -392,18 +299,18 @@ function copyBlock(table, rows, columns) {
  */
 export function renderSql(shop) {
   const body = [
-    copyBlock("categories", shop.categories, categoryColumns),
-    copyBlock("customers", shop.customers, customerColumns),
-    copyBlock("products", shop.products, productColumns),
-    copyBlock("coupons", shop.coupons, couponColumns),
-    copyBlock("orders", shop.orders, orderColumns),
-    copyBlock("order_items", shop.orderItems, orderItemColumns),
-    copyBlock("payments", shop.payments, paymentColumns),
-    copyBlock("shipments", shop.shipments, shipmentColumns),
-    copyBlock("returns", shop.returns, returnColumns),
-    copyBlock("reviews", shop.reviews, reviewColumns),
-    copyBlock("support_tickets", shop.tickets, ticketColumns),
-    copyBlock("subscriptions", shop.subscriptions, subscriptionColumns),
+    copyBlock("categories", shop.categories),
+    copyBlock("customers", shop.customers),
+    copyBlock("products", shop.products),
+    copyBlock("coupons", shop.coupons),
+    copyBlock("orders", shop.orders),
+    copyBlock("order_items", shop.orderItems),
+    copyBlock("payments", shop.payments),
+    copyBlock("shipments", shop.shipments),
+    copyBlock("returns", shop.returns),
+    copyBlock("reviews", shop.reviews),
+    copyBlock("support_tickets", shop.tickets),
+    copyBlock("subscriptions", shop.subscriptions),
   ].join("\n");
   return `${ddl}\n${body}`;
 }

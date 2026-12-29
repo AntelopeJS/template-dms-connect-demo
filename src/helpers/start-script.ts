@@ -1,7 +1,6 @@
 import { type ChildProcess, spawn } from "node:child_process";
 import { once } from "node:events";
 import {
-  copyFileSync,
   existsSync,
   mkdirSync,
   mkdtempSync,
@@ -52,10 +51,9 @@ export class StartScript {
     const bin = join(this.#folder, "node_modules", ".bin");
     mkdirSync(bin, { recursive: true });
     mkdirSync(join(this.#folder, ".antelope"));
-    copyFileSync(SCRIPT, join(this.#folder, "start.sh"));
     writeFileSync(join(bin, "pnpm"), PNPM, { mode: EXECUTABLE });
     writeFileSync(join(bin, "ajs"), AJS, { mode: EXECUTABLE });
-    this.#process = spawn("sh", ["start.sh"], {
+    this.#process = spawn("sh", [SCRIPT], {
       cwd: this.#folder,
       detached: true,
       env: {

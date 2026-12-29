@@ -59,7 +59,6 @@ services:
     build: sample-db
     attach: false
     environment:
-      POSTGRES_DB: shop
       POSTGRES_USER: shop
       POSTGRES_PASSWORD: shop
     volumes:
@@ -100,10 +99,8 @@ services:
     profiles: [mongodb]
     build: sample-seed
     attach: false
-    restart: "no"
     command: ["mongodb"]
     environment:
-      PG_URL: postgres://shop:shop@sample-db:5432/shop
       TARGET_URL: mongodb://root:root@sample-mongodb:27017/?authSource=admin
     depends_on:
       sample-db:
@@ -115,7 +112,6 @@ services:
     profiles: [rethinkdb]
     image: rethinkdb:2.4
     attach: false
-    command: rethinkdb --bind all
     volumes:
       - sample-rethinkdb:/data
     healthcheck:
@@ -127,10 +123,8 @@ services:
     profiles: [rethinkdb]
     build: sample-seed
     attach: false
-    restart: "no"
     command: ["rethinkdb"]
     environment:
-      PG_URL: postgres://shop:shop@sample-db:5432/shop
       TARGET_HOST: sample-rethinkdb
     depends_on:
       sample-db:
@@ -166,10 +160,8 @@ services:
     profiles: [mysql]
     build: sample-seed
     attach: false
-    restart: "no"
     command: ["mysql"]
     environment:
-      PG_URL: postgres://shop:shop@sample-db:5432/shop
       TARGET_URL: mysql://root:root@sample-mysql:3306/shop
     depends_on:
       sample-db:
@@ -195,10 +187,8 @@ services:
     profiles: [mariadb]
     build: sample-seed
     attach: false
-    restart: "no"
     command: ["mariadb"]
     environment:
-      PG_URL: postgres://shop:shop@sample-db:5432/shop
       TARGET_URL: mysql://root:root@sample-mariadb:3306/shop
     depends_on:
       sample-db:

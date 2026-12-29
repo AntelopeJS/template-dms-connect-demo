@@ -1,6 +1,4 @@
-#!/usr/bin/env node
 import { writeFileSync } from "node:fs";
-import { fileURLToPath } from "node:url";
 import { buildCatalog } from "./sample-db-catalog.mjs";
 import { buildSales } from "./sample-db-sales.mjs";
 import { renderSql } from "./sample-db-sql.mjs";
@@ -16,9 +14,7 @@ import {
  * The output is deterministic: a fixed seed, a fixed clock and no network access.
  * Run `node scripts/generate-sample-db.mjs` after changing it or a `scripts/sample-db-*.mjs` module, and commit the result.
  */
-const target = fileURLToPath(
-  new URL("../sample-db/01-shop.generated.sql", import.meta.url),
-);
+const target = new URL("../sample-db/01-shop.generated.sql", import.meta.url);
 
 const catalog = buildCatalog();
 const sales = buildSales(catalog);

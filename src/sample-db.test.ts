@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { it } from "node:test";
-import { generatedMoney, sampleRows } from "./helpers/sample-db";
+import { generatedSql, sampleRows, sampleSql } from "./helpers/sample-db";
 
 void it("marks an order delivered once its shipment arrived, so a status drawn from the order's age alone contradicts the shipment", () => {
   const shipped = new Set(
@@ -52,21 +52,23 @@ void it("refunds the payment and the order of each refunded return, so a return 
   );
 });
 
+const couponLimits = new Map<string, (item: (typeof items)[number]) => boolean>(
+  [
+    ["BEANS5", (item) => item.category === "1"],
+    ["HOLIDAY25", (item) => item.category === "6"],
+    ["SUMMER15", (item) => item.name.startsWith("Cold brew")],
+    ["SUMMER26", (item) => item.name.startsWith("Cold brew")],
+  ],
+);
+
 void it("discounts only the products a coupon names, so a discount on the whole basket differs", () => {
-  const coldBrew = (item: (typeof items)[number]) =>
-    item.name.startsWith("Cold brew");
-  const limits = new Map([
-    ["BEANS5", (item: (typeof items)[number]) => item.category === "1"],
-    ["HOLIDAY25", (item: (typeof items)[number]) => item.category === "6"],
-    ["SUMMER15", coldBrew],
-    ["SUMMER26", coldBrew],
-  ]);
   for (const coupon of sampleRows("coupons")) {
-    const covers = limits.get(coupon.code) ?? (() => true);
+    const covers = couponLimits.get(coupon.code) ?? (() => true);
     const discounted = orders.filter(
       (order) => order.coupon_id === coupon.coupon_id,
     );
-    if (limits.has(coupon.code)) assert.ok(discounted.length > 0, coupon.code);
+    if (couponLimits.has(coupon.code))
+      assert.ok(discounted.length > 0, coupon.code);
     for (const order of discounted) {
       const covered = items
         .filter((item) => item.order_id === order.order_id && covers(item))
@@ -81,8 +83,28 @@ void it("discounts only the products a coupon names, so a discount on the whole 
   }
 });
 
-void it("rounds a half cent up, so a rounding of the binary fraction turns 15% of $229.50 into $34.42", () => {
-  assert.equal(generatedMoney((229.5 * 15) / 100), "34.43");
+void it("rounds a half cent up in integer cents, so binary dollar rounding cannot drop 0.5 cents", () => {
+  const coupons = new Map(
+    sampleRows("coupons").map((coupon) => [coupon.coupon_id, coupon]),
+  );
+  let halfCentCount = 0;
+  for (const order of orders) {
+    const coupon = coupons.get(order.coupon_id);
+    if (!coupon) continue;
+    const covers = couponLimits.get(coupon.code) ?? (() => true);
+    const covered = items
+      .filter((item) => item.order_id === order.order_id && covers(item))
+      .reduce((sum, item) => sum + item.line_total, 0);
+    const percent = Number(coupon.discount_percent);
+    if ((covered * percent) % 100 !== 50) continue;
+    halfCentCount += 1;
+    assert.equal(
+      Number(order.discount_amount),
+      (covered * percent + 50) / 100,
+      `order ${order.order_id}`,
+    );
+  }
+  assert.ok(halfCentCount > 0);
 });
 
 void it("shows late shipments as delayed, so a status that marks every old order delivered hides them", () => {
@@ -166,4 +188,24 @@ void it("reviews each product in words that fit it, so a text drawn from the rat
       : /coffee|fresh|tastes|smooth|flat/i.test(text);
   });
   assert.deepEqual(contradictions, []);
+});
+
+void it("generates the committed SQL with every COPY header matching its CREATE TABLE columns, so a changed column list drifts from the schema", () => {
+  const sql = sampleSql();
+  assert.equal(generatedSql(), sql);
+  const tables = [
+    ...sql.matchAll(/^CREATE TABLE (\w+) \(\n([\s\S]*?)\n\);$/gm),
+  ];
+  assert.equal(tables.length, 12);
+  for (const [, table, body] of tables) {
+    const ddlColumns = body
+      .split("\n")
+      .map((line) => line.trim().split(/\s+/)[0]);
+    const copy = new RegExp(
+      `^COPY ${table} \\(([^)]*)\\) FROM stdin;$`,
+      "m",
+    ).exec(sql);
+    assert.ok(copy, `missing COPY block for ${table}`);
+    assert.deepEqual(copy[1].split(", "), ddlColumns, table);
+  }
 });

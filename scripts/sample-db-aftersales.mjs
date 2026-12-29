@@ -1,5 +1,4 @@
 import { DAY, NOW } from "./sample-db-calendar.mjs";
-import { money } from "./sample-db-catalog.mjs";
 import { agents } from "./sample-db-names.mjs";
 import { chance, int, pick, weighted } from "./sample-db-random.mjs";
 /** @import { Product } from "./sample-db-catalog.mjs" */
@@ -296,7 +295,7 @@ export function buildSubscriptions(customers, products) {
       product_id: product.product_id,
       plan,
       status,
-      price_per_delivery: money(product.unit_price * 0.9),
+      price_per_delivery: Math.round(product.unit_price * 0.9),
       started_at: startedAt,
       next_delivery_at: status === "active" ? NOW + int(1, period) * DAY : null,
       cancelled_at: cancelledAt,
