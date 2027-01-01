@@ -40,7 +40,7 @@ export default defineConfig({
       source: {
         type: "package",
         package: "@antelopejs/dms-assistant",
-        version: "0.13.0",
+        version: "0.13.1",
       },
       config: {
         backendUrl: "${@api.API_LOCAL_BASE_URL}",
